@@ -73,6 +73,32 @@
   // has NO CO auto-shutoff (CARB conflict flagged in the review page).
   // GD10KBN rating is the PDP family figure (4.3/602); noiseDba is the
   // 68 dB spec-block figure. Champion 6500W weightLb null (NOT verified).
+  // Nov 27, 2026: +1 model from the day's verified review pages
+  // (firman-w01781). Price/stock as of Nov 27, 2026. The other 6 Nov 27
+  // backup-power pages are NOT in this roster: running watts are not stated
+  // on their listings (Champion 4000W, PowerSmart 2500W, Pulsar GX400BN,
+  // Champion 11000W, WEN 56235iX), and the Jackery HomePower 3000 v2 states
+  // no single continuous-watts figure — a null running-watts entry would
+  // break this page's watts-fit render (fmt(null) throws), so they stay out
+  // until running watts are verified live. They ARE in the matcher and the
+  // quiz roster with gasRunningW/continuousW null. WEN 56235iX is OUT OF
+  // STOCK with no ratings yet. The other 3 Nov 27 pages (Milwaukee tool kit,
+  // Stealth Cam SOL-PAK, Hyindoor ice bath tub) are not backup-power gear.
+  // Nov 28, 2026: +5 models from the day's verified review pages
+  // (powersmart-4400w, a-ipower-gxs4300id, powersmart-4300w, efurden-2500w,
+  // aceup-4000w). Prices/stock as of Nov 28, 2026. PowerSmart 4400W noise
+  // CONTESTED (69 dB spec block vs 76 dB feature text) — noiseDba is 69 dB
+  // with the conflict noted. Efurden 2500W rating is THIN (4.3/12) and may be
+  // family-shared. PowerSmart 4300W rating is THIN (4.2/5); seller AMERISUN.
+  // Propane watts NOT stated for the two dual-fuel units — propaneRunningW/
+  // propanePeakW null. The other 2 Nov 28 backup-power pages
+  // (maxpeedingrods-4850w, efurden-4400w) stay out for the same null-running-
+  // watts reason as the Nov 27 five; the other 3 Nov 28 pages (Milwaukee
+  // tool kit, EASYHAWK sauna, Stealth Cam Fusion Max 2.0) are not
+  // backup-power gear.
+  // Nov 28, 2026 flips: jackery300v2 BACK IN STOCK at Walmart ($198, only 1
+  // left) — inStock true here; GD10KBN all variants out of stock (already
+  // inStock false here); 310CRK $491.71; BLUETTI AC70 ratings 115 -> 116.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -719,6 +745,90 @@
       specs: "10,500 peak / 8,000 running watts on gas · 9,400 peak / 7,200 running on propane · up to 10 hours at half load · 68 dB · electric push-button start · 14-50R RV outlet · 125 lb",
       link: "https://www.walmart.com/ip/12533757646",
       reviewUrl: "/reviews/pulsar-gd10kbn/"
+    },
+    "firman-w01781": {
+      name: "Firman W01781 — Portable Gas Inverter Generator",
+      short: "Firman W01781",
+      price: 513.35, priceDisplay: "$513.35",
+      rating: "4.5 stars from 245 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1700, gasPeakW: 2100,
+      propaneRunningW: null, propanePeakW: null, // gas-only — no propane option
+      runtime: null, // runtime not stated on the listing — never invent one
+      noiseDba: null, weightLb: null, // noise + weight not stated on the listing — never invent one
+      specs: "2,100 peak / 1,700 running watts · gas inverter · Whisper Series muffler",
+      link: "https://www.walmart.com/ip/Firman-W01781-2100-1700W-Portable-Gas-Inverter-Generator-with-Whisper-Series-Muffler/55267116",
+      reviewUrl: "/reviews/firman-w01781/"
+    },
+    "powersmart-4400w": {
+      name: "PowerSmart 4400W — Gas Portable Inverter Generator",
+      short: "PowerSmart 4400W",
+      price: 279.79, priceDisplay: "$279.79",
+      rating: "4.2 stars from 2,463 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3600, gasPeakW: 4400,
+      propaneRunningW: null, propanePeakW: null, // gas-only — no propane option
+      runtime: null, // runtime not stated on the listing — never invent one
+      noiseDba: 69, weightLb: null, // 69 dB is the spec-block figure; feature text claims a 76 dB max; weight not stated — never invent one
+      specs: "4,400 peak / 3,600 running watts · gas inverter · 223cc · 69 dB (feature text claims 76 dB max) · EPA compliant",
+      link: "https://www.walmart.com/ip/PowerSmart-4400-Watt-Powered-for-Outdoor-and-Home-Use-EPA-Compliant-Gas-Portable-Inverter-Generator/515940832",
+      reviewUrl: "/reviews/powersmart-4400w-inverter-generator/"
+    },
+    "a-ipower-gxs4300id": {
+      name: "A-iPower GXS4300iD — Dual Fuel Inverter Generator",
+      short: "A-iPower GXS4300iD",
+      price: 549.99, priceDisplay: "$549.99",
+      rating: "4.6 stars from 41 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3500, gasPeakW: 4300,
+      propaneRunningW: null, propanePeakW: null, // propane watts not stated on the listing — never invent one
+      runtime: null, // runtime not stated on the listing — never invent one
+      noiseDba: null, weightLb: null, // no verified noise figure for this dual-fuel unit (62 dB belongs to the gas-only twin); weight not stated — never invent one
+      specs: "4,300 peak / 3,500 running watts on gas · dual fuel (gasoline/propane) · Fuel Sense · CO sensor · recoil start",
+      link: "https://www.walmart.com/ip/A-iPower-4300-Watts-Dual-Fuel-Portable-Inverter-Generator-with-Recoil-Start-Fuel-Sense-and-CO-Sensor/19358220715",
+      reviewUrl: "/reviews/a-ipower-gxs4300id/"
+    },
+    "powersmart-4300w": {
+      name: "PowerSmart 4300W Portable Inverter Generator (DB5041)",
+      short: "PowerSmart 4300W",
+      price: 279.99, priceDisplay: "$279.99",
+      rating: "4.2 stars from 5 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3500, gasPeakW: 4300,
+      propaneRunningW: null, propanePeakW: null, // gas-only — no propane option
+      runtime: null, // runtime not stated on the listing — never invent one
+      noiseDba: null, weightLb: null, // noise + weight not stated on the listing — never invent one
+      specs: "4,300 peak / 3,500 running watts · gas inverter · 223cc · 30A RV-ready · EPA compliant",
+      link: "https://www.walmart.com/ip/PowerSmart-4300-Watt-Portable-Inverter-Generator-3500-Rated-Watts-223cc-Gas-Powered-Engine-30A-RV-Ready-EPA-Compliant-Home-Backup-Camping-Emergency/20063914485",
+      reviewUrl: "/reviews/powersmart-4300w-inverter-generator/"
+    },
+    "efurden-2500w": {
+      name: "Efurden 2500W Portable Inverter Generator",
+      short: "Efurden 2500W",
+      price: 299.59, priceDisplay: "$299.59",
+      rating: "4.3 stars from 12 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1800, gasPeakW: 2500,
+      propaneRunningW: null, propanePeakW: null, // gas-only — no propane option
+      runtime: null, // runtime not stated on the listing — never invent one
+      noiseDba: 58, weightLb: null, // weight not stated on the listing — never invent one
+      specs: "2,500 surge / 1,800 continuous watts · gas inverter · 58 dB · CO shutdown",
+      link: "https://www.walmart.com/ip/Efurden-4000-Watt-Portable-Inverter-Generator-Gas-Powered-Generator-Emergency-Home-Backup-Outdoor-Camping-RV-Ready-EPA-Compliant-Black-Blue/16473360517",
+      reviewUrl: "/reviews/efurden-2500w-inverter-generator/"
+    },
+    "aceup-4000w": {
+      name: "Aceup Energy 4000W Dual Fuel Inverter Generator",
+      short: "Aceup 4000W",
+      price: 469.99, priceDisplay: "$469.99",
+      rating: "4.4 stars from 21 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3200, gasPeakW: 4000,
+      propaneRunningW: null, propanePeakW: null, // propane watts not stated on the listing — never invent one
+      runtime: null, // runtime not stated on the listing — never invent one
+      noiseDba: 62, weightLb: null, // weight not stated on the listing — never invent one
+      specs: "4,000 peak / 3,200 running watts · dual fuel (gasoline/propane) · 62 dB · 149cc · RV-ready · EPA compliant",
+      link: "https://www.walmart.com/ip/Aceup-Energy-4000W-Dual-Fuel-Inverter-Generator-3200W-Running-149Cc-Rv-Ready-Pull-Cord-Start-Epa-Compliant-Charger-Gas-Home/17964252048",
+      reviewUrl: "/reviews/aceup-energy-4000w-dual-fuel-inverter/"
     }
   };
 
@@ -975,7 +1085,9 @@
 // bluetti-elite-10, bailibatt-2000w, jackery-homepower-1000-v2,
 // champion-6500w-rv-ready-inverter, jackery-explorer-2000-v2-solar-bundle,
 // pulsar-pg12000b, pulsar-pgx60bisrco, wen-df451i,
-// champion-7250w-open-frame-inverter, pulsar-gd10kbn) —
+// champion-7250w-open-frame-inverter, pulsar-gd10kbn,
+// firman-w01781, powersmart-4400w, a-ipower-gxs4300id, powersmart-4300w,
+// efurden-2500w, aceup-4000w) —
 // anything else shows the empty state. No params at all -> empty state.
 // Email delivery is PHASE 2 and is not part of this page.
 // ---------------------------------------------------------------------------

@@ -132,6 +132,32 @@
   // and a CARB conflict (listing says CARB Approved, Pulsar says CARB Certified: No).
   // GD10KBN's PDP 4.3/602 is a FAMILY FIGURE across wattage variants; noise uses the
   // 68 dB spec-block figure. Champion 6500W weight/tank NOT verified — left out.
+  // Nov 27: +7 models (champion-4000w-dual-fuel-inverter-201050, powersmart-2500w,
+  // firman-w01781, jackery-homepower-3000-v2, pulsar-gx400bn, champion-11000w-inverter-201407,
+  // wen-56235ix) — verified from the live review pages that day. WEN 56235iX is
+  // OUT OF STOCK ($484 shown, Notify me only) with NO ratings yet. PowerSmart 2500W
+  // PDP 4.4/1,790 is a FAMILY FIGURE (variant base BV 4.44/1,246) — flagged in the
+  // fit copy. Champion 11000W is GASOLINE-ONLY. Jackery HomePower 3000 v2 listing
+  // title cites "3600W Surge 7200W Output" with no single continuous-watts figure —
+  // specs carry it as cited, not resolved. Running watts NOT stated on the listing
+  // for the Champion 4000W, PowerSmart 2500W, Pulsar GX400BN, Champion 11000W, or
+  // WEN 56235iX — specs say so plainly. The other 3 Nov 27 pages (Milwaukee tool
+  // kit, Stealth Cam SOL-PAK, Hyindoor ice bath tub) are not backup-power gear and
+  // stay out of the rosters (KB + deal watcher only).
+  // Nov 28: +7 models (powersmart-4400w, maxpeedingrods-4850w, a-ipower-gxs4300id,
+  // efurden-4400w, powersmart-4300w, efurden-2500w, aceup-4000w) — verified from
+  // the live review pages that day. Maxpeedingrods 4850W: only 1 left, 72 dB open-frame.
+  // PowerSmart 4400W noise CONTESTED (69 dB spec block vs 76 dB feature text) —
+  // specs use 69 dB with the conflict noted. Efurden 2500W rating is THIN (4.3/12)
+  // and may be family-shared (URL slug says 4000W; reviews mention a 4300W variant).
+  // PowerSmart 4300W rating is THIN (4.2/5); seller is AMERISUN, not DOBEST.
+  // Running watts NOT stated on the listing for the Maxpeedingrods 4850W or the
+  // Efurden 4400W — specs say so plainly. The other 3 Nov 28 pages (Milwaukee tool
+  // kit, EASYHAWK sauna, Stealth Cam Fusion Max 2.0) are not backup-power gear and
+  // stay out of the rosters (KB + deal watcher only).
+  // Nov 28 flips: Jackery Explorer 300 v2 BACK IN STOCK at Walmart ($198, only 1 left)
+  // — quiz copy updated here; Pulsar GD10KBN variants all out of stock (already
+  // "Out of stock" in this roster); BLUETTI AC70 ratings 115 -> 116.
   var MODELS = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -638,6 +664,160 @@
       stock: "Out of stock",
       video: null,
       link: "https://www.walmart.com/ip/12533757646"
+    },
+    "champion-4000w-dual-fuel-inverter-201050": {
+      name: "Champion 4000W Dual Fuel Inverter Generator (201050)",
+      price: "$739",
+      rating: "4.8 stars from 420 ratings",
+      specs: "4,000 peak watts · dual fuel (gasoline/propane) · CO Shield · RV-ready · running watts not stated on the listing",
+      fit: "Dual-fuel 4,000 peak watts at $739 with CO Shield and a deep review pool (4.8 stars from 420 ratings). Sold by marketplace seller SuperGen Products — shipping may be restricted, arrives Dec 4–10. Running watts not stated on the listing, so compare on peak watts and price.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/4000-Watt-Dual-Fuel-RV-Ready-Portable-Inverter-Generator-with-Quiet-Technology-and-CO-Shield/5945694560"
+    },
+    "powersmart-2500w": {
+      name: "PowerSmart 2500W Inverter Generator",
+      price: "$259.99",
+      rating: "4.4 stars from 1,790 ratings",
+      specs: "2,500 peak watts · gas inverter · CO Detect · low-oil shutdown · running watts not stated on the listing",
+      fit: "The cheapest in-stock inverter in this batch at $259.99 (was $489.99, Black Friday) — 2,500 peak watts with CO Detect, sold by marketplace seller DOBEST and Fulfilled by Walmart. Read the rating honestly: the PDP's 4.4 stars from 1,790 ratings is a FAMILY FIGURE covering the variant family; the variant base is 4.44 stars from 1,246 Bazaarvoice reviews. Running watts not stated on the listing.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/PowerSmart-2500W-Portable-Inverter-Gas-Generator-CO-Detect-Super-Quiet-Low-Oil-Shutdown-for-Camping/924589416"
+    },
+    "firman-w01781": {
+      name: "Firman W01781 2100/1700W Inverter Generator",
+      price: "$513.35",
+      rating: "4.5 stars from 245 ratings",
+      specs: "2,100 peak / 1,700 running watts · gas inverter · Whisper Series muffler",
+      fit: "A quiet-series 2,100 peak / 1,700 running watts at $513.35, sold and shipped by Walmart. Whisper Series muffler, 4.5 stars from 245 ratings. Small-load and camping size — not a whole-home unit.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Firman-W01781-2100-1700W-Portable-Gas-Inverter-Generator-with-Whisper-Series-Muffler/55267116"
+    },
+    "jackery-homepower-3000-v2": {
+      name: "Jackery HomePower 3000 v2 — Portable Power Station",
+      price: "$1,199",
+      rating: "3.9 stars from 18 ratings",
+      specs: "3,070Wh LiFePO4 battery · listing title cites 3,600W surge / 7,200W output · continuous watts not separately stated",
+      fit: "No fuel, no fumes, safe indoors — 3,070Wh of home backup at $1,199 (was $1,699, Black Friday). The listing title cites 3,600W surge / 7,200W output but states no single continuous-watts figure, so compare on capacity and price. Thin review base (3.9 stars from 18 ratings), so the rating is early, not proven.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Jackery-HomePower-3000-Portable-Power-Station-Essential-3070Wh-Home-Backup-with-3600W-Surge-7200W-Output-for-Power-Outage-Emergencies-and-RV-Use/17876708185"
+    },
+    "pulsar-gx400bn": {
+      name: "Pulsar GX400BN 4000W Dual Fuel Inverter Generator",
+      price: "$419",
+      rating: "4.2 stars from 143 ratings",
+      specs: "4,000 peak watts · dual fuel (gasoline/propane) · CO Alert · USB · 30A RV outlet · running watts not stated on the listing",
+      fit: "Dual-fuel 4,000 peak watts at $419 (was $499, Black Friday) with CO Alert, USB and a 30A RV outlet — sold by marketplace seller Skytech. The PDP's 4.2 stars from 143 ratings is the display figure (Bazaarvoice reads 3.85 from 85 — the review page carries data-bv-live-stats=\"false\"). Running watts not stated on the listing.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Pulsar-Dual-Fuel-Inverter-Generator-4000W-GX400BN-Portable-CO-Alert-USB-30A-RV-Quiet/5130396530"
+    },
+    "champion-11000w-inverter-201407": {
+      name: "Champion 11000W Inverter Generator (201407)",
+      price: "$1,949",
+      rating: "4.8 stars from 162 ratings",
+      specs: "11,000 peak watts · gasoline-only · wireless remote start · CO Shield · running watts not stated on the listing",
+      fit: "Whole-home inverter watts — 11,000 peak watts at $1,949 with wireless remote start and CO Shield. GASOLINE-ONLY — no propane option. The other seller on the listing charges $1,999. Shipping may be restricted, arrives Dec 4–10. Running watts not stated on the listing.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Champion-Power-Equipment-11-000-Watt-Wireless-Remote-Start-Portable-Inverter-Generator-with-CO-Shield/5539351137"
+    },
+    "wen-56235ix": {
+      name: "WEN 56235iX 2350W Inverter Generator",
+      price: "$484",
+      rating: "No ratings yet",
+      specs: "2,350 peak watts · gas inverter · fuel shut-off · CO sensor · running watts not stated on the listing",
+      fit: "Super-quiet, ultra-lightweight 2,350 peak watts with fuel shut-off and a CO sensor — OUT OF STOCK at Walmart right now ($484 shown but no Add to cart, Notify me only), so check the listing before you buy. No ratings yet on this listing. Running watts not stated on the listing.",
+      status: "coming",
+      stock: "Out of stock",
+      video: null,
+      link: "https://www.walmart.com/ip/WEN-Super-Quiet-Ultra-Lightweight-2350-Watt-Portable-Inverter-Generator-with-Fuel-Shut-Off-and-CO-Sensor/868660192"
+    },
+    "powersmart-4400w": {
+      name: "PowerSmart 4400W Gas Portable Inverter Generator",
+      price: "$279.79",
+      rating: "4.2 stars from 2,463 ratings",
+      specs: "4,400 peak / 3,600 running watts · gas inverter · 223cc · 69 dB (feature text claims 76 dB max) · EPA compliant",
+      fit: "A Black Friday standout — 4,400 peak / 3,600 running watts at $279.79 (was $509.99), sold by marketplace seller DOBEST. Noise is contested: the spec block says 69 dB, the feature text says a maximum of 76 dB; 69 dB is the figure used here.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/PowerSmart-4400-Watt-Powered-for-Outdoor-and-Home-Use-EPA-Compliant-Gas-Portable-Inverter-Generator/515940832"
+    },
+    "maxpeedingrods-4850w": {
+      name: "Maxpeedingrods 4850W Open Frame Inverter Generator",
+      price: "$299",
+      rating: "4.2 stars from 67 ratings",
+      specs: "4,850 peak watts · gas open-frame inverter · 72 dB · recoil start · running watts not stated on the listing",
+      fit: "Open-frame 4,850 peak watts at $299 (was $409.99, Flash Deal) — but only 1 left at Walmart, and loud at 72 dB: the open-frame trade-off for the price. Recoil start, sold by maXpeedingrods and Fulfilled by Walmart. Running watts not stated on the listing.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Maxpeedingrods-4850-Watt-Portable-Inverter-Generator-Open-Frame-Generator-Gasoline-Power-for-Home-Backup-Camping-Recoil-Start/16119868608"
+    },
+    "a-ipower-gxs4300id": {
+      name: "A-iPower GXS4300iD 4300W Dual Fuel Inverter Generator",
+      price: "$549.99",
+      rating: "4.6 stars from 41 ratings",
+      specs: "4,300 peak / 3,500 running watts on gas · dual fuel (gasoline/propane) · Fuel Sense · CO sensor · recoil start",
+      fit: "Dual-fuel 4,300 peak / 3,500 running watts at $549.99 (was $749.99) with Fuel Sense and a CO sensor — sold by marketplace seller AiPower. A second seller on the same listing charges $749.99. Distinct from the gas-only A-iPower 4300W twin ($499.99).",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/A-iPower-4300-Watts-Dual-Fuel-Portable-Inverter-Generator-with-Recoil-Start-Fuel-Sense-and-CO-Sensor/19358220715"
+    },
+    "efurden-4400w": {
+      name: "Efurden 4400W Portable Inverter Generator",
+      price: "$269.99",
+      rating: "4.7 stars from 964 ratings",
+      specs: "4,400 peak watts · gas inverter · 72 dB at 23 ft · RV-ready · EPA compliant · running watts not stated on the listing",
+      fit: "The value pick of the day — 4,400 peak watts at $269.99 (was $529.99, Black Friday) with the deepest review pool in this batch (4.7 stars from 964 ratings). 72 dB at 23 ft, sold by Efurden US and Fulfilled by Walmart. Running watts not stated on the listing.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Efurden-4400-Watt-Portable-Inverter-Generator-Gas-Powered-Generator-for-Emergency-Home-Backup-Outdoor-Camping-RV-Ready-EPA-Compliant/15321201424"
+    },
+    "powersmart-4300w": {
+      name: "PowerSmart 4300W Portable Inverter Generator (DB5041)",
+      price: "$279.99",
+      rating: "4.2 stars from 5 ratings",
+      specs: "4,300 peak / 3,500 running watts · gas inverter · 223cc · 30A RV-ready · EPA compliant",
+      fit: "4,300 peak / 3,500 running watts at $279.99 (was $319.99, Black Friday) with a 30A RV outlet — sold by marketplace seller AMERISUN, not DOBEST. Thin review base (4.2 stars from only 5 ratings), so the rating is early, not proven.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/PowerSmart-4300-Watt-Portable-Inverter-Generator-3500-Rated-Watts-223cc-Gas-Powered-Engine-30A-RV-Ready-EPA-Compliant-Home-Backup-Camping-Emergency/20063914485"
+    },
+    "efurden-2500w": {
+      name: "Efurden 2500W Portable Inverter Generator",
+      price: "$299.59",
+      rating: "4.3 stars from 12 ratings",
+      specs: "2,500 surge / 1,800 continuous watts · gas inverter · 58 dB · CO shutdown",
+      fit: "A light 2,500 surge / 1,800 continuous watts at $299.59 (was $549.99, Black Friday) with CO shutdown, quiet at 58 dB. Thin review base (4.3 stars from 12 ratings) and the rating may be shared across the family — the listing URL slug says 4000W while the unit is the 2500W, and reviews mention a 4300W variant — so quote it as the listing figure, not a variant-only base.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Efurden-4000-Watt-Portable-Inverter-Generator-Gas-Powered-Generator-Emergency-Home-Backup-Outdoor-Camping-RV-Ready-EPA-Compliant-Black-Blue/16473360517"
+    },
+    "aceup-4000w": {
+      name: "Aceup Energy 4000W Dual Fuel Inverter Generator",
+      price: "$469.99",
+      rating: "4.4 stars from 21 ratings",
+      specs: "4,000 peak / 3,200 running watts · dual fuel (gasoline/propane) · 62 dB · 149cc · RV-ready · EPA compliant",
+      fit: "Dual-fuel 4,000 peak / 3,200 running watts at $469.99 (was $699.99), 62 dB, RV-ready — sold by Aceup Energy and Fulfilled by Walmart. This is the $469.99 listing (item 17964252048), not the $415.99 twin.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://www.walmart.com/ip/Aceup-Energy-4000W-Dual-Fuel-Inverter-Generator-3200W-Running-149Cc-Rv-Ready-Pull-Cord-Start-Epa-Compliant-Charger-Gas-Home/17964252048"
     }
   };
 
@@ -648,10 +828,10 @@
 
   function decide(use, fuel, budget) {
     if (fuel === "solar") {
-      return { heading: "Your match: solar power, no fuel", intro: "Solar-only means a portable power station: quiet, no fuel, safe to run indoors, charges from the wall or a solar panel. Eighteen in the roster now — the Jackery Explorer 300 v2 below is out of stock at Walmart as of Nov 23, 2026; the other two are in stock.", options: ["anker-solix-c1000x-gen2", "delta3classical1000", "jackery300v2"] };
+      return { heading: "Your match: solar power, no fuel", intro: "Solar-only means a portable power station: quiet, no fuel, safe to run indoors, charges from the wall or a solar panel. Nineteen in the roster now — all three below are in stock; the Jackery Explorer 300 v2 is back in stock at Walmart as of Nov 28, 2026, with only 1 left.", options: ["anker-solix-c1000x-gen2", "delta3classical1000", "jackery300v2"] };
     }
     if (use === "small") {
-      return { heading: "Small loads — three honest options", intro: "Phones, a laptop and a few lights is a small-load job. A power station is the quiet, no-fuel, indoor-safe way to run them — two of the three below are in stock, lightest first — the Jackery Explorer 300 v2 is out of stock at Walmart as of Nov 27, 2026.", options: ["jackery300v2", "jackery300lifepo4", "river2pro"] };
+      return { heading: "Small loads — three honest options", intro: "Phones, a laptop and a few lights is a small-load job. A power station is the quiet, no-fuel, indoor-safe way to run them — all three below are in stock, lightest first — the Jackery Explorer 300 v2 is back in stock at Walmart as of Nov 28, 2026, with only 1 left.", options: ["jackery300v2", "jackery300lifepo4", "river2pro"] };
     }
     if (use === "whole") {
       return { heading: "Whole-home backup — the big ones first", intro: "A whole house — well pump, AC and everything at once — needs a transfer switch installed by an electrician, and more watts than one portable inverter carries. The first two options are built for that job; the third covers the essentials if the whole house is more than you need.", options: ["wgen9500df", "g12kbn", "igen4500df"] };
