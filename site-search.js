@@ -1,6 +1,6 @@
 // Site search for garagereviews.us — shared by the homepage and all review pages.
 // Client-side product index built from the review pages' own JSON-LD
-// (names, categories, verified prices as of Nov 19–20, 2026). No prices are
+// (names, categories, verified prices as of Nov 19–28, 2026). No prices are
 // invented: a product with no verified price shows no price at all.
 // As you type, a dropdown lists matching products — name (brand + model
 // first), category, and price. Click a row (or arrow keys + Enter) to open
@@ -33,7 +33,27 @@
     { name: "EasyHawk 14x12 Steel Shed", url: "/reviews/easyhawk-shed/", cat: "Yard Equipment", price: "$450" },
     { name: "Sweaty Yeti Sauna", url: "/reviews/sweaty-yeti-sauna/", cat: "Sauna", price: "$29,700" },
     { name: "Sweaty Yeti Sauna Models Compared", url: "/reviews/sweaty-yeti-sauna-models/", cat: "Sauna", price: "From $29,700" },
-    { name: "Sweaty Yeti Sauna vs Cold Plunge", url: "/reviews/sweaty-yeti-sauna-vs-cold-plunge/", cat: "Sauna", price: "$51,700" }
+    { name: "Sweaty Yeti Sauna vs Cold Plunge", url: "/reviews/sweaty-yeti-sauna-vs-cold-plunge/", cat: "Sauna", price: "$51,700" },
+    { name: "Champion 4000W Dual Fuel Inverter 201050", url: "/reviews/champion-4000w-dual-fuel-inverter-201050/", cat: "Generators", price: "$739" },
+    { name: "PowerSmart 2500W Inverter Generator", url: "/reviews/powersmart-2500w-inverter-generator/", cat: "Generators", price: "$259.99" },
+    { name: "Firman W01781", url: "/reviews/firman-w01781/", cat: "Generators", price: "$513.35" },
+    { name: "Jackery HomePower 3000 v2", url: "/reviews/jackery-homepower-3000-v2/", cat: "Power Stations", price: "$1,199" },
+    { name: "Pulsar GX400BN", url: "/reviews/pulsar-gx400bn/", cat: "Generators", price: "$419" },
+    { name: "Champion 11000W Inverter Generator 201407", url: "/reviews/champion-11000w-inverter-201407/", cat: "Generators", price: "$1,949" },
+    { name: "WEN 56235iX", url: "/reviews/wen-56235ix/", cat: "Generators", price: "$484" },
+    { name: "Milwaukee M18 Compact Brushless 2-Tool Combo Kit 3693-22CX", url: "/reviews/milwaukee-m18-3693-22cx/", cat: "Tools", price: "$279.99" },
+    { name: "Stealth Cam SOL-PAK", url: "/reviews/stealth-cam-sol-pak/", cat: "Hunting", price: "$54" },
+    { name: "Hyindoor 57-inch Portable Foldable Bathtub", url: "/reviews/hyindoor-57-ice-bath-tub/", cat: "Cold Plunges", price: "$57.99" },
+    { name: "PowerSmart 4400W Inverter Generator", url: "/reviews/powersmart-4400w-inverter-generator/", cat: "Generators", price: "$279.79" },
+    { name: "Maxpeedingrods 4850W Inverter Generator", url: "/reviews/maxpeedingrods-4850w-inverter-generator/", cat: "Generators", price: "$299" },
+    { name: "A-iPower GXS4300iD Dual Fuel Inverter Generator", url: "/reviews/a-ipower-gxs4300id/", cat: "Generators", price: "$549.99" },
+    { name: "Efurden 4400W Inverter Generator", url: "/reviews/efurden-4400w-inverter-generator/", cat: "Generators", price: "$269.99" },
+    { name: "PowerSmart 4300W Inverter Generator DB5041", url: "/reviews/powersmart-4300w-inverter-generator/", cat: "Generators", price: "$279.99" },
+    { name: "Efurden 2500W Inverter Generator", url: "/reviews/efurden-2500w-inverter-generator/", cat: "Generators", price: "$299.59" },
+    { name: "Aceup Energy 4000W Dual Fuel Inverter Generator", url: "/reviews/aceup-energy-4000w-dual-fuel-inverter/", cat: "Generators", price: "$469.99" },
+    { name: "Milwaukee M18 FUEL 2-Tool Combo Kit 3697-22", url: "/reviews/milwaukee-m18-3697-22/", cat: "Tools", price: "$329.70" },
+    { name: "EASYHAWK 3-Person Infrared Sauna", url: "/reviews/easyhawk-3-person-sauna/", cat: "Saunas", price: "$1,584" },
+    { name: "Stealth Cam Fusion Max 2.0", url: "/reviews/stealth-cam-fusion-max-2-0/", cat: "Hunting", price: "$71.99" },
   ];
 
   var MAX_RESULTS = 7;
