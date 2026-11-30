@@ -440,8 +440,8 @@
     "anker-solix-c1000x-gen2": {
       name: "Anker SOLIX C1000X Gen 2 — Portable Power Station",
       short: "SOLIX C1000X Gen 2",
-      price: 569.99, priceDisplay: "$569.99",
-      rating: "4.5 stars from 55 ratings",
+      price: 499.99, priceDisplay: "$499.99",
+      rating: "4.5 stars from 57 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 2000, surgeW: null, batteryWh: 1024, // surge CONTESTED: 2,400W marketing vs 3,000W spec table — never pick one
       runtime: null,
@@ -535,8 +535,8 @@
       name: "Westinghouse WGen7500DFc — Dual Fuel Portable Generator",
       short: "WGen7500DFc",
       price: 949, priceDisplay: "$949",
-      rating: "4.7 stars from 6,058 ratings",
-      stock: "In stock", inStock: true,
+      rating: "4.7 stars from 6,064 ratings",
+      stock: "Out of stock", inStock: false,
       gasRunningW: 7500, gasPeakW: 9500,
       propaneRunningW: 6750, propanePeakW: 8550,
       runtime: "up to 11 hours on gas at 25% load",
@@ -639,7 +639,7 @@
     "jackery-homepower-1000-v2": {
       name: "Jackery HomePower 1000 v2 — Portable Power Station",
       short: "HomePower 1000 v2",
-      price: 469, priceDisplay: "$469",
+      price: 549, priceDisplay: "$549",
       rating: "No ratings yet",
       stock: "In stock", inStock: true,
       continuousW: 1500, surgeW: 3000, batteryWh: 1024,
@@ -829,7 +829,90 @@
       specs: "4,000 peak / 3,200 running watts · dual fuel (gasoline/propane) · 62 dB · 149cc · RV-ready · EPA compliant",
       link: "https://www.walmart.com/ip/Aceup-Energy-4000W-Dual-Fuel-Inverter-Generator-3200W-Running-149Cc-Rv-Ready-Pull-Cord-Start-Epa-Compliant-Charger-Gas-Home/17964252048",
       reviewUrl: "/reviews/aceup-energy-4000w-dual-fuel-inverter/"
+    },
+    "delta-3-max": {
+      name: "EcoFlow DELTA 3 Max — Portable Power Station",
+      short: "DELTA 3 Max",
+      price: 879, priceDisplay: "$879.00",
+      rating: "4.3 stars from 82 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 2400, surgeW: 3400, batteryWh: 2048,
+      runtime: null,
+      noiseDba: 0, weightLb: null,
+      specs: "2,048 Wh LiFePO4 battery · 2,400W continuous / 3,400W X-Boost · solar-generator panel optional · indoor-safe",
+      link: "https://www.walmart.com/ip/EF-EcoFlow-DELTA-3-Max-Black-Portable-Power-Station-2048Wh-LiFePO4-3400W-X-Boost-Solar-Generator-Panel-Optional-Ultra-Fast-Charge-Home-Backup-RV/18147058645",
+      reviewUrl: "/reviews/ecoflow-delta-3-max/"
+    },
+    "elite-100-mini": {
+      name: "BLUETTI Elite 100 Mini — Portable Power Station",
+      short: "Elite 100 Mini",
+      price: 379, priceDisplay: "$379.00",
+      rating: "4.5 stars from 116 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 700, surgeW: null, batteryWh: 1004.8,
+      runtime: null,
+      noiseDba: 0, weightLb: null,
+      specs: "1,004.8 Wh LiFePO4 battery · 700W continuous · indoor-safe · camping / home backup",
+      link: "https://walmrt.us/4lcIJnn",
+      reviewUrl: "/reviews/bluetti-elite-100-mini/"
+    },
+    "gm5500ihd": {
+      name: "Genmax GM5500iHD — Hybrid Inverter Generator",
+      short: "GM5500iHD",
+      price: 799.99, priceDisplay: "$799.99",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3800, gasPeakW: 5500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "5,500 peak / 3,800 running watts · hybrid battery-boost · CO sensor · EPA certified · RV / home / emergency",
+      link: "https://www.walmart.com/ip/Portable-Hybrid-Inverter-Generator-GENMAX-GM5500iHD-5500W-Peak-3800W-Rated-CO-Sensor-Ultra-Quiet-EPA-Certified-for-RV-Home-Emergency-Use/20334160178",
+      reviewUrl: "/reviews/genmax-gm5500ihd/"
+    },
+    "sportsman-gen1000i": {
+      name: "Sportsman 1000W Inverter Generator GEN1000i",
+      short: "GEN1000i",
+      price: 426.90, priceDisplay: "$426.90",
+      rating: "4.2 stars from 481 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 800, gasPeakW: 1000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "1,000 peak / 800 running watts · CARB approved · camping / small essentials",
+      link: "https://www.walmart.com/ip/Sportsman-1000-Watt-Inverter-Generator-CARB-Approved/55484475",
+      reviewUrl: "/reviews/sportsman-1000w-inverter-generator/"
+    },
+    "a-ipower-10700w": {
+      name: "A-iPower 10700W — Electric Start Portable Generator",
+      short: "10700W",
+      price: 999, priceDisplay: "$999.00",
+      rating: "4.6 stars from 5 ratings",
+      stock: "Out of stock", inStock: false,
+      gasRunningW: null, gasPeakW: 10700,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "10,700W dual-fuel (gas/propane) · electric start · CO sensor",
+      link: "https://www.walmart.com/ip/A-iPower-10700W-Electric-Start-Portable-Generator-Gas-Propane-CO-Sensor/20970619396",
+      reviewUrl: "/reviews/a-ipower-10700w/"
+    },
+    "wen-gn875i": {
+      name: "WEN GN875i — Open Frame Inverter Generator",
+      short: "GN875i",
+      price: 899.99, priceDisplay: "$899.99",
+      rating: "3.8 stars from 6 ratings",
+      stock: "Out of stock", inStock: false,
+      gasRunningW: null, gasPeakW: 8750,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "8,750W open-frame inverter · RV and transfer-switch ready · 120V/240V · electric start · CARB compliant",
+      link: "https://www.walmart.com/ip/WEN-8750-Watt-RV-and-Transfer-Switch-Ready-120V-240V-Electric-Start-Open-Frame-Inverter-Generator-CARB-Compliant/698872136",
+      reviewUrl: "/reviews/wen-gn875i/"
     }
+
   };
 
   // Job estimates — the same estimates the matcher uses (functions/api/
@@ -948,7 +1031,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Nov 29, 2026";
+    stockEl.textContent = m.stock + " — checked Nov 30, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -956,7 +1039,7 @@
     if (m.altLink) {
       alt.hidden = false;
       $("buy-alt-link").href = m.altLink;
-      $("buy-alt-link").textContent = "Same " + m.short + " on eBay — " + m.altPriceDisplay + " (" + m.altStock + ", checked Nov 29, 2026)";
+      $("buy-alt-link").textContent = "Same " + m.short + " on eBay — " + m.altPriceDisplay + " (" + m.altStock + ", checked Nov 30, 2026)";
     } else {
       alt.hidden = true;
     }
@@ -1055,7 +1138,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Nov 29, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Nov 30, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

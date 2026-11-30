@@ -772,11 +772,11 @@ const ROSTER = [
     id: "anker-solix-c1000x-gen2",
     name: "Anker SOLIX C1000X Gen 2 — Portable Power Station",
     short: "SOLIX C1000X Gen 2",
-    price: 569.99,
-    price_display: "$569.99",
-    rating: "4.5 stars from 55 ratings",
+    price: 499.99,
+    price_display: "$499.99",
+    rating: "4.5 stars from 57 ratings",
     rating_value: 4.5,
-    rating_count: 55,
+    rating_count: 57,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "solar",
@@ -789,7 +789,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no fuel, no engine
     weight_lb: 27.12,
     specs: "1,024Wh LiFePO4 battery · 2,000W continuous · 49-minute recharge · 4,000+ cycles · 27.12 lb · charges from the wall or sun",
-    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power in a 27.12 lb box at $569.99 (was $799.99). Runs a fridge for hours, not days; add solar panels for longer outages. Surge watts are contested on the listing (2,400W marketing copy vs 3,000W spec table) — we use the 2,000W continuous figure, which both sources agree on. Out of stock at Walmart right now, so check the listing before you buy.",
+    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power in a 27.12 lb box at $499.99 (was $799.99). Runs a fridge for hours, not days; add solar panels for longer outages. Surge watts are contested on the listing (2,400W marketing copy vs 3,000W spec table) — we use the 2,000W continuous figure, which both sources agree on. Out of stock at Walmart right now, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4zHAtQ2",
@@ -963,11 +963,11 @@ const ROSTER = [
     short: "WGen7500DFc",
     price: 949,
     price_display: "$949",
-    rating: "4.7 stars from 6,058 ratings",
+    rating: "4.7 stars from 6,064 ratings",
     rating_value: 4.7,
-    rating_count: 6058,
-    stock: "in",
-    stock_display: "In stock",
+    rating_count: 6064,
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel",
     type: "open-frame",
     gas_peak_w: 9500,
@@ -978,7 +978,7 @@ const ROSTER = [
     noise_dba: 72,
     weight_lb: 202.1, // dry weight per Westinghouse spec table
     specs: "9,500 peak / 7,500 running watts on gas · 8,550 peak / 6,750 running on propane · up to 11 hours at 25% load · 72 dBA · CO sensor · transfer-switch ready · 202.1 lb",
-    fit: "A 7,500-running-watt dual-fuel unit with a CO sensor and a 30A transfer-switch outlet at $949 — the smaller sibling of the WGen9500DF, same transfer-switch-ready setup. Open-frame, so louder than an inverter, and it needs an electrician-installed connection. Remote start included; runtime is 11 hours on gas at 25% load per Westinghouse's own spec table.",
+    fit: "A 7,500-running-watt dual-fuel unit with a CO sensor and a 30A transfer-switch outlet at $949 — the smaller sibling of the WGen9500DF, same transfer-switch-ready setup. Open-frame, so louder than an inverter, and it needs an electrician-installed connection. Remote start included; runtime is 11 hours on gas at 25% load per Westinghouse's own spec table. Out of stock at Walmart as of Nov 30, 2026, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4j2Sao7",
@@ -1177,8 +1177,8 @@ const ROSTER = [
     id: "jackery-homepower-1000-v2",
     name: "Jackery HomePower 1000 v2 — Portable Power Station",
     short: "HomePower 1000 v2",
-    price: 469,
-    price_display: "$469",
+    price: 549,
+    price_display: "$549",
     rating: "No ratings yet",
     rating_value: 0,
     rating_count: 0,
@@ -1194,7 +1194,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions NOT stated on the listing — never invent them
     specs: "1,024Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · sub-10ms UPS · 6,000 cycles to 70%+ · 50-min Emergency Charge",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $469 (was $549, Black Friday). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $369 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $369 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49ge811",
@@ -1767,6 +1767,169 @@ const ROSTER = [
     link: "https://www.walmart.com/ip/Aceup-Energy-4000W-Dual-Fuel-Inverter-Generator-3200W-Running-149Cc-Rv-Ready-Pull-Cord-Start-Epa-Compliant-Charger-Gas-Home/17964252048",
     review_url: "/reviews/aceup-energy-4000w-dual-fuel-inverter/",
   },
+  {
+    id: "delta-3-max",
+    name: "EcoFlow DELTA 3 Max — Portable Power Station",
+    short: "DELTA 3 Max",
+    price: 879,
+    price_display: "$879.00",
+    rating: "4.3 stars from 82 ratings",
+    rating_value: 4.3,
+    rating_count: 82,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 2048,
+    continuous_w: 2400,
+    surge_w: 3400,
+    solar_input_w: null, // solar input not stated on the listing — never invent one
+    runtime_h: null,
+    noise_dba: 0, // silent — no engine
+    weight_lb: null, // weight not stated on the listing — never invent one
+    specs: "2,048 Wh LiFePO4 battery · 2,400W continuous / 3,400W X-Boost · solar-generator panel optional · indoor-safe",
+    fit: "The biggest EcoFlow in the Cyber Monday set — 2,048 Wh and 2,400W continuous at $879 (was $1,199), in stock. Indoor-safe, no fuel, no fumes; the $879 price ends today, Nov 30, 2026.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/EF-EcoFlow-DELTA-3-Max-Black-Portable-Power-Station-2048Wh-LiFePO4-3400W-X-Boost-Solar-Generator-Panel-Optional-Ultra-Fast-Charge-Home-Backup-RV/18147058645",
+    review_url: "/reviews/ecoflow-delta-3-max/",
+  },
+  {
+    id: "elite-100-mini",
+    name: "BLUETTI Elite 100 Mini — Portable Power Station",
+    short: "Elite 100 Mini",
+    price: 379,
+    price_display: "$379.00",
+    rating: "4.5 stars from 116 ratings",
+    rating_value: 4.5,
+    rating_count: 116,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 1004.8,
+    continuous_w: 700,
+    surge_w: null, // surge watts not stated on the listing — never invent one
+    solar_input_w: null, // solar input not stated on the listing — never invent one
+    runtime_h: null,
+    noise_dba: 0, // silent — no engine
+    weight_lb: null, // weight not stated on the listing — never invent one
+    specs: "1,004.8 Wh LiFePO4 battery · 700W continuous · indoor-safe · camping / home backup",
+    fit: "The small-station pick — 1,004.8 Wh at $379 (was $429), in stock. The honest limit is the 700W output: fine for phones, lights, and small electronics, not for 1,800W rivals' loads.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4lcIJnn",
+    review_url: "/reviews/bluetti-elite-100-mini/",
+  },
+  {
+    id: "gm5500ihd",
+    name: "Genmax GM5500iHD — Hybrid Inverter Generator",
+    short: "GM5500iHD",
+    price: 799.99,
+    price_display: "$799.99",
+    rating: "No ratings yet",
+    rating_value: 0,
+    rating_count: 0,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 5500,
+    gas_running_w: 3800,
+    propane_peak_w: null, // propane watts not stated on the listing — never invent one
+    propane_running_w: null, // propane watts not stated on the listing — never invent one
+    runtime_h: null, // runtime not stated on the listing — never invent one
+    noise_dba: null, // no verified noise figure on the listing — never invent one
+    weight_lb: null, // weight not stated on the listing — never invent one
+    specs: "5,500 peak / 3,800 running watts · hybrid battery-boost · CO sensor · EPA certified · RV / home / emergency",
+    fit: "New brand on the site — a hybrid inverter with a battery boost, 3,800 running watts at $799.99, in stock. Honest catch: Amazon sells the same unit for $639.99, $160 less, through Dec 1 — check both before you buy. No reviews yet.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/Portable-Hybrid-Inverter-Generator-GENMAX-GM5500iHD-5500W-Peak-3800W-Rated-CO-Sensor-Ultra-Quiet-EPA-Certified-for-RV-Home-Emergency-Use/20334160178",
+    review_url: "/reviews/genmax-gm5500ihd/",
+  },
+  {
+    id: "sportsman-gen1000i",
+    name: "Sportsman 1000W Inverter Generator GEN1000i",
+    short: "GEN1000i",
+    price: 426.90,
+    price_display: "$426.90",
+    rating: "4.2 stars from 481 ratings",
+    rating_value: 4.2,
+    rating_count: 481,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 1000,
+    gas_running_w: 800,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: null, // runtime not stated on the listing — never invent one
+    noise_dba: null, // no verified noise figure on the listing — never invent one
+    weight_lb: null, // weight not stated on the listing — never invent one
+    specs: "1,000 peak / 800 running watts · CARB approved · camping / small essentials",
+    fit: "The smallest inverter in the roster — 800 running watts covers phones, lights, and small electronics only, never a fridge. $426.90 at Walmart, in stock — but Tractor Supply sells it for $249.99, $177 less.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/Sportsman-1000-Watt-Inverter-Generator-CARB-Approved/55484475",
+    review_url: "/reviews/sportsman-1000w-inverter-generator/",
+  },
+  {
+    id: "a-ipower-10700w",
+    name: "A-iPower 10700W — Electric Start Portable Generator",
+    short: "10700W",
+    price: 999,
+    price_display: "$999.00",
+    rating: "4.6 stars from 5 ratings",
+    rating_value: 4.6,
+    rating_count: 5,
+    stock: "out",
+    stock_display: "Out of stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 10700,
+    gas_running_w: null, // running watts not stated on the listing — never invent one
+    propane_peak_w: null, // propane watts not stated on the listing — never invent one
+    propane_running_w: null, // propane watts not stated on the listing — never invent one
+    runtime_h: null, // runtime not stated on the listing — never invent one
+    noise_dba: null, // no verified noise figure on the listing — never invent one
+    weight_lb: null, // weight not stated on the listing — never invent one
+    specs: "10,700W dual-fuel (gas/propane) · electric start · CO sensor",
+    fit: "OUT OF STOCK at Walmart as of Nov 30, 2026 — do not buy this listing today. At the same $999, the in-stock A-iPower GXS11300RT gives more watts plus tri-fuel.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/A-iPower-10700W-Electric-Start-Portable-Generator-Gas-Propane-CO-Sensor/20970619396",
+    review_url: "/reviews/a-ipower-10700w/",
+  },
+  {
+    id: "wen-gn875i",
+    name: "WEN GN875i — Open Frame Inverter Generator",
+    short: "GN875i",
+    price: 899.99,
+    price_display: "$899.99",
+    rating: "3.8 stars from 6 ratings",
+    rating_value: 3.8,
+    rating_count: 6,
+    stock: "out",
+    stock_display: "Out of stock",
+    fuel: "gas",
+    type: "open-frame",
+    gas_peak_w: 8750,
+    gas_running_w: null, // running watts not stated on the listing — never invent one
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: null, // runtime not stated on the listing — never invent one
+    noise_dba: null, // no verified noise figure on the listing — never invent one
+    weight_lb: null, // weight not stated on the listing — never invent one
+    specs: "8,750W open-frame inverter · RV and transfer-switch ready · 120V/240V · electric start · CARB compliant",
+    fit: "OUT OF STOCK at Walmart as of Nov 30, 2026 — and the weakest rating in the set at 3.8 stars from 6 ratings. Check the in-stock Genmax GM5500iHD instead.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/WEN-8750-Watt-RV-and-Transfer-Switch-Ready-120V-240V-Electric-Start-Open-Frame-Inverter-Generator-CARB-Compliant/698872136",
+    review_url: "/reviews/wen-gn875i/",
+  },
+
 ];
 
 // Effective running watts for a needs check: gas running watts for fuel
@@ -2036,7 +2199,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push("In stock on Walmart (checked Nov 29, 2026)");
+  if (m.stock === "in") reasons.push("In stock on Walmart (checked Nov 30, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -2111,7 +2274,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Nov 29, 2026",
+      checked: "Nov 30, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );
