@@ -142,7 +142,7 @@ byId('finder').addEventListener('submit', event => {
   addOffer('eBay', 'Compare condition, freight, and local pickup before judging the asking price.', 'Search eBay', ebay, true);
   if (location !== 'indoor' && (heat === 'traditional electric' || heat === 'open to options') && +input.get('budget') >= 30000) {
     const headroom = cash.format(+input.get('budget') - 29700);
-    addOffer('Sweaty Yeti', 'Base model: $29,700 starting price. Installed total requires a quote. Delivery within 250 miles is included; on-site equipment rentals are excluded. At your ' + allIn + ' budget, ' + headroom + ' remains before tax, site prep, electrical work, or extra freight and placement, before any eligible discount. Confirm coupon getfound3655 and eligibility at checkout.', 'Visit Sweaty Yeti', 'https://sweatyyetisauna.com/?sld=141', true);
+    addOffer('Sweaty Yeti', 'Base model: $29,700 starting price. Installed total requires a quote. Delivery within 250 miles is included; on-site equipment rentals are excluded. At your ' + allIn + ' budget, ' + headroom + ' remains before tax, site prep, electrical work, or extra freight and placement, before any eligible discount. Confirm coupon getfound3655 and eligibility at checkout.', 'Visit Sweaty Yeti', 'https://sweatyyetisauna.com/?sld=141', true, '/reviews/sweaty-yeti-sauna/');
   }
   if (location !== 'indoor' && (heat === 'traditional electric' || heat === 'open to options') && +input.get('budget') >= 60000) {
     addOffer('Sweaty Yeti Sauna Plunge display unit', 'Manufacturer listed $60,000 on Nov 30, 2026, excluding transport and taxes. Confirm availability, placement costs and coupon eligibility.', 'See manufacturer display listing', 'https://sweatyyetisauna.com/v2-ready-to-ship/', false);
