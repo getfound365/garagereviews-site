@@ -2,6 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://garagereviews.us/reviews/ecoflow-delta-3-max/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PpcwRMEezjg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EcoFlow DELTA 3 Max Review — Quiet Backup Power Without Gas or Noise?</video:title>
+      <video:description>Full video review of the EcoFlow DELTA 3 Max portable power station: 2,048Wh of LiFePO4 battery, 2,400W of continuous output with 3,400W of X-Boost headroom, and whether it is worth it for home backup.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/PpcwRMEezjg</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Nnw0stLyvKg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EcoFlow DELTA 3 Max — Backup Power Without Gas or Noise?</video:title>
+      <video:description>Short: the EcoFlow DELTA 3 Max — backup power without gas or noise?</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Nnw0stLyvKg</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/reviews/champion-4000w-dual-fuel-inverter-201050/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Lolw5-oXtqg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Champion 4000W Dual Fuel Inverter (201050) — Is It the Best Value Dual-Fuel Generator?</video:title>
+      <video:description>Full video review of the Champion 4000W Dual Fuel Inverter (201050): 4,000 peak watts, 3,000 running watts on gas, 25 hours on a 20-pound propane tank, and whether it is the best value dual-fuel generator.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Lolw5-oXtqg</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vV1-bIlFlSQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Champion 4000W Dual Fuel — Propane Runs 25 Hours?</video:title>
+      <video:description>Short: the Champion 4000W Dual Fuel Inverter — propane runs 25 hours?</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/vV1-bIlFlSQ</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/reviews/aceup-energy-ai4000s/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AyRhE1gY7cY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Aceup Energy AI4000S — Is This Budget Dual-Fuel Inverter Worth It?</video:title>
+      <video:description>Full video review of the Aceup Energy AI4000S dual-fuel inverter generator: 4,000 peak watts, 3,200 running watts, electric start, and whether it is worth it for budget home backup.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/AyRhE1gY7cY</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HjzKJexuj5I/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Aceup Energy AI4000S — 3,200W of Backup Power?</video:title>
+      <video:description>Short: the Aceup Energy AI4000S — 3,200W of backup power?</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/HjzKJexuj5I</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://garagereviews.us/reviews/westinghouse-wgen7500dfc/</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/aqwZeoxvMmU/hqdefault.jpg</video:thumbnail_loc>
@@ -275,10 +326,10 @@
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/hVu3yyVn9do/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9uD3ZSMa2qc/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Champion 6500W — Quiet RV Power?</video:title>
       <video:description>Short: the Champion 6500W RV Ready Inverter Generator — quiet RV power?</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/hVu3yyVn9do</video:player_loc>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/9uD3ZSMa2qc</video:player_loc>
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
@@ -292,10 +343,10 @@
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/14iMrI3BrYA/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/A79eYX5Q12g/hqdefault.jpg</video:thumbnail_loc>
       <video:title>SaunaCloud Custom Infrared Sauna — Built for Your Room</video:title>
       <video:description>Short: the SaunaCloud custom infrared sauna — built for your exact room.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/14iMrI3BrYA</video:player_loc>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/A79eYX5Q12g</video:player_loc>
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
@@ -333,10 +384,10 @@
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/hVu3yyVn9do/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9uD3ZSMa2qc/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Champion 6500W — Quiet RV Power?</video:title>
       <video:description>Short: the Champion 6500W RV Ready Inverter Generator — quiet RV power?</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/hVu3yyVn9do</video:player_loc>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/9uD3ZSMa2qc</video:player_loc>
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
@@ -347,10 +398,10 @@
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/14iMrI3BrYA/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/A79eYX5Q12g/hqdefault.jpg</video:thumbnail_loc>
       <video:title>SaunaCloud Custom Infrared Sauna — Built for Your Room</video:title>
       <video:description>Short: the SaunaCloud custom infrared sauna — built for your exact room.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/14iMrI3BrYA</video:player_loc>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/A79eYX5Q12g</video:player_loc>
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
@@ -597,6 +648,13 @@
       <video:description>Short: buy the EasyHawk 14x12 shed — or skip it? The $500 price in the title is stale; the shed is $450 now.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/kKxRM5QVHC0</video:player_loc>
       <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-l0SEyoH1IM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Is the $29,700 Sweaty Yeti Sauna Actually Worth It?</video:title>
+      <video:description>Full video review of the Sweaty Yeti Sauna: $29,700 factory-built outdoor sauna, 4-6 person, what you get, the configurator, delivery fine print, and the specs Sweaty Yeti doesn't publish.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/-l0SEyoH1IM</video:player_loc>
+      <video:publication_date>2026-11-04T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
   <url>
