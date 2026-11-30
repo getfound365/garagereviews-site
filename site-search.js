@@ -22,7 +22,7 @@
     { name: "Aceup Energy AI4000S", url: "/reviews/aceup-energy-ai4000s/", cat: "Generators", price: "$379.99" },
     { name: "WEN 4750W Generator 56475", url: "/reviews/wen-4750w-56475/", cat: "Generators", price: "$525" },
     { name: "WEN DF472", url: "/reviews/wen-df472/", cat: "Generators", price: "$499.52" },
-    { name: "Reliance Controls 310CRK", url: "/reviews/reliance-controls-310crk/", cat: "Tools", price: "$491.71" },
+    { name: "Reliance Controls 310CRK", url: "/reviews/reliance-controls-310crk/", cat: "Tools", price: "$503.79" },
     { name: "HART 52-Inch 6-Drawer Tool Chest", url: "/reviews/hart-52-tool-chest/", cat: "Tools", price: "$448.81" },
     { name: "HART 72-Inch 15-Drawer Mobile Workbench", url: "/reviews/hart-72-tool-chest/", cat: "Tools", price: "$1,498" },
     { name: "WORKPRO 48\" x 20\" Garage Workbench", url: "/reviews/workpro-48-workbench/", cat: "Workbenches", price: "$112.99" },
@@ -54,6 +54,16 @@
     { name: "Milwaukee M18 FUEL 2-Tool Combo Kit 3697-22", url: "/reviews/milwaukee-m18-3697-22/", cat: "Tools", price: "$329.70" },
     { name: "EASYHAWK 3-Person Infrared Sauna", url: "/reviews/easyhawk-3-person-sauna/", cat: "Saunas", price: "$1,584" },
     { name: "Stealth Cam Fusion Max 2.0", url: "/reviews/stealth-cam-fusion-max-2-0/", cat: "Hunting", price: "$71.99" },
+    { name: "A-iPower GXS11300RT", url: "/reviews/a-ipower-gxs11300rt/", cat: "Generators", price: "$999" },
+    { name: "Konner & Sohnen KS 6000iES CO", url: "/reviews/konner-sohnen-ks-6000ies-co/", cat: "Generators", price: "$849" },
+    { name: "Westinghouse iGen5000c", url: "/reviews/westinghouse-igen5000c/", cat: "Generators", price: "$899" },
+    { name: "Pulsar PGX5250BiXCO", url: "/reviews/pulsar-pgx5250bixco/", cat: "Generators", price: "$469" },
+    { name: "Champion 5500W Dual Fuel RV Ready (201254)", url: "/reviews/champion-5500w-dual-fuel-rv-ready-201254/", cat: "Generators", price: "$799" },
+    { name: "DuroMax XP12000EH", url: "/reviews/duromax-xp12000eh/", cat: "Generators", price: "$1,298.90" },
+    { name: "VTOMAN FlashSpeed 2400", url: "/reviews/vtoman-flashspeed-2400/", cat: "Power Stations", price: "$599.99" },
+    { name: "Efurden 5000W Inverter Generator", url: "/reviews/efurden-5000w-inverter-generator/", cat: "Generators", price: "$469.99" },
+    { name: "WEN DF525iX", url: "/reviews/wen-df525ix/", cat: "Generators", price: "$789.99" },
+    { name: "Pulsar PG5000BiSRCO", url: "/reviews/pulsar-pg5000bisrco/", cat: "Generators", price: "$729" },
   ];
 
   var MAX_RESULTS = 7;
