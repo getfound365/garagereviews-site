@@ -161,8 +161,8 @@
       name: "Westinghouse WGen3600c — Portable Generator",
       short: "WGen3600c",
       price: 399, priceDisplay: "$399",
-      rating: "4.8 stars from 4,857 ratings",
-      stock: "In stock", inStock: true,
+      rating: "4.8 stars from 4,859 ratings",
+      stock: "Out of stock", inStock: false,
       gasRunningW: 3600, gasPeakW: 4650,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -216,7 +216,7 @@
       name: "A-iPower GXS4300i — Inverter Generator",
       short: "GXS4300i",
       price: 499.99, priceDisplay: "$499.99",
-      rating: "4.8 stars from 71 ratings",
+      rating: "4.8 stars from 72 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3450, gasPeakW: 4300,
       propaneRunningW: null, propanePeakW: null,
@@ -259,7 +259,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 491.71, priceDisplay: "$491.71",
+      price: 503.79, priceDisplay: "$503.79",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -948,7 +948,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Nov 28, 2026";
+    stockEl.textContent = m.stock + " — checked Nov 29, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -956,7 +956,7 @@
     if (m.altLink) {
       alt.hidden = false;
       $("buy-alt-link").href = m.altLink;
-      $("buy-alt-link").textContent = "Same " + m.short + " on eBay — " + m.altPriceDisplay + " (" + m.altStock + ", checked Nov 28, 2026)";
+      $("buy-alt-link").textContent = "Same " + m.short + " on eBay — " + m.altPriceDisplay + " (" + m.altStock + ", checked Nov 29, 2026)";
     } else {
       alt.hidden = true;
     }
@@ -1055,7 +1055,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Nov 28, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Nov 29, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");
