@@ -49,9 +49,9 @@
 <label><input type="radio" name="heat" value="infrared"> Infrared</label>
 </div></fieldset>
 <fieldset><legend>Clear space in feet</legend><div class="grid">
-<label>Width<input type="number" name="width" min="0.1" max="100" step="0.1" inputmode="decimal"></label>
-<label>Depth<input type="number" name="depth" min="0.1" max="100" step="0.1" inputmode="decimal"></label>
-<label>Height<input type="number" name="height" min="0.1" max="100" step="0.1" inputmode="decimal"></label>
+<label>Width<input type="number" name="width" min="0.1" max="100" step="any" inputmode="decimal"></label>
+<label>Depth<input type="number" name="depth" min="0.1" max="100" step="any" inputmode="decimal"></label>
+<label>Height<input type="number" name="height" min="0.1" max="100" step="any" inputmode="decimal"></label>
 </div></fieldset>
 <fieldset><legend>All-in budget</legend><label for="range">Set a budget <output id="amount" for="range">$8,000</output></label>
 <input id="range" type="range" min="500" max="60000" step="500" value="8000">
@@ -61,7 +61,7 @@
 </form>
 <section class="finder-panel" aria-label="Custom-built option">
 <h2>Want it built to your space?</h2>
-<p>SaunaCloud builds custom infrared saunas to order — Sierra compact models from around $8,000, most home installs $11,000–$24,000. Free design with 3D renderings and an itemized proposal in 24–48 hours; flat $999 shipping. There is no fixed price until the proposal. Indoor units are not outdoor-rated — the Atlas Outdoor is the outdoor-rated line.</p>
+<p>SaunaCloud reports $11,000–$24,000 for most new home saunas it sold from Nov. 2025 through Oct. 2026, before shipping and tax. Its <a href="https://saunacloud.com/shipping-and-return-policy/">shipping policy</a> lists $999 per order with curbside wood freight. Request an itemized design quote. Budget separately for inside handling, site prep, electrical work, assembly, and tax. Ask about the Atlas Outdoor for outdoor placement.</p>
 <p><a class="cta" href="https://saunacloud.com/?ref=8d49f09eb1c97dc1">Get a custom quote</a></p>
 <small>Garage Reviews may earn a commission if you buy through this link.</small>
 </section>
@@ -82,7 +82,7 @@ const range = byId('range');
 const budget = byId('budget');
 range.addEventListener('input', () => { budget.value = range.value; byId('amount').textContent = cash.format(+budget.value); });
 budget.addEventListener('input', () => { range.value = budget.value; byId('amount').textContent = budget.value ? cash.format(+budget.value) : 'Enter amount'; });
-function addOffer(title, description, label, url, paid) {
+function addOffer(title, description, label, url, paid, reviewUrl) {
   const card = document.createElement('article');
   card.className = 'offer';
   const heading = document.createElement('h3');
@@ -103,6 +103,13 @@ function addOffer(title, description, label, url, paid) {
   link.rel = paid ? 'sponsored noopener' : 'noopener';
   link.target = '_blank';
   card.append(link);
+  if (reviewUrl) {
+    const review = document.createElement('a');
+    review.className = 'cta secondary';
+    review.href = reviewUrl;
+    review.textContent = 'Read review';
+    card.append(' ', review);
+  }
   byId('offers').append(card);
 }
 byId('finder').addEventListener('submit', event => {
@@ -120,6 +127,13 @@ byId('finder').addEventListener('submit', event => {
   if (heat === 'wood-fired' && location === 'covered patio') {
     addOffer('Check the installation first', 'Confirm chimney routing and clearances with a qualified local installer before committing to a wood-fired model under the existing roof.', 'Visit Garage Reviews', 'https://garagereviews.us', false);
   }
+  if (location === 'indoor' && (heat === 'infrared' || heat === 'open to options')) {
+    const overallIn = [39, 38, 73];
+    const tooSmall = dimensions.some((value, i) => value && Number(value) * 12 < overallIn[i]);
+    const fit = tooSmall ? 'Exceeds your available dimensions.' :
+      dimensions.every(Boolean) ? 'Outer dimensions fit in the listed orientation.' : 'Enter all three dimensions to check fit.';
+    addOffer('Dynamic Barcelona DYN-6106-01', fit + ' Cabinet depth is 36 in, or 38 in with the roof overhang. Confirm assembly clearance and door swing separately.', 'Manufacturer details', 'https://goldendesigninc.com/products/dyn-6106-01-dynamic-low-emf-far-infrared-sauna-barcelona-edition', false, '/reviews/dynamic-barcelona-sauna/');
+  }
   const amazon = new URL('https://www.amazon.com/s');
   amazon.search = new URLSearchParams({k:term,tag:'garagereviews05-20'});
   addOffer('Amazon', 'Browse this category. Check what each kit includes before comparing costs.', 'Search Amazon', amazon, true);
@@ -128,7 +142,10 @@ byId('finder').addEventListener('submit', event => {
   addOffer('eBay', 'Compare condition, freight, and local pickup before judging the asking price.', 'Search eBay', ebay, true);
   if (location !== 'indoor' && (heat === 'traditional electric' || heat === 'open to options') && +input.get('budget') >= 30000) {
     const headroom = cash.format(+input.get('budget') - 29700);
-    addOffer('Sweaty Yeti', 'Base model: $29,700 starting price. Installed total requires a quote. Delivery within 250 miles is included; on-site equipment rentals are excluded. At your ' + allIn + ' budget, ' + headroom + ' remains before tax, site prep, electrical work, or extra freight and placement, before any eligible discount. Use getfound3655 for 5% off eligible purchases.', 'Visit Sweaty Yeti', 'https://sweatyyetisauna.com/?sld=141', true);
+    addOffer('Sweaty Yeti', 'Base model: $29,700 starting price. Installed total requires a quote. Delivery within 250 miles is included; on-site equipment rentals are excluded. At your ' + allIn + ' budget, ' + headroom + ' remains before tax, site prep, electrical work, or extra freight and placement, before any eligible discount. Confirm coupon getfound3655 and eligibility at checkout.', 'Visit Sweaty Yeti', 'https://sweatyyetisauna.com/?sld=141', true);
+  }
+  if (location !== 'indoor' && (heat === 'traditional electric' || heat === 'open to options') && +input.get('budget') >= 60000) {
+    addOffer('Sweaty Yeti Sauna Plunge display unit', 'Manufacturer listed $60,000 on Nov 30, 2026, excluding transport and taxes. Confirm availability, placement costs and coupon eligibility.', 'See manufacturer display listing', 'https://sweatyyetisauna.com/v2-ready-to-ship/', false);
   }
   byId('handoff').value = 'Compare exact saunas for my ' + location + '. Heat: ' + heat + '. All-in budget: ' + allIn + '. Clear space: ' + footprint + '. Separate the listing price, freight, installation, and any unknowns. Give me verified model links and use affiliate links when there is a suitable match.';
   byId('status').textContent = '';
