@@ -261,11 +261,11 @@ const ROSTER = [
     short: "WGen3600c",
     price: 399,
     price_display: "$399",
-    rating: "4.8 stars from 4,857 ratings",
+    rating: "4.8 stars from 4,859 ratings",
     rating_value: 4.8,
-    rating_count: 4857,
-    stock: "in",
-    stock_display: "In stock",
+    rating_count: 4859,
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "gas",
     type: "open-frame",
     gas_peak_w: 4650,
@@ -276,7 +276,7 @@ const ROSTER = [
     noise_dba: null, // noise level not confirmed from the sources reviewed
     weight_lb: null, // exact weight unverified (buyer-reported heavy)
     specs: "4,650 peak / 3,600 running watts · gas-only open-frame · 4-gal tank · TT-30R + L5-30R RV outlets · CO sensor",
-    fit: "The budget essentials pick — 3,600 running watts with a CO sensor at $399 (down from $499). Open-frame, so louder than an inverter; run it outdoors, away from the house.",
+    fit: "The budget essentials pick — 3,600 running watts with a CO sensor at $399 (down from $499). Open-frame, so louder than an inverter; run it outdoors, away from the house. Out of stock at Walmart as of Nov 29, 2026, so check the listing before you buy. Out of stock at Walmart as of Nov 29, 2026, so check the listing before you buy. Out of stock at Walmart as of Nov 29, 2026, so check the listing before you buy. Out of stock at Walmart as of Nov 29, 2026, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kqHwsn",
@@ -369,9 +369,9 @@ const ROSTER = [
     short: "GXS4300i",
     price: 599.99,
     price_display: "$499.99",
-    rating: "4.8 stars from 71 ratings",
+    rating: "4.8 stars from 72 ratings",
     rating_value: 4.8,
-    rating_count: 71,
+    rating_count: 72,
     stock: "in",
     stock_display: "In stock",
     fuel: "gas",
@@ -384,7 +384,7 @@ const ROSTER = [
     noise_dba: null, // DISPUTED: 62 dB per A-iPower spec sheet (at half load) vs 52 dBA advertised on Walmart — never pick one
     weight_lb: 48.9,
     specs: "4,300 peak / 3,450 running watts · gas inverter · CO sensor · electric start · 48.9 lb · up to 9.5 hours at 25% load",
-    fit: "A mid-size inverter with a CO sensor and electric start at $499.99 (was $599.99 Nov 27) — but the noise figure is disputed (62 dB spec sheet vs 52 dBA listing), so do not buy it for quiet campground use on the claim alone. Thin review pool: 71 ratings.",
+    fit: "A mid-size inverter with a CO sensor and electric start at $499.99 (was $599.99 Nov 27) — but the noise figure is disputed (62 dB spec sheet vs 52 dBA listing), so do not buy it for quiet campground use on the claim alone. Thin review pool: 72 ratings.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3VG15CZ",
@@ -2036,7 +2036,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push("In stock on Walmart (checked Nov 28, 2026)");
+  if (m.stock === "in") reasons.push("In stock on Walmart (checked Nov 29, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -2111,7 +2111,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Nov 28, 2026",
+      checked: "Nov 29, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );
