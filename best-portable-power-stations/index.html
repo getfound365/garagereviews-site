@@ -32,15 +32,15 @@
 <h2>Compare all 11 portable power stations</h2>
 <div class="table-wrap">
 <table class="compare">
-<thead><tr><th>Power station</th><th>Capacity</th><th>Max AC output</th><th>Price</th><th>Rating</th><th>Stock</th></tr></thead>
+<thead><tr><th class="sortable">Power station</th><th class="sortable">Capacity</th><th class="sortable">Max AC output</th><th class="sortable">Price</th><th class="sortable">Rating</th><th class="sortable">Stock</th></tr></thead>
 <tbody>
-<tr><td><a href="/reviews/ecoflow-delta-3-classical-1000/">EcoFlow DELTA 3 Classical 1000</a></td><td>1,024Wh</td><td>1,800W</td><td>$479.00 (was $699.00)</td><td>4.5 stars from 2,229 ratings</td><td>In stock on Walmart as of Dec 1, 2026</td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/ecoflow-delta-3-classical-1000.jpg" alt="EcoFlow DELTA 3 Classical 1000" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/ecoflow-delta-3-classical-1000/">EcoFlow DELTA 3 Classical 1000</a></td><td>1,024Wh</td><td>1,800W</td><td>$479.00 (was $699.00)</td><td>4.5 stars from 2,229 ratings</td><td>In stock on Walmart as of Dec 1, 2026</td></tr>
 <tr><td><a href="/reviews/pecron-f1000lfp/">Pecron F1000LFP</a></td><td>960Wh</td><td>1,500W</td><td>$469.00</td><td>4.3 stars from 14 ratings</td><td>In stock on Walmart as of Dec 1, 2026</td></tr>
-<tr><td><a href="/reviews/bluetti-ac70/">Bluetti AC70</a></td><td>768Wh</td><td>1,000W</td><td>$549.00</td><td>4.6 stars from 115 ratings</td><td>Out of stock on Walmart as of Nov 25, 2026</td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/bluetti-ac70.png" alt="Bluetti AC70" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/bluetti-ac70/">Bluetti AC70</a></td><td>768Wh</td><td>1,000W</td><td>$549.00</td><td>4.6 stars from 115 ratings</td><td>Out of stock on Walmart as of Nov 25, 2026</td></tr>
 <tr><td><a href="/reviews/jackery-explorer-1000-plus-restored/">Jackery Explorer 1000 Plus (Restored)</a></td><td>1,264Wh</td><td>2,000W</td><td>$449.00</td><td>5.0 stars from 5 ratings</td><td>In stock on Walmart as of Nov 23, 2026</td></tr>
 <tr><td><a href="/reviews/jackery-explorer-300-lifepo4/">Jackery Explorer 300 LiFePO4</a></td><td>292Wh</td><td>300W</td><td>$309 (was $349)</td><td>4.6 stars from 110 ratings</td><td>In stock on Walmart as of Nov 20, 2026</td></tr>
 <tr><td><a href="/reviews/jackery-explorer-2000-v2/">Jackery Explorer 2000 v2</a></td><td>2,042Wh</td><td>2,200W</td><td>$1,349 (solar bundle)</td><td>4.5 stars from 300 ratings</td><td>Out of stock at Walmart, as of Nov 27, 2026</td></tr>
-<tr><td><a href="/reviews/jackery-explorer-1000-v2/">Jackery Explorer 1000 v2</a></td><td>1,070Wh</td><td>1,500W</td><td>$589 on Walmart; $529.99 on eBay</td><td>4.9 stars from 299 ratings</td><td>Out of stock on Walmart; in stock on eBay</td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/jackery-explorer-1000-v2.jpg" alt="Jackery Explorer 1000 v2" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/jackery-explorer-1000-v2/">Jackery Explorer 1000 v2</a></td><td>1,070Wh</td><td>1,500W</td><td>$589 on Walmart; $529.99 on eBay</td><td>4.9 stars from 299 ratings</td><td>Out of stock on Walmart; in stock on eBay</td></tr>
 <tr><td><a href="/reviews/anker-solix-c1000x-gen-2/">Anker SOLIX C1000X Gen 2</a></td><td>1,024Wh</td><td>2,000W</td><td>$499.99 (was $799.99)</td><td>4.5 stars from 57 ratings</td><td>Out of stock on Walmart as of Nov 30, 2026</td></tr>
 <tr><td><a href="/reviews/ecoflow-river-2-pro/">EcoFlow RIVER 2 Pro</a></td><td>716Wh</td><td>800W</td><td>$349 (was $549)</td><td>4.5 stars from 805 ratings</td><td>In stock on Walmart as of Nov 27, 2026</td></tr>
 <tr><td><a href="/reviews/jackery-explorer-300-v2-auto-kit/">Jackery Explorer 300 v2 Auto Kit</a></td><td>288Wh</td><td>300W</td><td>$198</td><td>4.4 stars from 304 ratings</td><td>In stock at Walmart as of Nov 28, 2026 — only 1 left, 2026</td></tr>
@@ -194,5 +194,60 @@
 <p>Prices checked Nov 20–24, 2026 and can change. We never claim hands-on testing we haven't done — every pick is honest research.</p>
 </main>
 <footer><p>Garage Reviews — honest research, real prices, no fluff.</p><p><a href="https://www.youtube.com/@garagereviews22">YouTube</a> <a href="https://www.instagram.com/garagereviews22/">Instagram</a> <a href="https://www.pinterest.com/garagereviews22/">Pinterest</a></p></footer>
+<!-- table-sort: sortable comparison tables (2026-12-01) -->
+<script>
+(function () {
+  function numOf(text) {
+    var t = text.replace(/,/g, '');
+    var m = t.match(/^\s*\$?\s*(-?\d+(?:\.\d+)?)/) || t.match(/\$\s*(-?\d+(?:\.\d+)?)/);
+    return m ? parseFloat(m[1]) : null;
+  }
+  function val(cell) {
+    var t = (cell.textContent || '').replace(/\u00a0/g, ' ').trim();
+    return { text: t, num: numOf(t) };
+  }
+  function cmp(a, b, dir) {
+    if (a.num !== null && b.num !== null && a.num !== b.num) return (a.num - b.num) * dir;
+    if (a.num !== null && b.num === null) return -1;
+    if (a.num === null && b.num !== null) return 1;
+    var x = a.text.toLowerCase(), y = b.text.toLowerCase();
+    if (x === y) return 0;
+    return (x < y ? -1 : 1) * dir;
+  }
+  document.querySelectorAll('table.compare').forEach(function (table) {
+    var allRows = Array.prototype.slice.call(table.rows);
+    var head = null;
+    for (var k = 0; k < allRows.length; k++) {
+      if (allRows[k].querySelector('th')) { head = allRows[k]; break; }
+    }
+    if (!head) return;
+    var heads = Array.prototype.slice.call(head.querySelectorAll('th'));
+    var body = allRows.filter(function (r) { return r !== head; });
+    var container = (body[0] && body[0].parentNode) || table;
+    heads.forEach(function (th, i) {
+      var label = (th.textContent || '').trim();
+      if (!label || /^buy$/i.test(label)) return;
+      th.classList.add('sortable');
+      th.setAttribute('tabindex', '0');
+      th.setAttribute('title', 'Sort by ' + label);
+      var go = function () {
+        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        heads.forEach(function (h) { h.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        body.sort(function (r1, r2) {
+          var c1 = r1.cells[i] || { textContent: '' };
+          var c2 = r2.cells[i] || { textContent: '' };
+          return cmp(val(c1), val(c2), dir);
+        });
+        body.forEach(function (r) { container.appendChild(r); });
+      };
+      th.addEventListener('click', go);
+      th.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>

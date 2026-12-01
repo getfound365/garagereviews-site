@@ -443,3 +443,71 @@ header.site .site-search { margin-top: .7rem; max-width: 460px; }
   .buy-row .btn { flex: 1 1 100%; }
   .sticky-buy .buy-row .btn { flex: 1 1 120px; }
 }
+
+/* ================================================================
+   BUY-BUTTON BRAND REFRESH — 2026-11-26 (Tyler-approved restyle)
+   Brand-matched retailer colors + bigger price + "Check price"
+   CTA line + hover lift. Appended as overrides: selectors match
+   the originals, so later order wins; nothing above was edited.
+   - Walmart: brand blue #0053e2 / hover #0040ad, CTA in site yellow.
+   - Amazon: dark navy #131921 / hover #232f3e (NOT site yellow),
+     CTA in Amazon orange #FF9900, price stays white.
+   - eBay: near-black #141416 / hover #26272a (NOT site yellow),
+     4-color brand stripe across the top, price in site yellow.
+   CTA lines are ::after (CSS-only — no page HTML changes needed).
+   The sticky buy banner keeps its compact form (reset at the end).
+   ================================================================ */
+
+/* Shared: rounder corners, bigger price, smooth hover lift. */
+.buy-row .btn { border-radius: 14px; transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease; }
+.buy-row .btn .price { font-size: 1.7rem; }
+/* Buttons are flex columns (line ~382): put the CTA line right under
+   the price and the shipping/reviews small-print under the CTA. */
+.buy-row .btn::after { order: 3; }
+.buy-row .btn small { order: 4; }
+
+/* Walmart — brand blue, yellow CTA. */
+.buy-row .btn.buy-walmart { background: #0053e2; border-color: #0053e2; box-shadow: 0 6px 18px rgba(0,83,226,.45), 0 2px 6px rgba(0,0,0,.25); }
+.buy-row .btn.buy-walmart:hover { background: #0040ad; border-color: #0040ad; box-shadow: 0 10px 24px rgba(0,83,226,.50), 0 2px 6px rgba(0,0,0,.25); transform: translateY(-2px); }
+.buy-row .btn.buy-walmart::after { content: "Check price at Walmart \2192"; display: block; font-weight: 800; font-size: .95rem; color: #FFD21F; margin-top: .35rem; }
+
+/* Amazon — dark navy, orange CTA, price stays white. */
+.buy-row .btn.buy-amazon { background: #131921; border-color: #131921; box-shadow: 0 6px 18px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); }
+/* FIX (pre-existing live bug, found in this preview): no rule ever set
+   the Amazon price color, so `.btn .price { color: #111 }` made it
+   dark-on-navy — nearly invisible. White here. */
+.buy-row .btn.buy-amazon .price { color: #fff; }
+.buy-row .btn.buy-amazon:hover { background: #232f3e; border-color: #232f3e; color: #fff; box-shadow: 0 10px 24px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.25); transform: translateY(-2px); }
+.buy-row .btn.buy-amazon:hover small { color: #e8e8e2; }
+.buy-row .btn.buy-amazon::after { content: "Check price at Amazon \2192"; display: block; font-weight: 800; font-size: .95rem; color: #FF9900; margin-top: .35rem; }
+
+/* eBay — near-black + 4-color brand stripe across the top.
+   Stripe is an inline SVG (not a gradient): a gradient sized with
+   background-size did not paint in the local proof renderer, while
+   the SVG stripe renders in every engine including real browsers. */
+.buy-row .btn.buy-ebay { background-color: #141416; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='6'%3E%3Crect width='100' height='6' fill='%23E53238'/%3E%3Crect x='100' width='100' height='6' fill='%230064D2'/%3E%3Crect x='200' width='100' height='6' fill='%23F5AF02'/%3E%3Crect x='300' width='100' height='6' fill='%2386B817'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: left top; background-size: 100% 6px; border-color: #3a3b3e; box-shadow: 0 6px 18px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); }
+.buy-row .btn.buy-ebay:hover { background-color: #26272a; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='6'%3E%3Crect width='100' height='6' fill='%23E53238'/%3E%3Crect x='100' width='100' height='6' fill='%230064D2'/%3E%3Crect x='200' width='100' height='6' fill='%23F5AF02'/%3E%3Crect x='300' width='100' height='6' fill='%2386B817'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: left top; background-size: 100% 6px; border-color: #3a3b3e; color: #fff; box-shadow: 0 10px 24px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.25); transform: translateY(-2px); }
+.buy-row .btn.buy-ebay:not(:has(.buy-logo-wrap, .buy-text-label)) [data-ebay-price] { font-size: 1.7rem; color: #ffd21f; }
+.buy-row .btn.buy-ebay:not(:has(.buy-logo-wrap, .buy-text-label)):hover [data-ebay-price] { color: #ffd21f; }
+.buy-row .btn.buy-ebay:hover .price { color: #ffd21f; }
+.buy-row .btn.buy-ebay:hover small { color: #e8e8e2; }
+.buy-row .btn.buy-ebay::after { content: "Check price on eBay \2192"; display: block; font-weight: 800; font-size: .95rem; color: #fff; margin-top: .35rem; }
+
+/* Sticky buy banner stays compact: no CTA line, small price, no lift. */
+.sticky-buy .buy-row .btn::after { display: none; }
+.sticky-buy .buy-row .btn { border-radius: 10px; }
+.sticky-buy .buy-row .btn .price { font-size: 1.05rem; }
+.sticky-buy .buy-row .btn.buy-ebay:not(:has(.buy-logo-wrap, .buy-text-label)) [data-ebay-price] { font-size: 1.05rem; }
+.sticky-buy .buy-row .btn:hover { transform: none; }
+
+/* Respect reduced-motion: no hover lift. */
+@media (prefers-reduced-motion: reduce) {
+  .buy-row .btn:hover { transform: none; }
+}
+
+/* Sortable comparison tables (2026-12-01) */
+table.compare th.sortable { cursor: pointer; user-select: none; }
+table.compare th.sortable::after { content: " \21C5"; font-size: .75em; opacity: .5; }
+table.compare th[aria-sort="ascending"]::after { content: " \25B2"; opacity: 1; }
+table.compare th[aria-sort="descending"]::after { content: " \25BC"; opacity: 1; }
+table.compare img.tbl-thumb { width: 64px; height: 64px; object-fit: contain; vertical-align: middle; margin-right: .5rem; border-radius: 8px; background: #fff; padding: 2px; }

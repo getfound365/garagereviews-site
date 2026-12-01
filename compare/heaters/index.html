@@ -28,12 +28,12 @@
 <div class="table-wrap">
 <table class="compare">
 <thead>
-<tr><th>Heater</th><th>BTU</th><th>Heats up to</th><th>Fuel / runtime</th><th>Price</th><th>Rating</th><th>Buy</th></tr>
+<tr><th class="sortable">Heater</th><th class="sortable">BTU</th><th class="sortable">Heats up to</th><th class="sortable">Fuel / runtime</th><th class="sortable">Price</th><th class="sortable">Rating</th><th>Buy</th></tr>
 </thead>
 <tbody>
 <tr><td><a href="/reviews/mr-heater-little-buddy-mh4b/">Mr. Heater Little Buddy MH4B</a></td><td>3,800 BTU</td><td>95 sq ft</td><td>1 lb cylinder, 5.6 hrs</td><td><span class="price">$69.00 (was $91.00)</span><br>In stock</td><td>4.3 stars &middot; 1,084 ratings</td><td><a href="https://walmrt.us/4jiWLBx">Walmart</a><br><a href="https://www.amazon.com/dp/B005EEZDW2?tag=garagereviews05-20">Amazon &mdash; Check price</a><br><a href="https://www.ebay.com/itm/920026456598?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5338434176&amp;customid=&amp;toolid=10001&amp;mkevt=1">eBay &mdash; $79.99 +$9.99 shipping</a></td></tr>
-<tr><td><a href="/reviews/mr-heater-buddy-mh9bx/">Mr. Heater Portable Buddy MH9BX</a></td><td>4,000 / 9,000 BTU</td><td>225 sq ft</td><td>1 lb cylinder, 5.4 hrs low / 2.4 hrs high</td><td><span class="price">$89.00 (was $119.00)</span><br>In stock</td><td>4.5 stars &middot; 7,656 ratings</td><td><a href="https://walmrt.us/4jch4k1">Walmart</a><br><a href="https://www.amazon.com/dp/B000JT7IGQ?tag=garagereviews05-20">Amazon &mdash; Check price</a></td></tr>
-<tr><td><a href="/reviews/mr-heater-big-buddy-mh18b/">Mr. Heater Big Buddy MH18B</a></td><td>4,000 / 9,000 / 18,000 BTU</td><td>450 sq ft</td><td>2&times; 1 lb cylinders or 20 lb tank, built-in fan</td><td><span class="price">$144.00</span><br>Out of stock</td><td>4.5 stars &middot; 1,099 ratings</td><td><a href="https://www.amazon.com/dp/B0002WRHE8?tag=garagereviews05-20">Amazon &mdash; Check price</a><br>eBay &mdash; Sold out (was $129.99)</td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/mr-heater-buddy-mh9bx.jpg" alt="Mr. Heater Portable Buddy MH9BX" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/mr-heater-buddy-mh9bx/">Mr. Heater Portable Buddy MH9BX</a></td><td>4,000 / 9,000 BTU</td><td>225 sq ft</td><td>1 lb cylinder, 5.4 hrs low / 2.4 hrs high</td><td><span class="price">$89.00 (was $119.00)</span><br>In stock</td><td>4.5 stars &middot; 7,656 ratings</td><td><a href="https://walmrt.us/4jch4k1">Walmart</a><br><a href="https://www.amazon.com/dp/B000JT7IGQ?tag=garagereviews05-20">Amazon &mdash; Check price</a></td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/mr-heater-big-buddy-mh18b.jpg" alt="Mr. Heater Big Buddy MH18B" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/mr-heater-big-buddy-mh18b/">Mr. Heater Big Buddy MH18B</a></td><td>4,000 / 9,000 / 18,000 BTU</td><td>450 sq ft</td><td>2&times; 1 lb cylinders or 20 lb tank, built-in fan</td><td><span class="price">$144.00</span><br>Out of stock</td><td>4.5 stars &middot; 1,099 ratings</td><td><a href="https://www.amazon.com/dp/B0002WRHE8?tag=garagereviews05-20">Amazon &mdash; Check price</a><br>eBay &mdash; Sold out (was $129.99)</td></tr>
 </tbody>
 </table>
 </div>
@@ -44,5 +44,60 @@
 </main>
 <footer><p>Garage Reviews — honest research, real prices, no fluff.</p><p><a href="https://www.youtube.com/@garagereviews22">YouTube</a> <a href="https://www.instagram.com/garagereviews22/">Instagram</a> <a href="https://www.pinterest.com/garagereviews22/">Pinterest</a></p></footer>
 <script src="/click-track.js" defer></script>
+<!-- table-sort: sortable comparison tables (2026-12-01) -->
+<script>
+(function () {
+  function numOf(text) {
+    var t = text.replace(/,/g, '');
+    var m = t.match(/^\s*\$?\s*(-?\d+(?:\.\d+)?)/) || t.match(/\$\s*(-?\d+(?:\.\d+)?)/);
+    return m ? parseFloat(m[1]) : null;
+  }
+  function val(cell) {
+    var t = (cell.textContent || '').replace(/\u00a0/g, ' ').trim();
+    return { text: t, num: numOf(t) };
+  }
+  function cmp(a, b, dir) {
+    if (a.num !== null && b.num !== null && a.num !== b.num) return (a.num - b.num) * dir;
+    if (a.num !== null && b.num === null) return -1;
+    if (a.num === null && b.num !== null) return 1;
+    var x = a.text.toLowerCase(), y = b.text.toLowerCase();
+    if (x === y) return 0;
+    return (x < y ? -1 : 1) * dir;
+  }
+  document.querySelectorAll('table.compare').forEach(function (table) {
+    var allRows = Array.prototype.slice.call(table.rows);
+    var head = null;
+    for (var k = 0; k < allRows.length; k++) {
+      if (allRows[k].querySelector('th')) { head = allRows[k]; break; }
+    }
+    if (!head) return;
+    var heads = Array.prototype.slice.call(head.querySelectorAll('th'));
+    var body = allRows.filter(function (r) { return r !== head; });
+    var container = (body[0] && body[0].parentNode) || table;
+    heads.forEach(function (th, i) {
+      var label = (th.textContent || '').trim();
+      if (!label || /^buy$/i.test(label)) return;
+      th.classList.add('sortable');
+      th.setAttribute('tabindex', '0');
+      th.setAttribute('title', 'Sort by ' + label);
+      var go = function () {
+        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        heads.forEach(function (h) { h.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        body.sort(function (r1, r2) {
+          var c1 = r1.cells[i] || { textContent: '' };
+          var c2 = r2.cells[i] || { textContent: '' };
+          return cmp(val(c1), val(c2), dir);
+        });
+        body.forEach(function (r) { container.appendChild(r); });
+      };
+      th.addEventListener('click', go);
+      th.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>

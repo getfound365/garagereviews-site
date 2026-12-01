@@ -28,7 +28,7 @@
 <div class="table-wrap">
 <table class="compare">
 <thead>
-<tr><th>Tool chest</th><th>Width</th><th>Drawers</th><th>Type</th><th>Price</th><th>Rating</th><th>Buy</th></tr>
+<tr><th class="sortable">Tool chest</th><th class="sortable">Width</th><th class="sortable">Drawers</th><th class="sortable">Type</th><th class="sortable">Price</th><th class="sortable">Rating</th><th>Buy</th></tr>
 </thead>
 <tbody>
 <tr><td><a href="/reviews/workpro-20-rolling-tool-chest/">WORKPRO 20&quot; 5-Drawer Rolling Tool Chest</a></td><td>20 in</td><td>5 drawers</td><td>Rolling chest</td><td><span class="price">$125.99 (was $289.99)</span><br>In stock</td><td>4.0 stars &middot; 194 ratings</td><td><a href="https://walmrt.us/3USNI29">Walmart</a></td></tr>
@@ -36,9 +36,9 @@
 <tr><td><a href="/reviews/hyper-tough-36-tool-cabinet/">Hyper Tough Hyper Stack 36&quot; 6-Drawer Rolling Tool Cabinet</a></td><td>36 in</td><td>6 drawers</td><td>Rolling cabinet</td><td><span class="price">$369.00</span><br>In stock &middot; Pickup only, no shipping</td><td>5.0 stars &middot; 22 ratings</td><td><a href="https://www.walmart.com/ip/19525453018">Walmart</a></td></tr>
 <tr><td><a href="/reviews/seville-ultrahd-rolling-cabinet/">Seville Classics UltraHD Rolling Cabinet</a></td><td>48 in</td><td>Cabinet &mdash; no drawers</td><td>Rolling cabinet</td><td><span class="price">$439.77</span><br>In stock</td><td>4.6 stars &middot; 1,565 ratings</td><td><a href="https://walmrt.us/4eSEcTl">Walmart</a></td></tr>
 <tr><td><a href="/reviews/dewalt-toughsystem-2-0-xl/">DeWalt ToughSystem 2.0 XL DWST60436</a></td><td>&mdash;</td><td>3-piece rolling tower</td><td>Rolling tool tower</td><td><span class="price">$254.12</span><br>Out of stock &middot; no buyable offer</td><td>4.1 stars &middot; 26 ratings</td><td><a href="https://www.amazon.com/dp/B08D37ZNX9?tag=garagereviews05-20">Amazon &mdash; Check price</a></td></tr>
-<tr><td><a href="/reviews/hart-52-tool-chest/">HART 52-Inch 6-Drawer Tool Chest</a></td><td>52 in</td><td>6 drawers</td><td>Top chest</td><td><span class="price">$448.81</span><br>In stock &middot; per Nov 9 record</td><td>3.6 stars &middot; 70 ratings</td><td><a href="https://walmrt.us/4iuoMac">Walmart</a></td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/hart-52-tool-chest.jpg" alt="HART 52-Inch 6-Drawer Tool Chest" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/hart-52-tool-chest/">HART 52-Inch 6-Drawer Tool Chest</a></td><td>52 in</td><td>6 drawers</td><td>Top chest</td><td><span class="price">$448.81</span><br>In stock &middot; per Nov 9 record</td><td>3.6 stars &middot; 70 ratings</td><td><a href="https://walmrt.us/4iuoMac">Walmart</a></td></tr>
 <tr><td><a href="/reviews/dewalt-41-tool-chest/">DeWalt 41&quot; 6-Drawer Tool Chest DWST41061</a></td><td>41 in</td><td>6 drawers</td><td>Top chest</td><td><span class="price">$766.99</span><br>In stock</td><td>5.0 stars &middot; 1 ratings</td><td><a href="https://www.walmart.com/ip/17691100283">Walmart</a><br><a href="/reviews/dewalt-41-tool-chest/">Read the review</a></td></tr>
-<tr><td><a href="/reviews/hart-72-tool-chest/">HART 72-Inch 15-Drawer Mobile Workbench</a></td><td>72 in</td><td>15 drawers</td><td>Mobile workbench</td><td><span class="price">$1,498.00</span><br>In stock</td><td>4.5 stars &middot; 47 ratings</td><td><a href="https://walmrt.us/4iZAfyv">Walmart</a></td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/hart-72-tool-chest.jpg" alt="HART 72-Inch 15-Drawer Mobile Workbench" width="64" height="64" loading="lazy" decoding="async"><a href="/reviews/hart-72-tool-chest/">HART 72-Inch 15-Drawer Mobile Workbench</a></td><td>72 in</td><td>15 drawers</td><td>Mobile workbench</td><td><span class="price">$1,498.00</span><br>In stock</td><td>4.5 stars &middot; 47 ratings</td><td><a href="https://walmrt.us/4iZAfyv">Walmart</a></td></tr>
 <tr><td><a href="/reviews/ktaxon-4-drawer-tool-chest/">Ktaxon 4-Drawer Tool Chest</a></td><td>&mdash;</td><td>4 drawers</td><td>Rolling chest</td><td><span class="price">$149.99 (Black)</span><br>In stock &middot; +$29.99 shipping</td><td>4.1 stars &middot; 29 ratings</td><td><a href="https://www.walmart.com/ip/5056011359">Walmart</a></td></tr>
 </tbody>
 </table>
@@ -50,5 +50,60 @@
 </main>
 <footer><p>Garage Reviews — honest research, real prices, no fluff.</p><p><a href="https://www.youtube.com/@garagereviews22">YouTube</a> <a href="https://www.instagram.com/garagereviews22/">Instagram</a> <a href="https://www.pinterest.com/garagereviews22/">Pinterest</a></p></footer>
 <script src="/click-track.js" defer></script>
+<!-- table-sort: sortable comparison tables (2026-12-01) -->
+<script>
+(function () {
+  function numOf(text) {
+    var t = text.replace(/,/g, '');
+    var m = t.match(/^\s*\$?\s*(-?\d+(?:\.\d+)?)/) || t.match(/\$\s*(-?\d+(?:\.\d+)?)/);
+    return m ? parseFloat(m[1]) : null;
+  }
+  function val(cell) {
+    var t = (cell.textContent || '').replace(/\u00a0/g, ' ').trim();
+    return { text: t, num: numOf(t) };
+  }
+  function cmp(a, b, dir) {
+    if (a.num !== null && b.num !== null && a.num !== b.num) return (a.num - b.num) * dir;
+    if (a.num !== null && b.num === null) return -1;
+    if (a.num === null && b.num !== null) return 1;
+    var x = a.text.toLowerCase(), y = b.text.toLowerCase();
+    if (x === y) return 0;
+    return (x < y ? -1 : 1) * dir;
+  }
+  document.querySelectorAll('table.compare').forEach(function (table) {
+    var allRows = Array.prototype.slice.call(table.rows);
+    var head = null;
+    for (var k = 0; k < allRows.length; k++) {
+      if (allRows[k].querySelector('th')) { head = allRows[k]; break; }
+    }
+    if (!head) return;
+    var heads = Array.prototype.slice.call(head.querySelectorAll('th'));
+    var body = allRows.filter(function (r) { return r !== head; });
+    var container = (body[0] && body[0].parentNode) || table;
+    heads.forEach(function (th, i) {
+      var label = (th.textContent || '').trim();
+      if (!label || /^buy$/i.test(label)) return;
+      th.classList.add('sortable');
+      th.setAttribute('tabindex', '0');
+      th.setAttribute('title', 'Sort by ' + label);
+      var go = function () {
+        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        heads.forEach(function (h) { h.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        body.sort(function (r1, r2) {
+          var c1 = r1.cells[i] || { textContent: '' };
+          var c2 = r2.cells[i] || { textContent: '' };
+          return cmp(val(c1), val(c2), dir);
+        });
+        body.forEach(function (r) { container.appendChild(r); });
+      };
+      th.addEventListener('click', go);
+      th.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>

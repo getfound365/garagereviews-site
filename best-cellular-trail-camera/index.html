@@ -105,10 +105,10 @@
 <div class="table-wrap">
 <table class="compare">
 <tbody>
-<tr><th></th><th>Camera</th><th>1 year of plan</th><th>Total, year one</th></tr>
-<tr><td>Moultrie Edge 3</td><td>$69.99</td><td>$119.88 ($9.99 &times; 12)</td><td><span class="price">$189.87</span></td></tr>
+<tr><th></th><th class="sortable">Camera</th><th class="sortable">1 year of plan</th><th class="sortable">Total, year one</th></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/moultrie-edge-3.jpg" alt="Moultrie Edge 3" width="64" height="64" loading="lazy" decoding="async">Moultrie Edge 3</td><td>$69.99</td><td>$119.88 ($9.99 &times; 12)</td><td><span class="price">$189.87</span></td></tr>
 <tr><td>Stealth Cam Deceptor Max</td><td>$69.99</td><td>$60.00 ($5 &times; 12, from)</td><td><span class="price">$129.99</span></td></tr>
-<tr><td>Tactacam Reveal X Gen 3.0</td><td>$116.98</td><td>$60.00 ($5 &times; 12, from)</td><td><span class="price">$176.98</span></td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/tactacam-reveal-x-3-0.jpg" alt="Tactacam Reveal X Gen 3.0" width="64" height="64" loading="lazy" decoding="async">Tactacam Reveal X Gen 3.0</td><td>$116.98</td><td>$60.00 ($5 &times; 12, from)</td><td><span class="price">$176.98</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -118,12 +118,12 @@
 <div class="table-wrap">
 <table class="compare">
 <tbody>
-<tr><th>Retailer</th><th>Price</th><th>Stock</th><th>Shipping / fees</th></tr>
-<tr><td>Moultrie Edge 3 (Walmart)</td><td><span class="price">$69.99</span></td><td>In stock</td><td>4.5 stars / 672</td></tr>
+<tr><th class="sortable">Retailer</th><th class="sortable">Price</th><th class="sortable">Stock</th><th class="sortable">Shipping / fees</th></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/moultrie-edge-3.jpg" alt="Moultrie Edge 3 (Walmart)" width="64" height="64" loading="lazy" decoding="async">Moultrie Edge 3 (Walmart)</td><td><span class="price">$69.99</span></td><td>In stock</td><td>4.5 stars / 672</td></tr>
 <tr><td>SPYPOINT FLEX-M2 Twin (Walmart)</td><td><span class="price">$99.99</span></td><td>In stock</td><td>4.7 stars / 414</td></tr>
 <tr><td>Stealth Cam Deceptor Max (Walmart)</td><td><span class="price">$69.99</span></td><td>In stock</td><td>Was $102.89; single camera; 4.4 stars / 95</td></tr>
 <tr><td>Moultrie Edge 2 (Walmart)</td><td><span class="price">$74.95</span></td><td>In stock</td><td>4.3 stars / 1,412</td></tr>
-<tr><td>Tactacam Reveal X Gen 3.0 (Walmart)</td><td><span class="price">$116.98</span></td><td>In stock</td><td>4.2 stars / 278</td></tr>
+<tr><td><img class="tbl-thumb" src="/assets/products/tactacam-reveal-x-3-0.jpg" alt="Tactacam Reveal X Gen 3.0 (Walmart)" width="64" height="64" loading="lazy" decoding="async">Tactacam Reveal X Gen 3.0 (Walmart)</td><td><span class="price">$116.98</span></td><td>In stock</td><td>4.2 stars / 278</td></tr>
 </tbody>
 </table>
 </div>
@@ -151,5 +151,60 @@
 </main>
 <footer><p>Garage Reviews — honest research, real prices, no fluff.</p><p><a href="https://www.youtube.com/@garagereviews22">YouTube</a> <a href="https://www.instagram.com/garagereviews22/">Instagram</a> <a href="https://www.pinterest.com/garagereviews22/">Pinterest</a></p><p><a href="/review-request/">Want your product reviewed?</a> &middot; Vendors: <a href="mailto:garagereviews1@gmail.com">garagereviews1@gmail.com</a></p></footer>
 <script src="/sticky-buy.js" defer></script><script src="/site-search.js" defer></script>
+<!-- table-sort: sortable comparison tables (2026-12-01) -->
+<script>
+(function () {
+  function numOf(text) {
+    var t = text.replace(/,/g, '');
+    var m = t.match(/^\s*\$?\s*(-?\d+(?:\.\d+)?)/) || t.match(/\$\s*(-?\d+(?:\.\d+)?)/);
+    return m ? parseFloat(m[1]) : null;
+  }
+  function val(cell) {
+    var t = (cell.textContent || '').replace(/\u00a0/g, ' ').trim();
+    return { text: t, num: numOf(t) };
+  }
+  function cmp(a, b, dir) {
+    if (a.num !== null && b.num !== null && a.num !== b.num) return (a.num - b.num) * dir;
+    if (a.num !== null && b.num === null) return -1;
+    if (a.num === null && b.num !== null) return 1;
+    var x = a.text.toLowerCase(), y = b.text.toLowerCase();
+    if (x === y) return 0;
+    return (x < y ? -1 : 1) * dir;
+  }
+  document.querySelectorAll('table.compare').forEach(function (table) {
+    var allRows = Array.prototype.slice.call(table.rows);
+    var head = null;
+    for (var k = 0; k < allRows.length; k++) {
+      if (allRows[k].querySelector('th')) { head = allRows[k]; break; }
+    }
+    if (!head) return;
+    var heads = Array.prototype.slice.call(head.querySelectorAll('th'));
+    var body = allRows.filter(function (r) { return r !== head; });
+    var container = (body[0] && body[0].parentNode) || table;
+    heads.forEach(function (th, i) {
+      var label = (th.textContent || '').trim();
+      if (!label || /^buy$/i.test(label)) return;
+      th.classList.add('sortable');
+      th.setAttribute('tabindex', '0');
+      th.setAttribute('title', 'Sort by ' + label);
+      var go = function () {
+        var dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        heads.forEach(function (h) { h.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        body.sort(function (r1, r2) {
+          var c1 = r1.cells[i] || { textContent: '' };
+          var c2 = r2.cells[i] || { textContent: '' };
+          return cmp(val(c1), val(c2), dir);
+        });
+        body.forEach(function (r) { container.appendChild(r); });
+      };
+      th.addEventListener('click', go);
+      th.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
