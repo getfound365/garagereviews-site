@@ -28,7 +28,7 @@
   // Nov 21, 2026: +5 models from the day's verified review pages
   // (anker-solix-c1000x-gen2, wen-df680ix, wen-df480ix, wen-56360i,
   // jackery1000plus-restored). Prices/stock as of Nov 21, 2026. Also
-  // reconciled: delta3classical1000 $462 -> $438.90 (already fixed in
+  // reconciled: delta3classical1000 $462 -> $479.00 (already fixed in
   // match.js + finder Nov 20, 2026).
   // Nov 22, 2026: +1 model from the day's verified review pages
   // (river3plus). Price/stock as of Nov 22, 2026. RIVER 3 Plus is OUT OF
@@ -38,7 +38,7 @@
   // Nov 23, 2026: +1 model from the day's verified review pages
   // (bluetti-ac70). Price/stock as of Nov 25, 2026. AC70 is the 7,680 mAh
   // $549.00 option on a shared Elite 100 Mini / AC70 listing, OUT OF STOCK;
-  // the $379.00 in-stock option is the Elite 100 Mini (1,004.8Wh), a different
+  // the $429.00 in-stock option is the Elite 100 Mini (1,004.8Wh), a different
   // station — corrected Nov 25, 2026 after a variant-by-variant live read;
   // noiseDba null (45 dB is the Silent charging mode only, not a verified
   // operating-noise figure).
@@ -202,7 +202,7 @@
     delta3classical1000: {
       name: "EcoFlow DELTA 3 Classical 1000 — Portable Power Station",
       short: "DELTA 3 Classical 1000",
-      price: 438.90, priceDisplay: "$438.90",
+      price: 479.00, priceDisplay: "$479.00",
       rating: "4.5 stars from 2,229 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1800, surgeW: 3600, batteryWh: 1024,
@@ -481,7 +481,7 @@
     "wen-56360i": {
       name: "WEN 56360i — Inverter Generator",
       short: "56360i",
-      price: 440, priceDisplay: "$440",
+      price: 498, priceDisplay: "$498",
       rating: "4.7 stars from 55 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 2900, gasPeakW: 3600,
@@ -508,7 +508,7 @@
     river3plus: {
       name: "EcoFlow RIVER 3 Plus — Portable Power Station",
       short: "RIVER 3 Plus",
-      price: 239, priceDisplay: "From $239",
+      price: 289, priceDisplay: "From $289",
       rating: "4.6 stars from 58 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 600, surgeW: null, batteryWh: 286, // surge null: 1,200W X-Boost is per the bundle variant name only, not a verified surge rating; battery 286Wh maker figure, bundle name says 268Wh
@@ -524,7 +524,7 @@
       price: 549, priceDisplay: "$549.00",
       rating: "4.6 stars from 116 ratings",
       stock: "Out of stock", inStock: false,
-      continuousW: 1000, surgeW: 2000, batteryWh: 768, // shared Elite 100 Mini / AC70 listing — AC70 is the 7,680 mAh $549.00 option, out of stock; $379.00 option is the Elite 100 Mini
+      continuousW: 1000, surgeW: 2000, batteryWh: 768, // shared Elite 100 Mini / AC70 listing — AC70 is the 7,680 mAh $549.00 option, out of stock; $429.00 option is the Elite 100 Mini
       runtime: null,
       noiseDba: null, weightLb: 22.5, // 45 dB is the Silent charging mode only — no verified operating-noise figure
       specs: "768Wh LiFePO4 battery · 1,000W continuous / 2,000W surge · 500W solar input · 22.5 lb · 850W AC input, 0–100% in about 1.5 hours (Turbo) · Silent charging mode 45 dB",
@@ -561,7 +561,7 @@
     "pecron-f1000lfp": {
       name: "PECRON F1000LFP — Portable Power Station",
       short: "F1000LFP",
-      price: 369, priceDisplay: "$369",
+      price: 469, priceDisplay: "$469",
       rating: "4.3 stars from 14 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1500, surgeW: 3000, batteryWh: 960,
@@ -679,7 +679,7 @@
     "pulsar-pg12000b": {
       name: "Pulsar PG12000B — Dual Fuel Portable Generator",
       short: "PG12000B",
-      price: 899, priceDisplay: "$899",
+      price: 1199, priceDisplay: "$1,199",
       rating: "3.9 stars from 169 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12000,
@@ -833,7 +833,7 @@
     "delta-3-max": {
       name: "EcoFlow DELTA 3 Max — Portable Power Station",
       short: "DELTA 3 Max",
-      price: 879, priceDisplay: "$879.00",
+      price: 899, priceDisplay: "$899.00",
       rating: "4.3 stars from 82 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 3400, batteryWh: 2048,
@@ -846,7 +846,7 @@
     "elite-100-mini": {
       name: "BLUETTI Elite 100 Mini — Portable Power Station",
       short: "Elite 100 Mini",
-      price: 379, priceDisplay: "$379.00",
+      price: 429, priceDisplay: "$429.00",
       rating: "4.5 stars from 116 ratings",
       stock: "In stock", inStock: true,
       continuousW: 700, surgeW: null, batteryWh: 1004.8,
@@ -1169,7 +1169,7 @@
 // champion-6500w-rv-ready-inverter, jackery-explorer-2000-v2-solar-bundle,
 // pulsar-pg12000b, pulsar-pgx60bisrco, wen-df451i,
 // champion-7250w-open-frame-inverter, pulsar-gd10kbn,
-// firman-w01781, powersmart-4400w, a-ipower-gxs4300id, powersmart-4300w,
+// firman-w01781, powersmart-4980w, a-ipower-gxs4300id, powersmart-4300w,
 // efurden-2500w, aceup-4000w) —
 // anything else shows the empty state. No params at all -> empty state.
 // Email delivery is PHASE 2 and is not part of this page.
