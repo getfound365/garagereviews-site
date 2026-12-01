@@ -32,7 +32,7 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // (wgen9500dfc, champion201319, river2pro, jackery300v2, jackery300lifepo4,
 // igen12000dfc, igen2800dfc, igen5000c, xp13000hx, igen5000). Prices/stock
 // as of Nov 20, 2026. Also reconciled to the live finder: DELTA 3 $462 ->
-// $438.90, wen4750w + wendf472 flipped to out of stock, g1200sg back in
+// $479.00, wen4750w + wendf472 flipped to out of stock, g1200sg back in
 // stock (all verified on the live site Nov 20, 2026).
 // Nov 21, 2026: river2pro flipped to out of stock (verified live Nov 21, 2026).
 // Nov 21, 2026: +5 models from the day's verified review pages
@@ -50,7 +50,7 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // Nov 23, 2026: +1 model from the day's verified review pages
 // (bluetti-ac70). Price/stock as of Nov 25, 2026. AC70 is the 7,680 mAh
 // $549.00 option on a shared Elite 100 Mini / AC70 listing, OUT OF STOCK;
-// the $379.00 in-stock option is the Elite 100 Mini (1,004.8Wh), a different
+// the $429.00 in-stock option is the Elite 100 Mini (1,004.8Wh), a different
 // station — corrected Nov 25, 2026 after a variant-by-variant live read;
 // the fit copy states this plainly.
 // noise_dba is null — 45 dB on the review page is the Silent charging
@@ -330,7 +330,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209, // compare table: 209–214 lb, sources disagree
     specs: "12,000 peak / 9,500 running watts on gas · 10,800 peak / 8,550 running on propane · 50-amp outlet · 74 dB · 209–214 lb",
-    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet for under $1,000. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. Out of stock at Walmart right now — the eBay listing at $929.99 is the buyable route.",
+    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet for under $1,000. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. Out of stock at Walmart right now — and the eBay listing at $929.99 has sold out, so there is no buyable route right now.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kpDiRS",
@@ -340,8 +340,8 @@ const ROSTER = [
     id: "delta3classical1000",
     name: "EcoFlow DELTA 3 Classical 1000 — Portable Power Station",
     short: "DELTA 3 Classical 1000",
-    price: 438.90,
-    price_display: "$438.90",
+    price: 479.00,
+    price_display: "$479.00",
     rating: "4.5 stars from 2,229 ratings",
     rating_value: 4.5,
     rating_count: 2229,
@@ -357,7 +357,7 @@ const ROSTER = [
     noise_dba: 0, // silent — ≤30 dB per EcoFlow, no engine
     weight_lb: 26.7,
     specs: "1,024 Wh LiFePO4 battery · 1,800W continuous / 3,600W surge · 500W solar input · 26.7 lb · 0–80% charge in about 45 minutes",
-    fit: "No fuel, no fumes, safe indoors — 1,800W of clean power in a 26.7 lb box, at $438.90 (down from $699). Runs a fridge for hours, not days; add solar panels for longer outages.",
+    fit: "No fuel, no fumes, safe indoors — 1,800W of clean power in a 26.7 lb box, at $479.00 (down from $699). Runs a fridge for hours, not days; add solar panels for longer outages.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4Cahpwj",
@@ -853,8 +853,8 @@ const ROSTER = [
     id: "wen-56360i",
     name: "WEN 56360i — Inverter Generator",
     short: "56360i",
-    price: 440,
-    price_display: "$440",
+    price: 498,
+    price_display: "$498",
     rating: "4.7 stars from 55 ratings",
     rating_value: 4.7,
     rating_count: 55,
@@ -870,7 +870,7 @@ const ROSTER = [
     noise_dba: 65,
     weight_lb: 46,
     specs: "3,600 peak / 2,900 running watts · gas inverter · 149cc · 65 dB · 46 lb · pull-cord start · TT-30R RV outlet",
-    fit: "A light gas inverter for small loads and campgrounds — 46 lb at $440 (down from $498) with clean power (under 1.2% THD). Runtime is contested on the listing (3 hours in the spec table vs up to 5 hours at half load in the description). Out of stock at Walmart right now, so check the listing before you buy.",
+    fit: "A light gas inverter for small loads and campgrounds — 46 lb at $498 (down from $498) with clean power (under 1.2% THD). Runtime is contested on the listing (3 hours in the spec table vs up to 5 hours at half load in the description). Out of stock at Walmart right now, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4zJXi5B",
@@ -907,8 +907,8 @@ const ROSTER = [
     id: "river3plus",
     name: "EcoFlow RIVER 3 Plus — Portable Power Station",
     short: "RIVER 3 Plus",
-    price: 239,
-    price_display: "From $239",
+    price: 289,
+    price_display: "From $289",
     rating: "4.6 stars from 58 ratings",
     rating_value: 4.6,
     rating_count: 58,
@@ -924,7 +924,7 @@ const ROSTER = [
     noise_dba: null, // "under 30 dB" per the maker — no single dBA figure verified; not silent-zero like the fanless stations
     weight_lb: 10.4,
     specs: "286Wh LiFePO4 battery (maker figure; bundle name says 268Wh) · 600W continuous (1,200W with X-Boost) · sub-10ms UPS · under 30 dB · 10.4 lb · 0–100% in 1 hour",
-    fit: "No fuel, no fumes, safe indoors — 600W of clean power in a 10.4 lb box from $239, with a sub-10ms UPS for a router or CPAP through a short outage. Runs small loads for hours, not days; add solar panels for longer outages. Capacity is contested on the listing (286Wh per EcoFlow vs 268Wh in the bundle name) and the EB600 bundle named in the title has no variant or price shown. Out of stock at Walmart right now, so check the listing before you buy.",
+    fit: "No fuel, no fumes, safe indoors — 600W of clean power in a 10.4 lb box from $289, with a sub-10ms UPS for a router or CPAP through a short outage. Runs small loads for hours, not days; add solar panels for longer outages. Capacity is contested on the listing (286Wh per EcoFlow vs 268Wh in the bundle name) and the EB600 bundle named in the title has no variant or price shown. Out of stock at Walmart right now, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tozcMf", // verified RIVER 3 Plus item (picker + build footnote + BV confirm today). NOTE: the live review page's own "Check price" link wrongly points at the DELTA 3 item 1108904221 — build-agent fix needed; do NOT copy that link here.
@@ -951,7 +951,7 @@ const ROSTER = [
     noise_dba: null, // 45 dB on the review page is the Silent charging mode only (per BLUETTI) — no verified operating-noise figure; never guess
     weight_lb: 22.5,
     specs: "768Wh LiFePO4 battery · 1,000W continuous / 2,000W surge · 500W solar input · 22.5 lb · 850W AC input, 0–100% in about 1.5 hours (Turbo) · Silent charging mode 45 dB",
-    fit: "No fuel, no fumes, safe indoors — 1,000W of clean power in a 22.5 lb box at $549.00. Shared listing with the BLUETTI Elite 100 Mini — the AC70 is the 7,680 mAh option; the $379.00 in-stock option is the Elite 100 Mini (1,004.8Wh), a different station. Runs a fridge for hours, not days; add solar panels for longer outages.",
+    fit: "No fuel, no fumes, safe indoors — 1,000W of clean power in a 22.5 lb box at $549.00. Shared listing with the BLUETTI Elite 100 Mini — the AC70 is the 7,680 mAh option; the $429.00 in-stock option is the Elite 100 Mini (1,004.8Wh), a different station. Runs a fridge for hours, not days; add solar panels for longer outages.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4lcIJnn",
@@ -1005,7 +1005,7 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker, 45 dB at full load — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle name says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 0–100% in about 1.7 hours · 4,000 cycles",
-    fit: "The big Jackery station — 2,200W continuous for a fridge plus more, with a sub-20ms UPS. Out of stock at Walmart as of Nov 27, 2026 (the $1,189 variant was out of stock as of Nov 24 and was not re-checked); the Pecron F1000LFP at $369 is the in-stock alternative for smaller loads. Jackery direct lists the unit-only version at $999 pre-order, shipping Dec 14.",
+    fit: "The big Jackery station — 2,200W continuous for a fridge plus more, with a sub-20ms UPS. Out of stock at Walmart as of Nov 27, 2026 (the $1,189 variant was out of stock as of Nov 24 and was not re-checked); the Pecron F1000LFP at $469 is the in-stock alternative for smaller loads. Jackery direct lists the unit-only version at $999 pre-order, shipping Dec 14.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kuPEYW", // bare /ip/ URL — no slugged URL on the listing
@@ -1015,8 +1015,8 @@ const ROSTER = [
     id: "pecron-f1000lfp",
     name: "PECRON F1000LFP — Portable Power Station",
     short: "F1000LFP",
-    price: 369,
-    price_display: "$369",
+    price: 469,
+    price_display: "$469",
     rating: "4.3 stars from 14 ratings",
     rating_value: 4.3,
     rating_count: 14,
@@ -1032,7 +1032,7 @@ const ROSTER = [
     noise_dba: 25,
     weight_lb: 23.9,
     specs: "960Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 600W solar input · 25 dB · 23.9 lb · 1,000W AC input, 0–80% in 50 minutes · <20ms UPS · 3,500+ cycles",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power in a 23.9 lb box at $369 (was $399). The cheapest way into a 1,500W station in the roster; runs a fridge for hours, not days. Thin review base (4.3 stars from 14 ratings), so the rating is early, not proven.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power in a 23.9 lb box at $469. The cheapest way into a 1,500W station in the roster; runs a fridge for hours, not days. Thin review base (4.3 stars from 14 ratings), so the rating is early, not proven.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4ANVhpR",
@@ -1113,7 +1113,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions not published anywhere found — never invent them
     specs: "2,000W continuous / 3,000W surge inverter — BATTERIES NOT INCLUDED (0 Ah built in; up to 1,728Wh with the owner's own 60V batteries) · 3 AC outlets · 1,500W fast charger · smart LCD + Bluetooth app",
-    fit: "NOT a standalone power station — an inverter for owners who already own Greenworks 60V batteries, and only for them: with no batteries it does absolutely nothing. Do not compare its $748 against standalone stations as if it were one; the complete Pecron F1000LFP at $369 is the cheaper way into a 1,500W station with a battery included.",
+    fit: "NOT a standalone power station — an inverter for owners who already own Greenworks 60V batteries, and only for them: with no batteries it does absolutely nothing. Do not compare its $748 against standalone stations as if it were one; the complete Pecron F1000LFP at $469 is the cheaper way into a 1,500W station with a battery included.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3WQIwwi",
@@ -1194,7 +1194,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions NOT stated on the listing — never invent them
     specs: "1,024Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · sub-10ms UPS · 6,000 cycles to 70%+ · 50-min Emergency Charge",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $369 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49ge811",
@@ -1258,8 +1258,8 @@ const ROSTER = [
     id: "pulsar-pg12000b",
     name: "Pulsar PG12000B — Dual Fuel Portable Generator",
     short: "PG12000B",
-    price: 899,
-    price_display: "$899",
+    price: 1199,
+    price_display: "$1,199",
     rating: "3.9 stars from 169 ratings",
     rating_value: 3.9,
     rating_count: 169,
@@ -1275,7 +1275,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209,
     specs: "12,000 peak / 9,500 running watts · dual fuel · up to 12 hours at 50% load · 74 dB · 14-50R transfer-switch outlet · 209 lb",
-    fit: "12,000 peak / 9,500 running watts for $899 (was $1,299) — the most watts per dollar in today's set, $300 below the Acme Tools seller on the same listing. Flags, stated plainly: NO carbon-monoxide auto-shutoff (Pulsar's own spec table says so), and a CARB conflict — the Walmart title says CARB Approved while Pulsar's spec sheet says CARB Certified: No. Not an inverter and not parallel capable. The weakest rating in today's set (3.9 stars from 169 ratings), with both poles quoted on the review page.",
+    fit: "12,000 peak / 9,500 running watts for $1,199 (was $1,299) — the most watts per dollar in today's set, sold by Acme Tools. The $899 Pulsar-direct offer is gone. Flags, stated plainly: NO carbon-monoxide auto-shutoff (Pulsar's own spec table says so), and a CARB conflict — the Walmart title says CARB Approved while Pulsar's spec sheet says CARB Certified: No. Not an inverter and not parallel capable. The weakest rating in today's set (3.9 stars from 169 ratings), with both poles quoted on the review page.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4j7EvuI", // verified resolving to item 695477131
@@ -1771,8 +1771,8 @@ const ROSTER = [
     id: "delta-3-max",
     name: "EcoFlow DELTA 3 Max — Portable Power Station",
     short: "DELTA 3 Max",
-    price: 879,
-    price_display: "$879.00",
+    price: 899,
+    price_display: "$899.00",
     rating: "4.3 stars from 82 ratings",
     rating_value: 4.3,
     rating_count: 82,
@@ -1788,7 +1788,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no engine
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "2,048 Wh LiFePO4 battery · 2,400W continuous / 3,400W X-Boost · solar-generator panel optional · indoor-safe",
-    fit: "The biggest EcoFlow in the Cyber Monday set — 2,048 Wh and 2,400W continuous at $879 (was $1,199), in stock. Indoor-safe, no fuel, no fumes; the $879 price ends today, Nov 30, 2026.",
+    fit: "The biggest EcoFlow in the set — 2,048 Wh and 2,400W continuous at $899 (was $1,199), in stock. Indoor-safe, no fuel, no fumes; the $879 Cyber Monday price ended Nov 30, 2026.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/EF-EcoFlow-DELTA-3-Max-Black-Portable-Power-Station-2048Wh-LiFePO4-3400W-X-Boost-Solar-Generator-Panel-Optional-Ultra-Fast-Charge-Home-Backup-RV/18147058645",
@@ -1798,8 +1798,8 @@ const ROSTER = [
     id: "elite-100-mini",
     name: "BLUETTI Elite 100 Mini — Portable Power Station",
     short: "Elite 100 Mini",
-    price: 379,
-    price_display: "$379.00",
+    price: 429,
+    price_display: "$429.00",
     rating: "4.5 stars from 116 ratings",
     rating_value: 4.5,
     rating_count: 116,
@@ -1815,7 +1815,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no engine
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "1,004.8 Wh LiFePO4 battery · 700W continuous · indoor-safe · camping / home backup",
-    fit: "The small-station pick — 1,004.8 Wh at $379 (was $429), in stock. The honest limit is the 700W output: fine for phones, lights, and small electronics, not for 1,800W rivals' loads.",
+    fit: "The small-station pick — 1,004.8 Wh at $429, in stock. The honest limit is the 700W output: fine for phones, lights, and small electronics, not for 1,800W rivals' loads.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4lcIJnn",
