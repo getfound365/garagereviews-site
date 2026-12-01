@@ -16,7 +16,7 @@
     { name: "Westinghouse iGen2500", url: "/reviews/westinghouse-igen2500/", cat: "Generators", price: "$450" },
     { name: "Pulsar G12KBN", url: "/reviews/pulsar-g12kbn/", cat: "Generators", price: "$749" },
     { name: "Pulsar G1200SG", url: "/reviews/pulsar-g1200sg/", cat: "Generators", price: "$179" },
-    { name: "EcoFlow DELTA 3 Classical 1000", url: "/reviews/ecoflow-delta-3-classical-1000/", cat: "Generators", price: "$438.90" },
+    { name: "EcoFlow DELTA 3 Classical 1000", url: "/reviews/ecoflow-delta-3-classical-1000/", cat: "Generators", price: "$479.00" },
     { name: "Jackery Explorer 1000 v2", url: "/reviews/jackery-explorer-1000-v2/", cat: "Generators", price: "$589" },
     { name: "A-iPower GXS4300i", url: "/reviews/a-ipower-gxs4300i/", cat: "Generators", price: "$499.99" },
     { name: "Aceup Energy AI4000S", url: "/reviews/aceup-energy-ai4000s/", cat: "Generators", price: "$379.99" },
