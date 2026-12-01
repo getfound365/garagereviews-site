@@ -4,13 +4,6 @@
   <url>
     <loc>https://garagereviews.us/reviews/ecoflow-delta-3-max/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/PpcwRMEezjg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>EcoFlow DELTA 3 Max Review — Quiet Backup Power Without Gas or Noise?</video:title>
-      <video:description>Full video review of the EcoFlow DELTA 3 Max portable power station: 2,048Wh of LiFePO4 battery, 2,400W of continuous output with 3,400W of X-Boost headroom, and whether it is worth it for home backup.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/PpcwRMEezjg</video:player_loc>
-      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Nnw0stLyvKg/hqdefault.jpg</video:thumbnail_loc>
       <video:title>EcoFlow DELTA 3 Max — Backup Power Without Gas or Noise?</video:title>
       <video:description>Short: the EcoFlow DELTA 3 Max — backup power without gas or noise?</video:description>
@@ -20,13 +13,6 @@
   </url>
   <url>
     <loc>https://garagereviews.us/reviews/champion-4000w-dual-fuel-inverter-201050/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Lolw5-oXtqg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Champion 4000W Dual Fuel Inverter (201050) — Is It the Best Value Dual-Fuel Generator?</video:title>
-      <video:description>Full video review of the Champion 4000W Dual Fuel Inverter (201050): 4,000 peak watts, 3,000 running watts on gas, 25 hours on a 20-pound propane tank, and whether it is the best value dual-fuel generator.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Lolw5-oXtqg</video:player_loc>
-      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
-    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/vV1-bIlFlSQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Champion 4000W Dual Fuel — Propane Runs 25 Hours?</video:title>
@@ -38,13 +24,6 @@
   <url>
     <loc>https://garagereviews.us/reviews/aceup-energy-ai4000s/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/AyRhE1gY7cY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Aceup Energy AI4000S — Is This Budget Dual-Fuel Inverter Worth It?</video:title>
-      <video:description>Full video review of the Aceup Energy AI4000S dual-fuel inverter generator: 4,000 peak watts, 3,200 running watts, electric start, and whether it is worth it for budget home backup.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/AyRhE1gY7cY</video:player_loc>
-      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/HjzKJexuj5I/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Aceup Energy AI4000S — 3,200W of Backup Power?</video:title>
       <video:description>Short: the Aceup Energy AI4000S — 3,200W of backup power?</video:description>
@@ -55,13 +34,6 @@
   <url>
     <loc>https://garagereviews.us/reviews/westinghouse-wgen7500dfc/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/aqwZeoxvMmU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Westinghouse WGen7500DFc — Is It the Most Generator for the Money?</video:title>
-      <video:description>Full video review of the Westinghouse WGen7500DFc dual-fuel generator: 7,500 running watts, remote start, CO sensor, and whether it is the most generator for the money.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/aqwZeoxvMmU</video:player_loc>
-      <video:publication_date>2026-11-24T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/GNe8QlFf6Eo/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Westinghouse WGen7500DFc — Whole-Home Backup Power?</video:title>
       <video:description>Short: the Westinghouse WGen7500DFc runs the essentials through a transfer switch when the power goes out.</video:description>
@@ -70,24 +42,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://garagereviews.us/reviews/ecoflow-delta-3-classical-1000/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/toYYcHU-bWM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>EcoFlow DELTA 3 Classical — Power Outage Essential?</video:title>
-      <video:description>Short: the EcoFlow DELTA 3 Classical keeps the essentials running in a power outage.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/toYYcHU-bWM</video:player_loc>
-      <video:publication_date>2026-11-23T00:00:00-06:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://garagereviews.us/reviews/westinghouse-igen4500df/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/BuU9XM414H0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Westinghouse iGen4500DF: $949 Dual-Fuel Generator Worth It?</video:title>
-      <video:description>Short review: is the $949 Westinghouse iGen4500DF dual-fuel generator worth it?</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/BuU9XM414H0</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Rr6JOLWuMPI/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Don't Run Your Generator This Close — Then the Verdict</video:title>
@@ -99,13 +54,6 @@
   <url>
     <loc>https://garagereviews.us/reviews/workpro-48-workbench/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/lnbzw4teszc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>WORKPRO 48x20 Workbench: $113 Bench, 1,200 Lbs?</video:title>
-      <video:description>Short: the WORKPRO 48x20 workbench, a $113 bench that holds 1,200 lbs?</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/lnbzw4teszc</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/XGY5_VFJqBY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Don't Stain the Rubberwood Top — Then the Verdict</video:title>
       <video:description>Short: don't stain the rubberwood top of the WORKPRO 48x20 workbench, then the verdict.</video:description>
@@ -115,13 +63,6 @@
   </url>
   <url>
     <loc>https://garagereviews.us/reviews/barnett-demun-tri-strike/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/s8mkVFk7R1g/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Barnett Demun Tri Strike: Is the $99 Pistol Crossbow Worth It?</video:title>
-      <video:description>Full video review of the Barnett Demun Tri Strike pistol crossbow: a 3-shot magazine, 180 fps, and why it is not a hunting crossbow.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/s8mkVFk7R1g</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Wo6DofuC6cs/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Barnett Demun Tri Strike — Is It Worth It for Backyard Targets?</video:title>
@@ -147,13 +88,6 @@
   <url>
     <loc>https://garagereviews.us/reviews/moultrie-edge-3/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/nwKwBcTSWNE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Moultrie Edge 3: Is the $99 Cellular Trail Cam Worth It?</video:title>
-      <video:description>Full video review of the Moultrie Edge 3 cellular trail camera 2-pack: 40MP photos, a half-second trigger, and the $9.99-a-month plan per camera.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/nwKwBcTSWNE</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/2F1R7kl1xws/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Two Cameras for $99 — or Wait?</video:title>
       <video:description>Short: two Moultrie Edge 3 cameras for $99 — or wait?</video:description>
@@ -163,13 +97,6 @@
   </url>
   <url>
     <loc>https://garagereviews.us/reviews/walsunny-12x20-carport/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/-pXuX_ZzCX0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Walsunny 12x20 Steel Carport: Is the $520 Galvanized Carport Worth It?</video:title>
-      <video:description>Full video review of the Walsunny 12x20 steel-roof carport: a $519.99 galvanized steel roof on a square tube frame, plus $49.99 shipping, and whether it is worth it.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/-pXuX_ZzCX0</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/aIIg00RQEzQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Anchor Your Carport Day One — Then the Verdict</video:title>
@@ -328,32 +255,11 @@
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/aqwZeoxvMmU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Westinghouse WGen7500DFc — Is It the Most Generator for the Money?</video:title>
-      <video:description>Full video review of the Westinghouse WGen7500DFc dual-fuel generator: 7,500 running watts, remote start, CO sensor, and whether it is the most generator for the money.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/aqwZeoxvMmU</video:player_loc>
-      <video:publication_date>2026-11-24T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/GNe8QlFf6Eo/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Westinghouse WGen7500DFc — Whole-Home Backup Power?</video:title>
       <video:description>Short: the Westinghouse WGen7500DFc runs the essentials through a transfer switch when the power goes out.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/GNe8QlFf6Eo</video:player_loc>
       <video:publication_date>2026-11-24T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/toYYcHU-bWM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>EcoFlow DELTA 3 Classical — Power Outage Essential?</video:title>
-      <video:description>Short: the EcoFlow DELTA 3 Classical keeps the essentials running in a power outage.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/toYYcHU-bWM</video:player_loc>
-      <video:publication_date>2026-11-23T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/BuU9XM414H0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Westinghouse iGen4500DF: $949 Dual-Fuel Generator Worth It?</video:title>
-      <video:description>Short review: is the $949 Westinghouse iGen4500DF dual-fuel generator worth it?</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/BuU9XM414H0</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Rr6JOLWuMPI/hqdefault.jpg</video:thumbnail_loc>
@@ -363,24 +269,10 @@
       <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/lnbzw4teszc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>WORKPRO 48x20 Workbench: $113 Bench, 1,200 Lbs?</video:title>
-      <video:description>Short: the WORKPRO 48x20 workbench, a $113 bench that holds 1,200 lbs?</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/lnbzw4teszc</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/XGY5_VFJqBY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Don't Stain the Rubberwood Top — Then the Verdict</video:title>
       <video:description>Short: don't stain the rubberwood top of the WORKPRO 48x20 workbench, then the verdict.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/XGY5_VFJqBY</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/s8mkVFk7R1g/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Barnett Demun Tri Strike: Is the $99 Pistol Crossbow Worth It?</video:title>
-      <video:description>Full video review of the Barnett Demun Tri Strike pistol crossbow: a 3-shot magazine, 180 fps, and why it is not a hunting crossbow.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/s8mkVFk7R1g</video:player_loc>
       <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
@@ -405,24 +297,10 @@
       <video:publication_date>2026-11-25T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/nwKwBcTSWNE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Moultrie Edge 3: Is the $99 Cellular Trail Cam Worth It?</video:title>
-      <video:description>Full video review of the Moultrie Edge 3 cellular trail camera 2-pack: 40MP photos, a half-second trigger, and the $9.99-a-month plan per camera.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/nwKwBcTSWNE</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/2F1R7kl1xws/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Two Cameras for $99 — or Wait?</video:title>
       <video:description>Short: two Moultrie Edge 3 cameras for $99 — or wait?</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/2F1R7kl1xws</video:player_loc>
-      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/-pXuX_ZzCX0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Walsunny 12x20 Steel Carport: Is the $520 Galvanized Carport Worth It?</video:title>
-      <video:description>Full video review of the Walsunny 12x20 steel-roof carport: a $519.99 galvanized steel roof on a square tube frame, plus $49.99 shipping, and whether it is worth it.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/-pXuX_ZzCX0</video:player_loc>
       <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
     </video:video>
     <video:video>
@@ -606,6 +484,106 @@
       <video:title>EasyHawk 14x12 Shed — Garage Reviews Short</video:title>
       <video:description>Short: the EasyHawk 14x12 steel shed.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/ZiXw9rYt3pQ</video:player_loc>
+      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/ecoflow-delta-3-max-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PpcwRMEezjg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EcoFlow DELTA 3 Max Review — Quiet Backup Power Without Gas or Noise?</video:title>
+      <video:description>Full video review of the EcoFlow DELTA 3 Max portable power station: 2,048Wh of LiFePO4 battery, 2,400W of continuous output with 3,400W of X-Boost headroom, and whether it is worth it for home backup.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/PpcwRMEezjg</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/champion-4000w-dual-fuel-inverter-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Lolw5-oXtqg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Champion 4000W Dual Fuel Inverter (201050) — Is It the Best Value Dual-Fuel Generator?</video:title>
+      <video:description>Full video review of the Champion 4000W Dual Fuel Inverter (201050): 4,000 peak watts, 3,000 running watts on gas, 25 hours on a 20-pound propane tank, and whether it is the best value dual-fuel generator.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Lolw5-oXtqg</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/aceup-energy-ai4000s-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AyRhE1gY7cY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Aceup Energy AI4000S — Is This Budget Dual-Fuel Inverter Worth It?</video:title>
+      <video:description>Full video review of the Aceup Energy AI4000S dual-fuel inverter generator: 4,000 peak watts, 3,200 running watts, electric start, and whether it is worth it for budget home backup.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/AyRhE1gY7cY</video:player_loc>
+      <video:publication_date>2026-11-30T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/westinghouse-wgen7500dfc-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/aqwZeoxvMmU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Westinghouse WGen7500DFc — Is It the Most Generator for the Money?</video:title>
+      <video:description>Full video review of the Westinghouse WGen7500DFc dual-fuel generator: 7,500 running watts, remote start, CO sensor, and whether it is the most generator for the money.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/aqwZeoxvMmU</video:player_loc>
+      <video:publication_date>2026-11-24T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/ecoflow-delta-3-classical-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/toYYcHU-bWM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EcoFlow DELTA 3 Classical — Power Outage Essential?</video:title>
+      <video:description>Short: the EcoFlow DELTA 3 Classical keeps the essentials running in a power outage.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/toYYcHU-bWM</video:player_loc>
+      <video:publication_date>2026-11-23T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/westinghouse-igen4500df-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BuU9XM414H0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Westinghouse iGen4500DF: $949 Dual-Fuel Generator Worth It?</video:title>
+      <video:description>Short review: is the $949 Westinghouse iGen4500DF dual-fuel generator worth it?</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/BuU9XM414H0</video:player_loc>
+      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/workpro-48-workbench-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lnbzw4teszc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>WORKPRO 48x20 Workbench: $113 Bench, 1,200 Lbs?</video:title>
+      <video:description>Short: the WORKPRO 48x20 workbench, a $113 bench that holds 1,200 lbs?</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/lnbzw4teszc</video:player_loc>
+      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/barnett-demun-tri-strike-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/s8mkVFk7R1g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Barnett Demun Tri Strike: Is the $99 Pistol Crossbow Worth It?</video:title>
+      <video:description>Full video review of the Barnett Demun Tri Strike pistol crossbow: a 3-shot magazine, 180 fps, and why it is not a hunting crossbow.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/s8mkVFk7R1g</video:player_loc>
+      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/moultrie-edge-3-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/nwKwBcTSWNE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Moultrie Edge 3: Is the $99 Cellular Trail Cam Worth It?</video:title>
+      <video:description>Full video review of the Moultrie Edge 3 cellular trail camera 2-pack: 40MP photos, a half-second trigger, and the $9.99-a-month plan per camera.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/nwKwBcTSWNE</video:player_loc>
+      <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/walsunny-12x20-carport-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-pXuX_ZzCX0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Walsunny 12x20 Steel Carport: Is the $520 Galvanized Carport Worth It?</video:title>
+      <video:description>Full video review of the Walsunny 12x20 steel-roof carport: a $519.99 galvanized steel roof on a square tube frame, plus $49.99 shipping, and whether it is worth it.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/-pXuX_ZzCX0</video:player_loc>
       <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
