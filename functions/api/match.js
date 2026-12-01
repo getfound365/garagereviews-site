@@ -142,6 +142,23 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // left) — fit copy updated; GD10KBN 10500W/12000W/15000W variants all out of
 // stock (already stock "out" here); reliance310crk $491.71 in the outage plan
 // only; BLUETTI AC70 ratings 115 -> 116.
+// Dec 1, 2026: +9 models from the day's verified review pages
+// (wen-56477i OOS, pulsar-pgd40isco, wen-56480ix OOS, powersmart-3800w,
+// genmax-gm10500xit, wen-gn400ix OOS, generac-gp3300i, vtoman-jump-600x,
+// jackery-300d-solar-bundle). Prices/stock as of Dec 1, 2026.
+// WEN 56477i + 56480iX + GN400iX are OUT OF STOCK (Notify me only); fit copy
+// points at the in-stock Pulsar PGD40iSCO. WEN noise CONTESTED (62 dBA per
+// WEN vs 70 dB at Northern Tool) — noise_dba is 62 with the conflict in the
+// comment + fit copy. Pulsar noise 60 dB per spec sheet (some listings 59).
+// Genmax tri-fuel is CONTESTED (manual says tri-fuel, listing specs table
+// says Dual Fuel) — fuel stays "dual-fuel" per the listing, propane watts
+// from the manual, fit copy names the conflict. PowerSmart tank/runtime/
+// outlets NOT verified — runtime_h null. Generac GP3300i has NO published
+// noise figure — noise_dba null. VTOMAN capacity CONTESTED (299Wh pattern
+// label vs 268.8Wh title) — battery_wh is 299 with the conflict in the
+// comment + fit copy. Jackery 300D capacity 280Wh per Walmart (Jackery says
+// 288Wh) — battery_wh is 280. Tactacam Reveal X Pro 3.0 is not backup-power
+// gear and stays out of the matcher (KB + deal watcher only).
 
 const ROSTER = [
   {
@@ -1929,6 +1946,249 @@ const ROSTER = [
     link: "https://www.walmart.com/ip/WEN-8750-Watt-RV-and-Transfer-Switch-Ready-120V-240V-Electric-Start-Open-Frame-Inverter-Generator-CARB-Compliant/698872136",
     review_url: "/reviews/wen-gn875i/",
   },
+  {
+    id: "wen-56477i",
+    name: "WEN 56477i — RV-Ready Inverter Generator",
+    short: "56477i",
+    price: 568,
+    price_display: "$568.00",
+    rating: "4.4 stars from 77 ratings",
+    rating_value: 4.4,
+    rating_count: 77,
+    stock: "out",
+    stock_display: "Out of stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 4800,
+    gas_running_w: 4000,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: "up to 7 hours at half load",
+    noise_dba: 62, // WEN figure at quarter load — Northern Tool lists 70 dB; test conditions differ
+    weight_lb: 72.7,
+    specs: "4,800 peak / 4,000 running watts · 224cc · up to 7 hours at half load · 62 dBA at quarter load (Northern Tool lists 70 dB) · 72.7 lb · fuel shut-off · TT-30R RV outlet",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — do not buy this listing today. The in-stock Pulsar PGD40iSCO gives the same 4,000 running watts for $498.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/WEN-Quiet-and-Lightweight-4800-Watt-RV-Ready-Portable-Inverter-Generator-with-Fuel-Shut-Off-56477i/3734751531",
+    review_url: "/reviews/wen-56477i/",
+  },
+  {
+    id: "pulsar-pgd40isco",
+    name: "Pulsar PGD40iSCO — Super Quiet Inverter Generator",
+    short: "PGD40iSCO",
+    price: 498,
+    price_display: "$498.00",
+    rating: "4.4 stars from 383 ratings",
+    rating_value: 4.4,
+    rating_count: 383,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 4000,
+    gas_running_w: 3200,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: "up to 4.5 hours at half load",
+    noise_dba: 60, // spec sheet figure — some listings say 59 dB
+    weight_lb: 47,
+    specs: "4,000 peak / 3,200 running watts · 145cc · up to 4.5 hours at half load · 60 dB · 47 lb · CO Sentry · TT-30R RV outlet",
+    fit: "The lightest 4,000W inverter in the set at 47 lb — 3,200 running watts with CO Sentry at $498, in stock. The trade is runtime: a 1-gallon tank gives up to 4.5 hours at half load.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/Pulsar-4000-Watt-Super-Quiet-Gas-Powered-Inverter-Generator-with-CO-Sentry/2973792774",
+    review_url: "/reviews/pulsar-pgd40isco/",
+  },
+  {
+    id: "wen-56480ix",
+    name: "WEN 56480iX — Electric Start Inverter Generator",
+    short: "56480iX",
+    price: 789.99,
+    price_display: "$789.99",
+    rating: "4.3 stars from 31 ratings",
+    rating_value: 4.3,
+    rating_count: 31,
+    stock: "out",
+    stock_display: "Out of stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 4800,
+    gas_running_w: 4000,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: "up to 7 hours at half load",
+    noise_dba: 62, // WEN figure at quarter load — Northern Tool lists 70 dB; test conditions differ
+    weight_lb: 77,
+    specs: "4,800 peak / 4,000 running watts · 224cc · electric start · up to 7 hours at half load · 62 dBA at quarter load (Northern Tool lists 70 dB) · 77 lb · CO Watchdog · TT-30R RV outlet",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — the electric-start twin of the 56477i at $221 more. The in-stock Pulsar PGD40iSCO covers the same 4,000 running watts for $498.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/WEN-4800-Watt-Portable-Inverter-Generator-Electric-Start-RV-Ready-Quiet-and-Lightweight-with-Fuel-Shut-Off-and-CO-Watchdog/1212826730",
+    review_url: "/reviews/wen-56480ix/",
+  },
+  {
+    id: "powersmart-3800w",
+    name: "PowerSmart 3800W Inverter Generator",
+    short: "3800W",
+    price: 389.99,
+    price_display: "$389.99",
+    rating: "4.3 stars from 249 ratings",
+    rating_value: 4.3,
+    rating_count: 249,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 3800,
+    gas_running_w: 3200,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: null, // runtime not verified on the listing — never invent one
+    noise_dba: 59,
+    weight_lb: 52,
+    specs: "3,800 peak / 3,200 running watts · 143cc gas-only (model DB5068 — not the dual-fuel twin) · 59 dB · 52 lb",
+    fit: "Gas-only — model DB5068, not the dual-fuel PowerSmart 3800W twin. 3,200 running watts at $389.99, in stock, sold by DOBEST and fulfilled by Walmart. Tank, runtime and outlet count are unverified on the listing — check before you buy.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/PowerSmart-3800-Watt-Portable-Inverter-Generator-Super-Quiet-59dB-Gas-Powered-Engine-143cc/19692204617",
+    review_url: "/reviews/powersmart-3800w-inverter-generator/",
+  },
+  {
+    id: "genmax-gm10500xit",
+    name: "Genmax GM10500XiT — Tri-Fuel Open Frame Inverter Generator",
+    short: "GM10500XiT",
+    price: 1399.99,
+    price_display: "$1,399.99",
+    rating: "No ratings yet",
+    rating_value: 0,
+    rating_count: 0,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel", // listing specs table says Dual Fuel; manual claims tri-fuel (gas/propane/NG) — contested, see fit copy
+    type: "open-frame",
+    gas_peak_w: 10500,
+    gas_running_w: 7800,
+    propane_peak_w: 9500, // manual figure — only as good as the contested tri-fuel claim
+    propane_running_w: 7000, // manual figure — only as good as the contested tri-fuel claim
+    runtime_h: "up to 13.5 hours on gasoline (per secondary sources)",
+    noise_dba: 74,
+    weight_lb: 123.5,
+    specs: "10,500 peak / 7,800 running watts on gasoline · tri-fuel per manual (9,500/7,000 propane, 8,500/6,250 natural gas) — listing says Dual Fuel, contested · 74 dBA · 123.5 lb · 50A outlet · ATS port",
+    fit: "The biggest open-frame inverter in the set — 7,800 running watts at $1,399.99, in stock. Honest catch: the manual calls it tri-fuel, but the listing's own specs table says Dual Fuel, so do not buy it as a settled tri-fuel unit until the listing is corrected. No reviews yet.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/10500W-Genmax-Tri-Fuel-Open-Frame-Inverter-Generator-Ats-Port-Low-Noise-CO-Safety-Sensor-Digital-Readout-50A-Outlet-RV-Construction-Household-Backup/20500253685",
+    review_url: "/reviews/genmax-gm10500xit/",
+  },
+  {
+    id: "wen-gn400ix",
+    name: "WEN GN400iX — Open Frame Inverter Generator",
+    short: "GN400iX",
+    price: 524.99,
+    price_display: "$524.99",
+    rating: "4.5 stars from 2 ratings",
+    rating_value: 4.5,
+    rating_count: 2,
+    stock: "out",
+    stock_display: "Out of stock",
+    fuel: "gas",
+    type: "open-frame",
+    gas_peak_w: 4000,
+    gas_running_w: 3500,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: "7 hours at 50% load",
+    noise_dba: 68, // listing figure — third-party sources cite 67 dBA
+    weight_lb: 70,
+    specs: "4,000 surge / 3,500 running watts · 212cc · 7 hours at 50% load · 68 dB per the listing (third-party sources cite 67 dBA) · 70 lb · CO Watchdog · TT-30R RV outlet",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $749.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/WEN-RV-Ready-4000-Watt-Open-Frame-Inverter-Generator-with-CO-Watchdog-GN400iX/506908692",
+    review_url: "/reviews/wen-gn400ix/",
+  },
+  {
+    id: "generac-gp3300i",
+    name: "Generac GP3300i — Portable Inverter Generator",
+    short: "GP3300i",
+    price: 749,
+    price_display: "$749.00",
+    rating: "4.3 stars from 396 ratings",
+    rating_value: 4.3,
+    rating_count: 396,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 3300,
+    gas_running_w: 2500,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: "4.5 hours at 50% load / 7 hours at 25% load",
+    noise_dba: null, // no published noise figure on the listing — never invent one
+    weight_lb: 59.5,
+    specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
+    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $749 (was $849), in stock, sold by Generac itself. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
+    review_url: "/reviews/generac-gp3300i/",
+  },
+  {
+    id: "vtoman-jump-600x",
+    name: "VTOMAN Jump 600X — Portable Power Station",
+    short: "Jump 600X",
+    price: 209.99,
+    price_display: "$209.99",
+    rating: "4.1 stars from 73 ratings",
+    rating_value: 4.1,
+    rating_count: 73,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 299, // pattern label — listing title says 268.8Wh; capacity contested, see fit copy
+    continuous_w: 600,
+    surge_w: 1200,
+    solar_input_w: null, // solar input not stated on the listing — never invent one
+    runtime_h: null,
+    noise_dba: 0, // silent — no engine
+    weight_lb: 9.92,
+    specs: "600W continuous / 1,200W surge · LiFePO4 · 9.92 lb · indoor-safe — capacity CONTESTED: pattern label says 299Wh, listing title says 268.8Wh",
+    fit: "The small-station pick at $209.99 (was $479.98), in stock. 600W continuous covers laptops, phones, router and lights — but the capacity is contested (299Wh pattern label vs 268.8Wh title), so treat runtime estimates as approximate.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/VTOMAN-Jump-600X-Portable-Power-Station-600W-268-8Wh-LiFePO4-Battery-Solar-Generator-for-Home-Camping-Backup-Rvs-Outdoors/2641473565",
+    review_url: "/reviews/vtoman-jump-600x/",
+  },
+  {
+    id: "jackery-300d-solar-bundle",
+    name: "Jackery Explorer 300D — Portable Power Station with 40W Solar Panel",
+    short: "Explorer 300D + 40W Panel",
+    price: 229,
+    price_display: "$229.00",
+    rating: "4.6 stars from 16 ratings",
+    rating_value: 4.6,
+    rating_count: 16,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 280, // Walmart figure — Jackery says 288Wh
+    continuous_w: 300,
+    surge_w: 600,
+    solar_input_w: 40, // 40W panel included in the bundle
+    runtime_h: null,
+    noise_dba: 0, // silent — no engine
+    weight_lb: 5.5,
+    specs: "280Wh LiFePO4 (Jackery says 288Wh) · 300W output / 600W surge · 40W solar panel included · 5.5 lb · indoor-safe",
+    fit: "The bundle pick — 300D station plus a 40W solar panel at $229, in stock, arrives Dec 3. 4.6 stars from 16 ratings (thin base). Capacity is 280Wh per Walmart, 288Wh per Jackery.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/Jackery-Explorer-300D-Portable-Power-Station-40W-Solar-Panel-280Wh-LiFePO4-Battery-300W-Output-Multi-Device-Charging-Fast-Recharge-Compact-Power-Solu/19136570822",
+    review_url: "/reviews/jackery-explorer-300d-solar-bundle/",
+  },
 
 ];
 
@@ -2199,7 +2459,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push("In stock on Walmart (checked Nov 30, 2026)");
+  if (m.stock === "in") reasons.push("In stock on Walmart (checked Dec 1, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -2274,7 +2534,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Nov 30, 2026",
+      checked: "Dec 1, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );

@@ -99,6 +99,12 @@
   // Nov 28, 2026 flips: jackery300v2 BACK IN STOCK at Walmart ($198, only 1
   // left) — inStock true here; GD10KBN all variants out of stock (already
   // inStock false here); 310CRK $491.71; BLUETTI AC70 ratings 115 -> 116.
+  // Dec 1, 2026: +9 models (wen-56477i OOS, pulsar-pgd40isco, wen-56480ix OOS,
+  // powersmart-3800w, genmax-gm10500xit, wen-gn400ix OOS, generac-gp3300i,
+  // vtoman-jump-600x, jackery-300d-solar-bundle) — all verified from the live
+  // review pages that day. OOS models carry inStock false; Genmax tri-fuel
+  // contested (manual vs listing Dual Fuel); VTOMAN 299Wh vs 268.8Wh contested;
+  // Jackery 280Wh (Walmart) vs 288Wh (Jackery).
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -911,7 +917,131 @@
       specs: "8,750W open-frame inverter · RV and transfer-switch ready · 120V/240V · electric start · CARB compliant",
       link: "https://www.walmart.com/ip/WEN-8750-Watt-RV-and-Transfer-Switch-Ready-120V-240V-Electric-Start-Open-Frame-Inverter-Generator-CARB-Compliant/698872136",
       reviewUrl: "/reviews/wen-gn875i/"
-    }
+    },
+    "wen-56477i": {
+      name: "WEN 56477i — RV-Ready Inverter Generator",
+      short: "56477i",
+      price: 568, priceDisplay: "$568.00",
+      rating: "4.4 stars from 77 ratings",
+      stock: "Out of stock", inStock: false,
+      gasRunningW: 4000, gasPeakW: 4800,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "up to 7 hours at half load",
+      noiseDba: 62, weightLb: 72.7,
+      specs: "4,800 peak / 4,000 running watts · 224cc · up to 7 hours at half load · 62 dBA at quarter load (Northern Tool lists 70 dB) · 72.7 lb · fuel shut-off · TT-30R RV outlet",
+      link: "https://www.walmart.com/ip/WEN-Quiet-and-Lightweight-4800-Watt-RV-Ready-Portable-Inverter-Generator-with-Fuel-Shut-Off-56477i/3734751531",
+      reviewUrl: "/reviews/wen-56477i/"
+    },
+    "pulsar-pgd40isco": {
+      name: "Pulsar PGD40iSCO — Super Quiet Inverter Generator",
+      short: "PGD40iSCO",
+      price: 498, priceDisplay: "$498.00",
+      rating: "4.4 stars from 383 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3200, gasPeakW: 4000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "up to 4.5 hours at half load",
+      noiseDba: 60, weightLb: 47,
+      specs: "4,000 peak / 3,200 running watts · 145cc · up to 4.5 hours at half load · 60 dB (some listings say 59 dB) · 47 lb · CO Sentry · TT-30R RV outlet",
+      link: "https://www.walmart.com/ip/Pulsar-4000-Watt-Super-Quiet-Gas-Powered-Inverter-Generator-with-CO-Sentry/2973792774",
+      reviewUrl: "/reviews/pulsar-pgd40isco/"
+    },
+    "wen-56480ix": {
+      name: "WEN 56480iX — Electric Start Inverter Generator",
+      short: "56480iX",
+      price: 789.99, priceDisplay: "$789.99",
+      rating: "4.3 stars from 31 ratings",
+      stock: "Out of stock", inStock: false,
+      gasRunningW: 4000, gasPeakW: 4800,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "up to 7 hours at half load",
+      noiseDba: 62, weightLb: 77,
+      specs: "4,800 peak / 4,000 running watts · 224cc · electric start · up to 7 hours at half load · 62 dBA at quarter load (Northern Tool lists 70 dB) · 77 lb · CO Watchdog · TT-30R RV outlet",
+      link: "https://www.walmart.com/ip/WEN-4800-Watt-Portable-Inverter-Generator-Electric-Start-RV-Ready-Quiet-and-Lightweight-with-Fuel-Shut-Off-and-CO-Watchdog/1212826730",
+      reviewUrl: "/reviews/wen-56480ix/"
+    },
+    "powersmart-3800w": {
+      name: "PowerSmart 3800W Inverter Generator",
+      short: "3800W",
+      price: 389.99, priceDisplay: "$389.99",
+      rating: "4.3 stars from 249 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3200, gasPeakW: 3800,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: 59, weightLb: 52,
+      specs: "3,800 peak / 3,200 running watts · 143cc gas-only (model DB5068 — not the dual-fuel twin) · 59 dB · 52 lb",
+      link: "https://www.walmart.com/ip/PowerSmart-3800-Watt-Portable-Inverter-Generator-Super-Quiet-59dB-Gas-Powered-Engine-143cc/19692204617",
+      reviewUrl: "/reviews/powersmart-3800w-inverter-generator/"
+    },
+    "genmax-gm10500xit": {
+      name: "Genmax GM10500XiT — Tri-Fuel Open Frame Inverter Generator",
+      short: "GM10500XiT",
+      price: 1399.99, priceDisplay: "$1,399.99",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7800, gasPeakW: 10500,
+      propaneRunningW: 7000, propanePeakW: 9500, // manual figures — tri-fuel claim contested (listing says Dual Fuel)
+      runtime: "up to 13.5 hours on gasoline (per secondary sources)",
+      noiseDba: 74, weightLb: 123.5,
+      specs: "10,500 peak / 7,800 running watts on gasoline · tri-fuel per manual (9,500/7,000 propane, 8,500/6,250 natural gas) — listing says Dual Fuel, contested · 74 dBA · 123.5 lb · 50A outlet · ATS port",
+      link: "https://www.walmart.com/ip/10500W-Genmax-Tri-Fuel-Open-Frame-Inverter-Generator-Ats-Port-Low-Noise-CO-Safety-Sensor-Digital-Readout-50A-Outlet-RV-Construction-Household-Backup/20500253685",
+      reviewUrl: "/reviews/genmax-gm10500xit/"
+    },
+    "wen-gn400ix": {
+      name: "WEN GN400iX — Open Frame Inverter Generator",
+      short: "GN400iX",
+      price: 524.99, priceDisplay: "$524.99",
+      rating: "4.5 stars from 2 ratings",
+      stock: "Out of stock", inStock: false,
+      gasRunningW: 3500, gasPeakW: 4000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "7 hours at 50% load",
+      noiseDba: 68, weightLb: 70,
+      specs: "4,000 surge / 3,500 running watts · 212cc · 7 hours at 50% load · 68 dB per the listing (third-party sources cite 67 dBA) · 70 lb · CO Watchdog · TT-30R RV outlet",
+      link: "https://www.walmart.com/ip/WEN-RV-Ready-4000-Watt-Open-Frame-Inverter-Generator-with-CO-Watchdog-GN400iX/506908692",
+      reviewUrl: "/reviews/wen-gn400ix/"
+    },
+    "generac-gp3300i": {
+      name: "Generac GP3300i — Portable Inverter Generator",
+      short: "GP3300i",
+      price: 749, priceDisplay: "$749.00",
+      rating: "4.3 stars from 396 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 2500, gasPeakW: 3300,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "4.5 hours at 50% load / 7 hours at 25% load",
+      noiseDba: null, weightLb: 59.5,
+      specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
+      link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
+      reviewUrl: "/reviews/generac-gp3300i/"
+    },
+    "vtoman-jump-600x": {
+      name: "VTOMAN Jump 600X — Portable Power Station",
+      short: "Jump 600X",
+      price: 209.99, priceDisplay: "$209.99",
+      rating: "4.1 stars from 73 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 600, surgeW: 1200, batteryWh: 299, // pattern label — title says 268.8Wh; contested
+      runtime: null,
+      noiseDba: 0, weightLb: 9.92,
+      specs: "600W continuous / 1,200W surge · LiFePO4 · 9.92 lb · indoor-safe — capacity CONTESTED: pattern label says 299Wh, listing title says 268.8Wh",
+      link: "https://www.walmart.com/ip/VTOMAN-Jump-600X-Portable-Power-Station-600W-268-8Wh-LiFePO4-Battery-Solar-Generator-for-Home-Camping-Backup-Rvs-Outdoors/2641473565",
+      reviewUrl: "/reviews/vtoman-jump-600x/"
+    },
+    "jackery-300d-solar-bundle": {
+      name: "Jackery Explorer 300D — Portable Power Station with 40W Solar Panel",
+      short: "Explorer 300D + 40W Panel",
+      price: 229, priceDisplay: "$229.00",
+      rating: "4.6 stars from 16 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 300, surgeW: 600, batteryWh: 280, // Walmart figure — Jackery says 288Wh
+      runtime: null,
+      noiseDba: 0, weightLb: 5.5,
+      specs: "280Wh LiFePO4 (Jackery says 288Wh) · 300W output / 600W surge · 40W solar panel included · 5.5 lb · indoor-safe",
+      link: "https://www.walmart.com/ip/Jackery-Explorer-300D-Portable-Power-Station-40W-Solar-Panel-280Wh-LiFePO4-Battery-300W-Output-Multi-Device-Charging-Fast-Recharge-Compact-Power-Solu/19136570822",
+      reviewUrl: "/reviews/jackery-explorer-300d-solar-bundle/"
+    },
 
   };
 
@@ -1031,7 +1161,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Nov 30, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 1, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1138,7 +1268,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Nov 30, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 1, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

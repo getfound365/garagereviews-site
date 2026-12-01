@@ -137,6 +137,16 @@ const PAGES = [
   { file: 'compare/index.html', url: 'https://garagereviews.us/compare/', title: 'Compare All Generators' },
   { file: 'best-dual-fuel-generators-under-1000/index.html', url: 'https://garagereviews.us/best-dual-fuel-generators-under-1000/', title: 'Best Dual Fuel Generator Under $1000' },
   { file: 'videos/index.html', url: 'https://garagereviews.us/videos/', title: 'Video Reviews' },
+  { file: 'reviews/wen-56477i/index.html', url: 'https://garagereviews.us/reviews/wen-56477i/', title: 'WEN 56477i Review' },
+  { file: 'reviews/pulsar-pgd40isco/index.html', url: 'https://garagereviews.us/reviews/pulsar-pgd40isco/', title: 'Pulsar PGD40iSCO Review' },
+  { file: 'reviews/wen-56480ix/index.html', url: 'https://garagereviews.us/reviews/wen-56480ix/', title: 'WEN 56480iX Review' },
+  { file: 'reviews/powersmart-3800w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/powersmart-3800w-inverter-generator/', title: 'PowerSmart 3800W Inverter Generator Review' },
+  { file: 'reviews/genmax-gm10500xit/index.html', url: 'https://garagereviews.us/reviews/genmax-gm10500xit/', title: 'Genmax GM10500XiT Review' },
+  { file: 'reviews/wen-gn400ix/index.html', url: 'https://garagereviews.us/reviews/wen-gn400ix/', title: 'WEN GN400iX Review' },
+  { file: 'reviews/generac-gp3300i/index.html', url: 'https://garagereviews.us/reviews/generac-gp3300i/', title: 'Generac GP3300i Review' },
+  { file: 'reviews/tactacam-reveal-x-pro-3-0/index.html', url: 'https://garagereviews.us/reviews/tactacam-reveal-x-pro-3-0/', title: 'Tactacam Reveal X Pro 3.0 Review' },
+  { file: 'reviews/vtoman-jump-600x/index.html', url: 'https://garagereviews.us/reviews/vtoman-jump-600x/', title: 'VTOMAN Jump 600X Review' },
+  { file: 'reviews/jackery-explorer-300d-solar-bundle/index.html', url: 'https://garagereviews.us/reviews/jackery-explorer-300d-solar-bundle/', title: 'Jackery Explorer 300D Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;
