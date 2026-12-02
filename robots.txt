@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # AI search and assistant crawlers — explicitly allowed
 User-agent: GPTBot
