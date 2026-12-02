@@ -236,7 +236,7 @@
     ai4000s: {
       name: "Aceup Energy AI4000S — Inverter Generator",
       short: "AI4000S",
-      price: 379.99, priceDisplay: "$379.99",
+      price: 399.99, priceDisplay: "$399.99",
       rating: "4.3 stars from 170 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4000, // listing states 3,200 running watts; manual states 3,400
@@ -265,7 +265,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 503.79, priceDisplay: "$503.79",
+      price: 453.99, priceDisplay: "$453.99",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -567,7 +567,7 @@
     "pecron-f1000lfp": {
       name: "PECRON F1000LFP — Portable Power Station",
       short: "F1000LFP",
-      price: 469, priceDisplay: "$469",
+      price: 369, priceDisplay: "$369",
       rating: "4.3 stars from 14 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1500, surgeW: 3000, batteryWh: 960,
@@ -685,7 +685,7 @@
     "pulsar-pg12000b": {
       name: "Pulsar PG12000B — Dual Fuel Portable Generator",
       short: "PG12000B",
-      price: 1199, priceDisplay: "$1,199",
+      price: 899, priceDisplay: "$899",
       rating: "3.9 stars from 169 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12000,
@@ -921,7 +921,7 @@
     "wen-56477i": {
       name: "WEN 56477i — RV-Ready Inverter Generator",
       short: "56477i",
-      price: 568, priceDisplay: "$568.00",
+      price: 573, priceDisplay: "$573.00",
       rating: "4.4 stars from 77 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 4000, gasPeakW: 4800,
