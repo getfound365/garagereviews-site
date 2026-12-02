@@ -1,0 +1,16 @@
+{
+  "name": "garage-home-social-titles",
+  "versions": [
+    {
+      "version_id": "5c2ca855-3d12-4c5d-bab2-b58cb419aa02",
+      "percentage": 100
+    }
+  ],
+  "routes": [
+    "garagereviews.us/"
+  ],
+  "schedules": [],
+  "workers_dev": false,
+  "compatibility_date": "2026-01-01",
+  "bindings": []
+}

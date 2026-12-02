@@ -1,0 +1,26 @@
+{
+  "name": "garage-finder-insights",
+  "versions": [
+    {
+      "version_id": "9a487117-7907-477f-bfe5-3b7a26fad5ba",
+      "percentage": 100
+    }
+  ],
+  "routes": [
+    "garagereviews.us/generator-finder/matcher.js",
+    "garagereviews.us/dashboard/clicks/",
+    "garagereviews.us/api/finder-insights"
+  ],
+  "schedules": [
+    "23 12 * * *"
+  ],
+  "workers_dev": false,
+  "compatibility_date": "2026-01-01",
+  "bindings": [
+    {
+      "type": "d1",
+      "name": "DB",
+      "id": "6459518c-834c-4933-a2d8-1402514b5f62"
+    }
+  ]
+}
