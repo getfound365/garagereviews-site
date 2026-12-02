@@ -1,0 +1,27 @@
+{
+  "name": "garage-ask-evidence",
+  "versions": [
+    {
+      "version_id": "f653d8d1-4f9a-4c6d-95ac-85628c0577c4",
+      "percentage": 100
+    }
+  ],
+  "routes": [
+    "garagereviews.us/api/ask",
+    "garagereviews.us/ask/"
+  ],
+  "schedules": [],
+  "workers_dev": false,
+  "compatibility_date": "2026-01-01",
+  "bindings": [
+    {
+      "type": "ai",
+      "name": "AI"
+    },
+    {
+      "type": "d1",
+      "name": "SOURCES",
+      "id": "8958f70c-01fd-4e20-afc4-42f41a849e8a"
+    }
+  ]
+}
