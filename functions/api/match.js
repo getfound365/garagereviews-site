@@ -2248,7 +2248,7 @@ const ROSTER = [
     fit: "Dual-fuel open-frame at $629, in stock — 4,500 running watts with remote start, CO Alert and 120/240V. The trade is noise: 69 dB is loud for a campground. Propane watts are per DuroMax's spec sheet; the Walmart listing disagrees with itself on them. Sold by marketplace seller DuroMax Power, not shipped by Walmart.",
     status: "coming",
     video: null,
-    link: "https://www.walmart.com/ip/DuroMax-XP5500HX-5-500-Watt-Portable-Dual-Fuel-Gas-Propane-CO-Alert-Generator/284971250",
+    link: "https://walmrt.us/4zWg9KG",
     review_url: "/reviews/duromax-xp5500hx/",
   },
 

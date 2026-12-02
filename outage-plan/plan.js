@@ -1073,7 +1073,7 @@
       runtime: "up to 19 hours on gas at 25% load (9 hours at 50%); propane up to 15 hours at 25% load (8 hours at 50%)",
       noiseDba: 69, weightLb: 128,
       specs: "5,500 peak / 4,500 running watts on gas · 5,225 peak / 4,275 running on propane (per DuroMax — listing disagrees) · up to 19 hours at 25% load · 69 dB · 128 lb · CO Alert · remote start · 120/240V",
-      link: "https://www.walmart.com/ip/DuroMax-XP5500HX-5-500-Watt-Portable-Dual-Fuel-Gas-Propane-CO-Alert-Generator/284971250",
+      link: "https://walmrt.us/4zWg9KG",
       reviewUrl: "/reviews/duromax-xp5500hx/"
     },
     "dyna-glo-bfss30lpt-4p": {
@@ -1088,7 +1088,7 @@
       runtime: null,
       noiseDba: null, weightLb: null,
       specs: "30,000 BTU liquid propane blue flame vent-free wall heater · heats up to 1,000 sq ft · thermostat · no electricity required — keeps heating when the power is out · 100-lb propane tank or larger required (not included)",
-      link: "https://www.walmart.com/ip/Dyna-Glo-30-000-BTU-Liquid-Propane-Blue-Flame-Vent-Free-Thermostatic-Wall-Heater/969156959",
+      link: "https://walmrt.us/4A1CjLR",
       reviewUrl: "/reviews/dyna-glo-bfss30lpt-4p/"
     },
 
