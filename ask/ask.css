@@ -9,6 +9,7 @@ main h1 span { color: #ff6a00; }
 
 .ask-box {
   background: #fff;
+  color: #1a1a1a;
   border: 1px solid #e9e4d8;
   border-radius: 24px;
   padding: 1.3rem 1.4rem;
@@ -62,6 +63,7 @@ main h1 span { color: #ff6a00; }
 
 .ask-status {
   background: #fff;
+  color: #1a1a1a;
   border: 1px solid #e9e4d8;
   border-left: 4px solid #ff6a00;
   border-radius: 14px;
@@ -72,6 +74,7 @@ main h1 span { color: #ff6a00; }
 
 .answer-card {
   background: #fff;
+  color: #1a1a1a;
   border: 1px solid #e9e4d8;
   border-radius: 24px;
   padding: 1.3rem 1.4rem;
@@ -89,6 +92,7 @@ main h1 span { color: #ff6a00; }
 
 .idk-card {
   background: #fff3e0;
+  color: #1a1a1a;
   border: 1px solid #e9e4d8;
   border-left: 4px solid #ff6a00;
   border-radius: 22px;
