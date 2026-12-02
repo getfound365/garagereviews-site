@@ -147,6 +147,11 @@ const PAGES = [
   { file: 'reviews/tactacam-reveal-x-pro-3-0/index.html', url: 'https://garagereviews.us/reviews/tactacam-reveal-x-pro-3-0/', title: 'Tactacam Reveal X Pro 3.0 Review' },
   { file: 'reviews/vtoman-jump-600x/index.html', url: 'https://garagereviews.us/reviews/vtoman-jump-600x/', title: 'VTOMAN Jump 600X Review' },
   { file: 'reviews/jackery-explorer-300d-solar-bundle/index.html', url: 'https://garagereviews.us/reviews/jackery-explorer-300d-solar-bundle/', title: 'Jackery Explorer 300D Review' },
+  { file: 'reviews/ecoflow-delta-3-plus/index.html', url: 'https://garagereviews.us/reviews/ecoflow-delta-3-plus/', title: 'EcoFlow DELTA 3 Plus Review' },
+  { file: 'reviews/dyna-glo-bfss30lpt-4p/index.html', url: 'https://garagereviews.us/reviews/dyna-glo-bfss30lpt-4p/', title: 'Dyna-Glo BFSS30LPT-4P 30,000 BTU Propane Wall Heater Review' },
+  { file: 'reviews/lzbeitem-8x12-shed/index.html', url: 'https://garagereviews.us/reviews/lzbeitem-8x12-shed/', title: "LZBEITEM 8'x12' Outdoor Metal Storage Shed Review" },
+  { file: 'reviews/duromax-xp5500hx/index.html', url: 'https://garagereviews.us/reviews/duromax-xp5500hx/', title: 'DuroMax XP5500HX Review' },
+  { file: 'reviews/pabimia-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/pabimia-2-person-infrared-sauna/', title: 'PABIMIA 2-Person Infrared Sauna Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;

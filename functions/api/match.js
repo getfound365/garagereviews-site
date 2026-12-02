@@ -159,6 +159,14 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // comment + fit copy. Jackery 300D capacity 280Wh per Walmart (Jackery says
 // 288Wh) — battery_wh is 280. Tactacam Reveal X Pro 3.0 is not backup-power
 // gear and stays out of the matcher (KB + deal watcher only).
+// Dec 2, 2026: +2 models from the day's verified review pages
+// (delta-3-plus, duromax-xp5500hx). Prices/stock as of Dec 2, 2026.
+// DELTA 3 Plus has NO buyer ratings published on the EcoFlow listing.
+// DuroMax propane watts are per DuroMax's spec sheet — the Walmart listing
+// disagrees with itself on them (labels fuel "Gasoline" only, specs table
+// numbers match the propane column). Dyna-Glo heater, LZBEITEM shed and
+// PABIMIA sauna are not backup-power gear and stay out of the matcher
+// (KB + deal watcher only; heater is in the outage plan only).
 
 const ROSTER = [
   {
@@ -2189,6 +2197,60 @@ const ROSTER = [
     link: "https://www.walmart.com/ip/Jackery-Explorer-300D-Portable-Power-Station-40W-Solar-Panel-280Wh-LiFePO4-Battery-300W-Output-Multi-Device-Charging-Fast-Recharge-Compact-Power-Solu/19136570822",
     review_url: "/reviews/jackery-explorer-300d-solar-bundle/",
   },
+  {
+    id: "delta-3-plus",
+    name: "EcoFlow DELTA 3 Plus — Portable Power Station",
+    short: "DELTA 3 Plus",
+    price: 719,
+    price_display: "$719.00",
+    rating: "No ratings yet",
+    rating_value: 0,
+    rating_count: 0,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 1024,
+    continuous_w: 1800,
+    surge_w: 3600,
+    solar_input_w: 1000, // 1,000W MPPT (2 ports, 500W max each)
+    runtime_h: null,
+    noise_dba: 0, // no engine — EcoFlow rates it under 30 dB below 600W
+    weight_lb: 27.6,
+    specs: "1,024Wh LiFePO4 expandable to 5kWh · 1,800W continuous / 3,600W surge (2,200W X-Boost) · 1,000W solar input · under-10ms UPS · 27.6 lb · indoor-safe",
+    fit: "The mid-size EcoFlow at $719 (was $799), in stock at EcoFlow US — 1,024Wh and 1,800W continuous with under-10ms UPS switchover. No buyer ratings published yet on the EcoFlow listing, so the score is unproven. Buy link is the EcoFlow US affiliate link (Awin).",
+    status: "coming",
+    video: null,
+    link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fdelta-3-plus-portable-power-station",
+    review_url: "/reviews/ecoflow-delta-3-plus/",
+  },
+  {
+    id: "duromax-xp5500hx",
+    name: "DuroMax XP5500HX — Dual Fuel Portable Generator",
+    short: "XP5500HX",
+    price: 629,
+    price_display: "$629.00",
+    rating: "4.7 stars from 266 ratings",
+    rating_value: 4.7,
+    rating_count: 266,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 5500,
+    gas_running_w: 4500,
+    propane_peak_w: 5225, // DuroMax spec-sheet figure — the Walmart listing disagrees with itself on propane watts
+    propane_running_w: 4275, // DuroMax spec-sheet figure — the Walmart listing disagrees with itself on propane watts
+    runtime_h: "up to 19 hours on gas at 25% load (9 hours at 50%); propane up to 15 hours at 25% load (8 hours at 50%)",
+    noise_dba: 69,
+    weight_lb: 128,
+    specs: "5,500 peak / 4,500 running watts on gas · 5,225 peak / 4,275 running on propane (per DuroMax — listing disagrees) · up to 19 hours at 25% load · 69 dB · 128 lb · CO Alert · remote start · 120/240V",
+    fit: "Dual-fuel open-frame at $629, in stock — 4,500 running watts with remote start, CO Alert and 120/240V. The trade is noise: 69 dB is loud for a campground. Propane watts are per DuroMax's spec sheet; the Walmart listing disagrees with itself on them. Sold by marketplace seller DuroMax Power, not shipped by Walmart.",
+    status: "coming",
+    video: null,
+    link: "https://www.walmart.com/ip/DuroMax-XP5500HX-5-500-Watt-Portable-Dual-Fuel-Gas-Propane-CO-Alert-Generator/284971250",
+    review_url: "/reviews/duromax-xp5500hx/",
+  },
 
 ];
 
@@ -2459,7 +2521,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push("In stock on Walmart (checked Dec 1, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 2, 2026)" : "In stock on Walmart (checked Dec 2, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -2534,7 +2596,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 1, 2026",
+      checked: "Dec 2, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );

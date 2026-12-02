@@ -105,6 +105,13 @@
   // review pages that day. OOS models carry inStock false; Genmax tri-fuel
   // contested (manual vs listing Dual Fuel); VTOMAN 299Wh vs 268.8Wh contested;
   // Jackery 280Wh (Walmart) vs 288Wh (Jackery).
+  // Dec 2, 2026: +3 models (delta-3-plus, duromax-xp5500hx,
+  // dyna-glo-bfss30lpt-4p) — all verified from the live review pages that
+  // day. DELTA 3 Plus has NO buyer ratings published; DuroMax propane watts
+  // per DuroMax's spec sheet (Walmart listing disagrees with itself).
+  // Dyna-Glo is a HEATER (type "heater") — backup heat with no electricity
+  // needed, not a generator: it renders through the heater branch below,
+  // never through the watts fit check.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -1042,6 +1049,48 @@
       link: "https://www.walmart.com/ip/Jackery-Explorer-300D-Portable-Power-Station-40W-Solar-Panel-280Wh-LiFePO4-Battery-300W-Output-Multi-Device-Charging-Fast-Recharge-Compact-Power-Solu/19136570822",
       reviewUrl: "/reviews/jackery-explorer-300d-solar-bundle/"
     },
+    "delta-3-plus": {
+      name: "EcoFlow DELTA 3 Plus — Portable Power Station",
+      short: "DELTA 3 Plus",
+      price: 719, priceDisplay: "$719.00",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      continuousW: 1800, surgeW: 3600, batteryWh: 1024,
+      runtime: null,
+      noiseDba: 0, weightLb: 27.6,
+      specs: "1,024 Wh LiFePO4 battery · 1,800W continuous / 3,600W surge (2,200W X-Boost) · 1,000W solar input · under-10ms UPS · 27.6 lb · indoor-safe",
+      link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fdelta-3-plus-portable-power-station",
+      reviewUrl: "/reviews/ecoflow-delta-3-plus/"
+    },
+    "duromax-xp5500hx": {
+      name: "DuroMax XP5500HX — Dual Fuel Portable Generator",
+      short: "XP5500HX",
+      price: 629, priceDisplay: "$629.00",
+      rating: "4.7 stars from 266 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 4500, gasPeakW: 5500,
+      propaneRunningW: 4275, propanePeakW: 5225, // per DuroMax spec sheet — Walmart listing disagrees with itself on propane watts
+      runtime: "up to 19 hours on gas at 25% load (9 hours at 50%); propane up to 15 hours at 25% load (8 hours at 50%)",
+      noiseDba: 69, weightLb: 128,
+      specs: "5,500 peak / 4,500 running watts on gas · 5,225 peak / 4,275 running on propane (per DuroMax — listing disagrees) · up to 19 hours at 25% load · 69 dB · 128 lb · CO Alert · remote start · 120/240V",
+      link: "https://www.walmart.com/ip/DuroMax-XP5500HX-5-500-Watt-Portable-Dual-Fuel-Gas-Propane-CO-Alert-Generator/284971250",
+      reviewUrl: "/reviews/duromax-xp5500hx/"
+    },
+    "dyna-glo-bfss30lpt-4p": {
+      name: "Dyna-Glo BFSS30LPT-4P — 30,000 BTU Propane Wall Heater",
+      short: "BFSS30LPT-4P",
+      type: "heater",
+      price: 241.36, priceDisplay: "$241.36",
+      rating: "4.6 stars from 43 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "30,000 BTU liquid propane blue flame vent-free wall heater · heats up to 1,000 sq ft · thermostat · no electricity required — keeps heating when the power is out · 100-lb propane tank or larger required (not included)",
+      link: "https://www.walmart.com/ip/Dyna-Glo-30-000-BTU-Liquid-Propane-Blue-Flame-Vent-Free-Thermostatic-Wall-Heater/969156959",
+      reviewUrl: "/reviews/dyna-glo-bfss30lpt-4p/"
+    },
 
   };
 
@@ -1161,7 +1210,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 1, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 2, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1198,6 +1247,11 @@
       // the watts fit check on it: effectiveWatts is null here by design.
       fitEl.className = "fit unknown";
       fitEl.innerHTML = "<strong>This is a transfer switch, not a generator.</strong> It does not generate power — it safely connects a portable generator (up to 7,500W) to 10 home circuits. Pair it with a generator from the roster; the switch alone runs nothing.";
+    } else if (m.type === "heater") {
+      // A heater generates no electricity — it heats without power. Never run
+      // the watts fit check on it: effectiveWatts is null here by design.
+      fitEl.className = "fit ok";
+      fitEl.innerHTML = "<strong>This is a heater, not a generator.</strong> It does not generate power — it puts out 30,000 BTU of blue flame heat for up to 1,000 sq ft with no electricity at all, so it keeps heating when the power is out. Pair it with a generator from the roster if you also need electricity.";
     } else if (jobWatts) {
       if (runW >= jobWatts) {
         fitEl.className = "fit ok";
@@ -1222,6 +1276,8 @@
     }
     if (m.type === "transfer-switch") {
       $("runs-note").textContent = "A transfer switch does not generate power — pair it with a portable generator (up to 7,500W) and have it installed by a licensed electrician.";
+    } else if (m.type === "heater") {
+      $("runs-note").textContent = "No electricity needed — it heats during an outage. It needs a 100-lb propane tank or larger with a two-stage regulator (not included).";
     } else if (isStation) {
       $("runs-note").textContent = "A power station runs a fridge for hours, not days — recharge it from the wall or a solar panel between uses.";
     } else if (m.runtime) {
@@ -1246,6 +1302,8 @@
     }
     $("cost-extra").textContent = m.type === "transfer-switch"
       ? "That is the switch kit only. A generator to feed it, and electrician installation, are extra and are not priced here."
+      : m.type === "heater"
+      ? "That is the heater only. A 100-lb propane tank, two-stage regulator and qualified installation are extra and are not priced here."
       : "That is the unit only. Fuel, extension cords, and — for whole-home use — an electrician-installed transfer switch are extra and are not priced here.";
 
     // 4. SAFETY BASICS — from the review pages (iGen4500DF review,
@@ -1256,6 +1314,11 @@
         "<li><strong>Have it installed by a licensed electrician.</strong> A transfer switch is wired into your home's panel — this is not a DIY job.</li>" +
         "<li><strong>Never backfeed.</strong> Never plug a generator into a wall outlet to feed the house. A transfer switch is the safe way to power home circuits from a generator.</li>" +
         "<li><strong>Stay under 7,500W.</strong> The switch is rated for 30 amps / 7,500W max — do not feed it with a larger generator.</li>";
+    } else if (m.type === "heater") {
+      safetyEl.innerHTML =
+        "<li><strong>Have it installed by a qualified installer, gas supplier, or service agency.</strong> This is a vent-free gas heater — installation is not a DIY job.</li>" +
+        "<li><strong>Check local rules first.</strong> Vent-free rules vary by state and locality, and this heater is not for sale in California or Canada.</li>" +
+        "<li><strong>It has a built-in oxygen depletion sensor.</strong> Dyna-Glo describes it as safe indoor supplemental heat — follow the manual's clearances and ventilation guidance.</li>";
     } else if (isStation) {
       safetyEl.innerHTML =
         "<li><strong>No fuel, no fumes — safe indoors.</strong> This is a battery power station, not an engine. There is no exhaust and no carbon-monoxide risk.</li>" +
@@ -1268,7 +1331,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 1, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 2, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");
