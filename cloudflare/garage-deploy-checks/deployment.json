@@ -1,0 +1,26 @@
+{
+  "name": "garage-deploy-checks",
+  "versions": [
+    {
+      "version_id": "ddc8cbc4-a65e-47cc-a3ed-8cdbfe6c881b",
+      "percentage": 100
+    }
+  ],
+  "routes": [],
+  "schedules": [
+    "17 * * * *"
+  ],
+  "workers_dev": true,
+  "compatibility_date": "2026-01-01",
+  "bindings": [
+    {
+      "type": "secret_text",
+      "name": "HOOK_SECRET"
+    },
+    {
+      "type": "kv_namespace",
+      "name": "RUNS",
+      "namespace_id": "190c4f2505d448dc8d6e8031b464fc5f"
+    }
+  ]
+}
