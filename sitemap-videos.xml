@@ -587,4 +587,24 @@
       <video:publication_date>2026-11-18T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://garagereviews.us/videos/saunacloud-custom-infrared-sauna-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/NWA4eTOjljU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SaunaCloud Custom Infrared Sauna Review — Built for Your Room</video:title>
+      <video:description>Full video review of the SaunaCloud custom infrared sauna: built to order in California, Sierra, Atlas, and Atlas One lines, free 3D design, and an itemized proposal in 1–2 days.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/NWA4eTOjljU</video:player_loc>
+      <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/saunacloud-custom-infrared-sauna-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/A79eYX5Q12g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SaunaCloud Custom Infrared Sauna — Built for Your Room</video:title>
+      <video:description>Short: the SaunaCloud custom infrared sauna — built for your exact room.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/A79eYX5Q12g</video:player_loc>
+      <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
