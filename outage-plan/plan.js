@@ -109,6 +109,11 @@
   // dyna-glo-bfss30lpt-4p) — all verified from the live review pages that
   // day. DELTA 3 Plus has NO buyer ratings published; DuroMax propane watts
   // per DuroMax's spec sheet (Walmart listing disagrees with itself).
+  // Dec 3, 2026: +3 models (jackery-explorer-2000-v2-12v-cable-bundle,
+  // pulsar-pg5250bco, maxpeedingrods-mxr2350) — all verified from the live
+  // review pages that day. Jackery bundle is a PREORDER (released Dec 5,
+  // arrives Dec 11) — stock "Preorder", inStock false, never shown as in
+  // stock. Pulsar weight NOT published on the listing (null).
   // Dyna-Glo is a HEATER (type "heater") — backup heat with no electricity
   // needed, not a generator: it renders through the heater branch below,
   // never through the watts fit check.
@@ -1076,6 +1081,47 @@
       link: "https://walmrt.us/4zWg9KG",
       reviewUrl: "/reviews/duromax-xp5500hx/"
     },
+    "jackery-explorer-2000-v2-12v-bundle": {
+      name: "Jackery Explorer 2000 v2 + 12V Cable Bundle — Portable Power Station",
+      short: "Explorer 2000 v2 12V Bundle",
+      price: 999, priceDisplay: "$999.00",
+      rating: "4.8 stars from 225 ratings",
+      stock: "Preorder — released Dec 5, arrives Dec 11", inStock: false,
+      continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle title says 2,036Wh — rounding difference
+      runtime: null,
+      noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
+      specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
+      link: "https://walmrt.us/4jixJUp",
+      reviewUrl: "/reviews/jackery-explorer-2000-v2-12v-cable-bundle/"
+    },
+    "pulsar-pg5250bco": {
+      name: "Pulsar PG5250BCO — Dual Fuel Portable Generator",
+      short: "PG5250BCO",
+      price: 524, priceDisplay: "$524.00",
+      rating: "4.3 stars from 354 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 4250, gasPeakW: 5250,
+      propaneRunningW: 3850, propanePeakW: 4750,
+      runtime: "up to 10 hours at half load on gas",
+      noiseDba: 73.5, weightLb: null, // weight NOT published on the listing
+      specs: "5,250 peak / 4,250 running watts on gas · 4,750 peak / 3,850 running on propane · up to 10 hours at half load · 73.5 dB · CO Sentry · Switch & Go fuel switching · 120/240V · weight not published",
+      link: "https://walmrt.us/4kVZRhn",
+      reviewUrl: "/reviews/pulsar-pg5250bco/"
+    },
+    "maxpeedingrods-mxr2350": {
+      name: "Maxpeedingrods MXR2350 — Inverter Generator",
+      short: "MXR2350",
+      price: 259, priceDisplay: "$259.00",
+      rating: "4.4 stars from 186 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1800, gasPeakW: 2350,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "4 hours at 50% load (4.8 hours at quarter load, per the manual)",
+      noiseDba: 58, weightLb: 33,
+      specs: "2,350 peak / 1,800 running watts · 79.7cc · 58 dB at 7 m / 25% load · <3% THD pure sine wave · parallel-ready, cables in the box · 33 lb",
+      link: "https://walmrt.us/4g4lmsL",
+      reviewUrl: "/reviews/maxpeedingrods-mxr2350/"
+    },
     "dyna-glo-bfss30lpt-4p": {
       name: "Dyna-Glo BFSS30LPT-4P — 30,000 BTU Propane Wall Heater",
       short: "BFSS30LPT-4P",
@@ -1210,7 +1256,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 2, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 3, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1228,7 +1274,9 @@
       $("buy-stock-note").hidden = false;
       $("buy-stock-note").textContent = m.altLink
         ? "The Walmart listing is out of stock right now — the eBay option above is in stock. Check the listing before you buy."
-        : "This one is out of stock on Walmart right now — check the listing before you buy, or re-run the finder for an in-stock option.";
+        : (m.stock.indexOf("Preorder") === 0
+          ? "This one is on preorder — " + m.stock + ". It is not in stock yet; check the listing before you buy."
+          : "This one is out of stock on Walmart right now — check the listing before you buy, or re-run the finder for an in-stock option.");
     } else {
       $("buy-stock-note").hidden = true;
     }
@@ -1331,7 +1379,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 2, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 3, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

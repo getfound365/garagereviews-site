@@ -161,6 +161,14 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // gear and stays out of the matcher (KB + deal watcher only).
 // Dec 2, 2026: +2 models from the day's verified review pages
 // (delta-3-plus, duromax-xp5500hx). Prices/stock as of Dec 2, 2026.
+// Dec 3, 2026: +3 models from the day's verified review pages
+// (jackery-explorer-2000-v2-12v-cable-bundle, pulsar-pg5250bco,
+// maxpeedingrods-mxr2350). Prices/stock as of Dec 3, 2026. The Jackery
+// bundle is a PREORDER (released Dec 5, arrives Dec 11) — stock "out" with
+// a preorder stock_display, same pattern as jackery2000v2. Pulsar weight
+// NOT published on the listing (null, never guessed). Saunas and toolboxes
+// are not backup-power gear and stay out of the matcher (KB + deal watcher
+// only).
 // DELTA 3 Plus has NO buyer ratings published on the EcoFlow listing.
 // DuroMax propane watts are per DuroMax's spec sheet — the Walmart listing
 // disagrees with itself on them (labels fuel "Gasoline" only, specs table
@@ -2251,6 +2259,85 @@ const ROSTER = [
     link: "https://walmrt.us/4zWg9KG",
     review_url: "/reviews/duromax-xp5500hx/",
   },
+  {
+    id: "jackery-explorer-2000-v2-12v-cable-bundle",
+    name: "Jackery Explorer 2000 v2 + 12V Cable Bundle — Portable Power Station",
+    short: "Explorer 2000 v2 12V Bundle",
+    price: 999,
+    price_display: "$999.00",
+    rating: "4.8 stars from 225 ratings",
+    rating_value: 4.8,
+    rating_count: 225,
+    stock: "out", // PREORDER — released Dec 5, arrives Dec 11; same "out" + preorder stock_display pattern as the jackery2000v2 solar-bundle entry
+    stock_display: "Preorder — released Dec 5, arrives Dec 11",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 2042, // Jackery maker figure; bundle title lists 2,036Wh — rounding difference
+    continuous_w: 2200,
+    surge_w: 4400,
+    solar_input_w: null, // bundle includes a 12V car-charging cable, no solar panel; solar input watts not verified — never invent one
+    runtime_h: null,
+    noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
+    weight_lb: 39.5,
+    specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
+    fit: "The $999 preorder bundle — the same 2,042Wh / 2,200W station as the $1,349 solar-bundle page, with a 12V car-charging cable instead of a panel. Preorder at Walmart as of Dec 3, 2026 — released Dec 5, arrives Dec 11. 4.8 stars from 225 ratings.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4jixJUp",
+    review_url: "/reviews/jackery-explorer-2000-v2-12v-cable-bundle/",
+  },
+  {
+    id: "pulsar-pg5250bco",
+    name: "Pulsar PG5250BCO — Dual Fuel Portable Generator",
+    short: "PG5250BCO",
+    price: 524,
+    price_display: "$524.00",
+    rating: "4.3 stars from 354 ratings",
+    rating_value: 4.3,
+    rating_count: 354,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 5250,
+    gas_running_w: 4250,
+    propane_peak_w: 4750,
+    propane_running_w: 3850,
+    runtime_h: "up to 10 hours at half load on gas",
+    noise_dba: 73.5,
+    weight_lb: null, // weight NOT published on the listing — never invent one
+    specs: "5,250 peak / 4,250 running watts on gas · 4,750 peak / 3,850 running on propane · up to 10 hours at half load · 73.5 dB · CO Sentry · Switch & Go fuel switching · 120/240V · weight not published",
+    fit: "Dual-fuel open-frame at $524, in stock, ships today — 4,250 running watts with CO Sentry and Switch & Go fuel switching while running. The trade is noise: 73.5 dB and recoil start. Weight is not published on the listing.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4kVZRhn",
+    review_url: "/reviews/pulsar-pg5250bco/",
+  },
+  {
+    id: "maxpeedingrods-mxr2350",
+    name: "Maxpeedingrods MXR2350 — Inverter Generator",
+    short: "MXR2350",
+    price: 259,
+    price_display: "$259.00",
+    rating: "4.4 stars from 186 ratings",
+    rating_value: 4.4,
+    rating_count: 186,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 2350,
+    gas_running_w: 1800,
+    runtime_h: "4 hours at 50% load (4.8 hours at quarter load, per the manual)",
+    noise_dba: 58,
+    weight_lb: 33,
+    specs: "2,350 peak / 1,800 running watts · 79.7cc · 58 dB at 7 m / 25% load · <3% THD pure sine wave · parallel-ready, cables in the box · 33 lb",
+    fit: "Gas-only inverter at $259 (was $499), in stock — 1,800 running watts in a 33 lb package with parallel-ready cables in the box. 58 dB and under 3% THD, safe for sensitive electronics.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4g4lmsL",
+    review_url: "/reviews/maxpeedingrods-mxr2350/",
+  },
 
 ];
 
@@ -2521,7 +2608,8 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 2, 2026)" : "In stock on Walmart (checked Dec 2, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 3, 2026)" : "In stock on Walmart (checked Dec 3, 2026)");
+  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 3, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -2596,7 +2684,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 2, 2026",
+      checked: "Dec 3, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );

@@ -152,6 +152,14 @@ const PAGES = [
   { file: 'reviews/lzbeitem-8x12-shed/index.html', url: 'https://garagereviews.us/reviews/lzbeitem-8x12-shed/', title: "LZBEITEM 8'x12' Outdoor Metal Storage Shed Review" },
   { file: 'reviews/duromax-xp5500hx/index.html', url: 'https://garagereviews.us/reviews/duromax-xp5500hx/', title: 'DuroMax XP5500HX Review' },
   { file: 'reviews/pabimia-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/pabimia-2-person-infrared-sauna/', title: 'PABIMIA 2-Person Infrared Sauna Review' },
+  { file: 'reviews/jackery-explorer-2000-v2-12v-cable-bundle/index.html', url: 'https://garagereviews.us/reviews/jackery-explorer-2000-v2-12v-cable-bundle/', title: 'Jackery Explorer 2000 v2 + 12V Cable Bundle Review' },
+  { file: 'reviews/pulsar-pg5250bco/index.html', url: 'https://garagereviews.us/reviews/pulsar-pg5250bco/', title: 'Pulsar PG5250BCO Review' },
+  { file: 'reviews/maxpeedingrods-mxr2350/index.html', url: 'https://garagereviews.us/reviews/maxpeedingrods-mxr2350/', title: 'Maxpeedingrods MXR2350 Review' },
+  { file: 'reviews/hyper-tough-hyper-stack-3-piece-toolbox/index.html', url: 'https://garagereviews.us/reviews/hyper-tough-hyper-stack-3-piece-toolbox/', title: 'Hyper Tough Hyper Stack 3-Piece Rolling Toolbox Review' },
+  { file: 'reviews/lifepro-rejuvacure-1-person-sauna/index.html', url: 'https://garagereviews.us/reviews/lifepro-rejuvacure-1-person-sauna/', title: 'LifePro RejuvaCure 1-Person Infrared Sauna Review' },
+  { file: 'reviews/dynamic-elite-1-person-sauna/index.html', url: 'https://garagereviews.us/reviews/dynamic-elite-1-person-sauna/', title: 'Dynamic Saunas Elite 1-Person Far Infrared Sauna Review' },
+  { file: 'reviews/seizeen-5-drawer-rolling-tool-chest/index.html', url: 'https://garagereviews.us/reviews/seizeen-5-drawer-rolling-tool-chest/', title: 'Seizeen 5-Drawer Rolling Tool Chest Review' },
+  { file: 'reviews/bupplee-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/bupplee-2-person-infrared-sauna/', title: 'BUPPLEE 2-Person Far Infrared Sauna Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;
