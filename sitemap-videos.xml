@@ -667,4 +667,44 @@
       <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://garagereviews.us/videos/barnett-demun-tri-strike-review-2/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DO8kCIsnABc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Barnett Demun Tri Strike — Is It Worth It for Backyard Targets?</video:title>
+      <video:description>Full video review of the Barnett Demun Tri Strike pistol crossbow: 180 feet per second, a 50-pound draw, and a patented three-shot magazine — and whether it's worth it for backyard targets.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/DO8kCIsnABc</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/barnett-demun-tri-strike-short-2/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/hdHp4QrEMtA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Barnett Demun Tri Strike — Not a Hunting Crossbow?</video:title>
+      <video:description>Short: the Barnett Demun Tri Strike looks like a hunting crossbow — it isn't one. Barnett doesn't recommend it for any game at all.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/hdHp4QrEMtA</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/easyhawk-shed-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Od1nJomECUQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EasyHawk 14x12 Steel Shed — Is It Worth It for Storage?</video:title>
+      <video:description>Full video review of the EasyHawk 14x12 steel shed: just over 150 square feet, lockable double doors, and no windows at all — and whether it's worth it for storage.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Od1nJomECUQ</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/easyhawk-shed-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/dxKZYCTiAXI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EasyHawk 14x12 Steel Shed — No Windows?</video:title>
+      <video:description>Short: the EasyHawk 14x12 steel shed — just over 150 square feet, lockable double doors, and no windows at all.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/dxKZYCTiAXI</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
