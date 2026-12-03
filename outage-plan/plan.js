@@ -22,8 +22,8 @@
   // igen12000dfc, igen2800dfc, igen5000c, xp13000hx, igen5000). Prices/stock
   // as of Nov 20, 2026. Also reconciled to the live site: wen4750w +
   // wendf472 flipped to out of stock, g1200sg back in stock, 310CRK
-  // $491.71 -> $453.99 (all verified on the live site Nov 20, 2026).
-  // Nov 21, 2026: 310CRK $453.99 -> $479 (Walmart), eBay listing sold out;
+  // $491.71 -> $479.00 (all verified on the live site Nov 20, 2026).
+  // Nov 21, 2026: 310CRK $479.00 -> $479 (Walmart), eBay listing sold out;
   // river2pro out of stock (verified live Nov 21, 2026).
   // Nov 21, 2026: +5 models from the day's verified review pages
   // (anker-solix-c1000x-gen2, wen-df680ix, wen-df480ix, wen-56360i,
@@ -272,7 +272,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 453.99, priceDisplay: "$453.99",
+      price: 479.00, priceDisplay: "$479.00",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -549,7 +549,7 @@
       short: "WGen7500DFc",
       price: 949, priceDisplay: "$949",
       rating: "4.7 stars from 6,064 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "Preorder — releases Dec 5", inStock: false,
       gasRunningW: 7500, gasPeakW: 9500,
       propaneRunningW: 6750, propanePeakW: 8550,
       runtime: "up to 11 hours on gas at 25% load",
@@ -563,7 +563,7 @@
       short: "Jackery Explorer 2000 v2",
       price: 1349, priceDisplay: "$1,349",
       rating: "4.5 stars from 300 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "Preorder — releases Dec 5", inStock: false,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle name says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker, 45 dB at full load — no single operating figure verified
@@ -681,7 +681,7 @@
       short: "Explorer 2000 v2 Solar Bundle",
       price: 999, priceDisplay: "$999",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: null, batteryWh: 2042, // surge wattage NOT stated on the Jackery page — never invent one
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -694,7 +694,7 @@
       short: "PG12000B",
       price: 899, priceDisplay: "$899",
       rating: "3.9 stars from 169 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12000,
       propaneRunningW: 9500, propanePeakW: 12000, // Pulsar's spec table lists 9,500W running for BOTH fuels — quoted as listed
       runtime: "up to 12 hours at 50% load",
@@ -708,7 +708,7 @@
       short: "PGX60BiSRCO",
       price: 799, priceDisplay: "$799",
       rating: "4.6 stars from 36 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 5400, gasPeakW: 6000,
       propaneRunningW: 4600, propanePeakW: 5400,
       runtime: "up to 6.5 hours at 50% load on gas",
@@ -900,7 +900,7 @@
     "a-ipower-10700w": {
       name: "A-iPower 10700W — Electric Start Portable Generator",
       short: "10700W",
-      price: 999, priceDisplay: "$999.00",
+      price: 1149.99, priceDisplay: "$1,149.99",
       rating: "4.6 stars from 5 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: 10700,
@@ -972,7 +972,7 @@
       short: "3800W",
       price: 389.99, priceDisplay: "$389.99",
       rating: "4.3 stars from 249 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 3200, gasPeakW: 3800,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -986,7 +986,7 @@
       short: "GM10500XiT",
       price: 1399.99, priceDisplay: "$1,399.99",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 7800, gasPeakW: 10500,
       propaneRunningW: 7000, propanePeakW: 9500, // manual figures — tri-fuel claim contested (listing says Dual Fuel)
       runtime: "up to 13.5 hours on gasoline (per secondary sources)",
@@ -1026,8 +1026,8 @@
     "vtoman-jump-600x": {
       name: "VTOMAN Jump 600X — Portable Power Station",
       short: "Jump 600X",
-      price: 209.99, priceDisplay: "$209.99",
-      rating: "4.1 stars from 73 ratings",
+      price: 229.99, priceDisplay: "$229.99",
+      rating: "4.1 stars from 74 ratings",
       stock: "In stock", inStock: true,
       continuousW: 600, surgeW: 1200, batteryWh: 299, // pattern label — title says 268.8Wh; contested
       runtime: null,
