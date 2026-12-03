@@ -420,11 +420,11 @@
   <url>
     <loc>https://garagereviews.us/videos/ecoflow-delta-3-classical-review/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/W29bLqE680w/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3giMmXErNCI/hqdefault.jpg</video:thumbnail_loc>
       <video:title>EcoFlow DELTA 3 Classical 1000 — Is It Worth It for Short Outages?</video:title>
       <video:description>Full video review of the EcoFlow DELTA 3 Classical 1000 portable power station: 1,024Wh, 1,800W output, 45-minute fast charge, and whether it's worth it for short outages.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/W29bLqE680w</video:player_loc>
-      <video:publication_date>2026-11-23T00:00:00-06:00</video:publication_date>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/3giMmXErNCI</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -530,11 +530,11 @@
   <url>
     <loc>https://garagereviews.us/videos/ecoflow-delta-3-classical-short/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/toYYcHU-bWM/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wyQBcqXIiCU/hqdefault.jpg</video:thumbnail_loc>
       <video:title>EcoFlow DELTA 3 Classical — Power Outage Essential?</video:title>
       <video:description>Short: the EcoFlow DELTA 3 Classical keeps the essentials running in a power outage.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/toYYcHU-bWM</video:player_loc>
-      <video:publication_date>2026-11-23T00:00:00-06:00</video:publication_date>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/wyQBcqXIiCU</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -605,6 +605,66 @@
       <video:description>Short: the SaunaCloud custom infrared sauna — built for your exact room.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/A79eYX5Q12g</video:player_loc>
       <video:publication_date>2026-11-26T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/pabimia-2-person-infrared-sauna-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/X8qwNmItYmg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>PABIMIA 2-Person Infrared Sauna — 5 Stars From Only 4 Reviews?</video:title>
+      <video:description>Full video review of the PABIMIA 2-person infrared sauna: 1500W carbon heat, up to 149°F, Wi-Fi and Bluetooth app control, a standard 120V plug-in — and a five-star rating from only four buyers.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/X8qwNmItYmg</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/pabimia-2-person-infrared-sauna-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-9yTfNREsDw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>PABIMIA 2-Person Sauna — 5 Stars From 4 Buyers?</video:title>
+      <video:description>Short: the PABIMIA 2-person infrared sauna — a five-star rating from only four buyers.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/-9yTfNREsDw</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/jackery-explorer-1000-v2-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Wbxi13xjx5Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Jackery Explorer 1000 v2 — Is It Worth It for Quiet Indoor Backup?</video:title>
+      <video:description>Full video review of the Jackery Explorer 1000 v2 portable power station: 1,070Wh of LiFePO4 storage, 1,500W output, 400W solar input — and whether it's worth it for quiet indoor backup.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Wbxi13xjx5Q</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/jackery-explorer-1000-v2-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3Coz3xx4mLQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Jackery Explorer 1000 v2 — Silent Power for Outages?</video:title>
+      <video:description>Short: the Jackery Explorer 1000 v2 — the highest-rated power station in the roster, quiet enough to sleep next to.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/3Coz3xx4mLQ</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/pulsar-pgd40isco-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Wgt4FSs3A7I/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Pulsar PGD40iSCO Review — 4,000 Watts You Can Actually Carry?</video:title>
+      <video:description>Full video review of the Pulsar PGD40iSCO inverter generator: 4,000 peak watts and 3,200 running watts in a 47-pound package, with a CO sensor that shuts it down before it can hurt you.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Wgt4FSs3A7I</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/pulsar-pgd40isco-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/SoDifV8oYSM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Pulsar PGD40iSCO — 47 Pounds, 4,000 Watts?</video:title>
+      <video:description>Short: the Pulsar PGD40iSCO — 4,000 peak watts, forty-seven pounds, and a CO sensor that shuts it down before it can hurt you.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/SoDifV8oYSM</video:player_loc>
+      <video:publication_date>2026-12-02T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
