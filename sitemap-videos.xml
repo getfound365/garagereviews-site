@@ -2,6 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://garagereviews.us/reviews/jackery-explorer-2000-v2-12v-cable-bundle/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OzZNn5pL8aM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Jackery Explorer 2000 v2 + 12V Cable Bundle — Is It Worth It for Car-Charged Backup?</video:title>
+      <video:description>Full video review of the Jackery Explorer 2000 v2 + 12V Cable Bundle portable power station: 2,042Wh of LiFePO4 battery, 2,200W of continuous output, a 12V car-charging cable, and whether it is worth it for car-charged backup.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/OzZNn5pL8aM</video:player_loc>
+      <video:publication_date>2026-12-03T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pc5uSDJ3MRY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Jackery Explorer 2000 v2 + 12V Cable Bundle — Garage Reviews Short</video:title>
+      <video:description>Short: the Jackery Explorer 2000 v2 + 12V Cable Bundle — the highest-rated power station in the roster, 4.8 stars from 225 buyers, and it recharges from your car.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/pc5uSDJ3MRY</video:player_loc>
+      <video:publication_date>2026-12-03T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://garagereviews.us/reviews/ecoflow-delta-3-max/</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Nnw0stLyvKg/hqdefault.jpg</video:thumbnail_loc>
