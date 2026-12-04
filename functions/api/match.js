@@ -169,6 +169,18 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // NOT published on the listing (null, never guessed). Saunas and toolboxes
 // are not backup-power gear and stay out of the matcher (KB + deal watcher
 // only).
+// Dec 4, 2026: +5 models from the day's verified review pages
+// (champion-201169-tri-fuel-generator, ecoflow-delta-3-ultra,
+// be-power-4700w-dual-fuel-inverter-generator,
+// all-power-g10000egl-dual-fuel-generator,
+// a-ipower-2300w-inverter-generator). Prices/stock as of Dec 4, 2026.
+// Champion is verified TRI-FUEL (gas/propane/natural gas) but the matcher
+// has no tri-fuel bucket, so it sits in dual-fuel; specs + fit carry the
+// third fuel. DELTA 3 Ultra has NO buyer ratings published and no published
+// surge watts (null). BE Power runtime/noise/weight/outlets NOT published
+// (nulls). All Power propane running watts + noise + weight NOT published
+// (nulls). Plunge Chill is not backup-power gear and stays out of the
+// matcher (KB + deal watcher only; Mr. Heater is in the outage plan only).
 // DELTA 3 Plus has NO buyer ratings published on the EcoFlow listing.
 // DuroMax propane watts are per DuroMax's spec sheet — the Walmart listing
 // disagrees with itself on them (labels fuel "Gasoline" only, specs table
@@ -2338,6 +2350,139 @@ const ROSTER = [
     link: "https://walmrt.us/4g4lmsL",
     review_url: "/reviews/maxpeedingrods-mxr2350/",
   },
+  {
+    id: "champion-201169-tri-fuel-generator",
+    name: "Champion 201169 — 6500W Tri-Fuel Generator",
+    short: "201169",
+    price: 999,
+    price_display: "$999.00",
+    rating: "4.8 stars from 129 ratings",
+    rating_value: 4.8,
+    rating_count: 129,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
+    type: "open-frame",
+    gas_peak_w: 8125,
+    gas_running_w: 6500,
+    propane_peak_w: 7500,
+    propane_running_w: 6000,
+    runtime_h: "up to 12 hours at 50% load on gas; 6.5 hours at 50% load on propane",
+    noise_dba: 74,
+    weight_lb: 206,
+    specs: "8,125 peak / 6,500 running watts on gas · 7,500 / 6,000 on propane · 6,875 / 5,500 on natural gas · up to 12 hours at 50% load on gas · 74 dBA · 206 lb · CO Shield · electric start · 120/240V",
+    fit: "The tri-fuel pick at $999, in stock — 6,500 running watts on gas with propane and natural gas as backups, CO Shield and electric start. The trade is noise and weight: 74 dBA and 206 lb, and it is a conventional (non-inverter) unit under 5% THD. Sold by Champion Power Equipment (marketplace).",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4tFkYGP",
+    review_url: "/reviews/champion-201169-tri-fuel-generator/",
+  },
+  {
+    id: "ecoflow-delta-3-ultra",
+    name: "EcoFlow DELTA 3 Ultra — Portable Power Station",
+    short: "DELTA 3 Ultra",
+    price: 1369,
+    price_display: "$1,369.00",
+    rating: "No ratings yet",
+    rating_value: 0,
+    rating_count: 0,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 3072,
+    continuous_w: 3600,
+    surge_w: null, // surge watts not published on the EcoFlow listing — never invent one
+    solar_input_w: 800,
+    runtime_h: null,
+    noise_dba: null, // no operating-noise figure published on the EcoFlow listing
+    weight_lb: 72,
+    specs: "3,072Wh LiFePO4 · 3,600W continuous output · 800W solar input · 120V only, no 240V · fixed battery, no expansion · 72 lb · indoor-safe",
+    fit: "The biggest EcoFlow station at $1,369 (was $1,599), in stock at EcoFlow US — 3,072Wh and 3,600W continuous with a TT-30 RV outlet. Limits, stated plainly: 120V only, fixed battery with no expansion, 800W solar cap, and EcoFlow says limited stock with no restock planned. No buyer ratings published yet. Buy link is the EcoFlow US affiliate link (Awin).",
+    status: "coming",
+    video: null,
+    link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fecoflow-delta-3-ultra-portable-power-station-3072wh",
+    review_url: "/reviews/ecoflow-delta-3-ultra/",
+  },
+  {
+    id: "be-power-4700w-dual-fuel-inverter-generator",
+    name: "BE Power 4700W — Dual-Fuel Inverter Generator",
+    short: "4700W",
+    price: 1399.99,
+    price_display: "$1,399.99",
+    rating: "4.6 stars from 5 ratings",
+    rating_value: 4.6,
+    rating_count: 5,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "inverter",
+    gas_peak_w: 4700,
+    gas_running_w: 4000,
+    propane_peak_w: 3800,
+    propane_running_w: 3500,
+    runtime_h: null, // runtime NOT published on the listing — never invent one
+    noise_dba: null, // noise NOT published on the listing
+    weight_lb: null, // weight NOT published on the listing
+    specs: "4,700 peak / 4,000 running watts on gas · 3,800 peak / 3,500 running on propane · 160cc · electric start · CO detector · runtime, noise, weight and outlets not published",
+    fit: "Dual-fuel inverter at $1,399.99, in stock — 4,000 running watts with electric start and a CO detector. Honest catches: only 5 ratings, and the listing publishes no runtime, noise, weight or outlet figures. It also sits above the site's $950–$1,350 lead band for big generators.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4Bck5bl",
+    review_url: "/reviews/be-power-4700w-dual-fuel-inverter-generator/",
+  },
+  {
+    id: "all-power-g10000egl-dual-fuel-generator",
+    name: "All Power G10000EGL — Dual Fuel Generator",
+    short: "G10000EGL",
+    price: 1250,
+    price_display: "$1,250.00",
+    rating: "4.8 stars from 4 ratings",
+    rating_value: 4.8,
+    rating_count: 4,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 10000,
+    gas_running_w: 7000,
+    propane_peak_w: 8500,
+    propane_running_w: null, // propane running watts NOT published on the listing — only the 8,500W peak
+    runtime_h: "11 hours (load level not stated)",
+    noise_dba: null, // noise NOT published on the listing
+    weight_lb: null, // weight NOT published on the listing
+    specs: "10,000W peak on gas · 8,500W peak on propane · 7,000W continuous · 458cc · 11-hour runtime · noise and weight not published · $49.97 freight shipping",
+    fit: "10,000W dual-fuel home backup at $1,250, in stock — 7,000W continuous with an 11-hour runtime, sold by Walmart.com. Honest catches: only 4 ratings, and the two sources diverge on them (Bazaarvoice 4.5 from the same 2 reviews); noise and weight are not published, and freight shipping adds $49.97 at the door.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4fg1geU",
+    review_url: "/reviews/all-power-g10000egl-dual-fuel-generator/",
+  },
+  {
+    id: "a-ipower-2300w-inverter-generator",
+    name: "A-iPower 2300W — Portable Inverter Generator",
+    short: "2300W",
+    price: 575,
+    price_display: "$575.00",
+    rating: "4.5 stars from 270 ratings",
+    rating_value: 4.5,
+    rating_count: 270,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 2300,
+    gas_running_w: 1800,
+    runtime_h: "Up to 9 hours at 25% load",
+    noise_dba: 61,
+    weight_lb: 40.8,
+    specs: "2,300 peak / 1,800 running watts · 80cc · 61 dBA · 40.8 lb · up to 9 hours at 25% load · pure sine wave under 3% THD · CO Sensor Shutdown · parallel-ready, cables included · wheel kit",
+    fit: "Lightweight gas-only inverter at $575, in stock — 1,800 running watts in a 40.8 lb package with a wheel kit and parallel cables in the box. 61 dBA and under 3% THD, safe for sensitive electronics, with the strongest owner base in this batch (270 ratings). Sold by SALESNOW (marketplace).",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4AsNdLD",
+    review_url: "/reviews/a-ipower-2300w-inverter-generator/",
+  },
 
 ];
 
@@ -2608,7 +2753,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 3, 2026)" : "In stock on Walmart (checked Dec 3, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 4, 2026)" : "In stock on Walmart (checked Dec 4, 2026)");
   else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 3, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
@@ -2684,7 +2829,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 3, 2026",
+      checked: "Dec 4, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );
