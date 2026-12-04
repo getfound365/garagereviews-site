@@ -117,6 +117,17 @@
   // Dyna-Glo is a HEATER (type "heater") — backup heat with no electricity
   // needed, not a generator: it renders through the heater branch below,
   // never through the watts fit check.
+  // Dec 4, 2026: +6 models (champion-201169-tri-fuel-generator,
+  // ecoflow-delta-3-ultra, be-power-4700w-dual-fuel-inverter-generator,
+  // all-power-g10000egl-dual-fuel-generator,
+  // a-ipower-2300w-inverter-generator, mr-heater-mhvfrd30ngt) — all
+  // verified from the live review pages that day. Mr. Heater is a HEATER
+  // (type "heater") — backup heat with no electricity needed, not a
+  // generator: it renders through the heater branch below, never through
+  // the watts fit check. DELTA 3 Ultra has NO buyer ratings published and
+  // no published surge watts (null). BE Power runtime/noise/weight/outlets
+  // NOT published (nulls). All Power propane running watts + noise +
+  // weight NOT published (nulls).
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -233,7 +244,7 @@
     gxs4300i: {
       name: "A-iPower GXS4300i — Inverter Generator",
       short: "GXS4300i",
-      price: 499.99, priceDisplay: "$499.99",
+      price: 599.99, priceDisplay: "$599.99",
       rating: "4.8 stars from 72 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3450, gasPeakW: 4300,
@@ -458,7 +469,7 @@
     "anker-solix-c1000x-gen2": {
       name: "Anker SOLIX C1000X Gen 2 — Portable Power Station",
       short: "SOLIX C1000X Gen 2",
-      price: 499.99, priceDisplay: "$499.99",
+      price: 599.99, priceDisplay: "$599.99",
       rating: "4.5 stars from 57 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 2000, surgeW: null, batteryWh: 1024, // surge CONTESTED: 2,400W marketing vs 3,000W spec table — never pick one
@@ -554,7 +565,7 @@
       short: "WGen7500DFc",
       price: 949, priceDisplay: "$949",
       rating: "4.7 stars from 6,064 ratings",
-      stock: "Preorder — releases Dec 5", inStock: false,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 7500, gasPeakW: 9500,
       propaneRunningW: 6750, propanePeakW: 8550,
       runtime: "up to 11 hours on gas at 25% load",
@@ -568,7 +579,7 @@
       short: "Jackery Explorer 2000 v2",
       price: 1349, priceDisplay: "$1,349",
       rating: "4.5 stars from 300 ratings",
-      stock: "Preorder — releases Dec 5", inStock: false,
+      stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle name says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker, 45 dB at full load — no single operating figure verified
@@ -618,7 +629,7 @@
     "greenworks-60v-2000w-inverter": {
       name: "Greenworks 60V 2000W 4-Slot Battery Inverter",
       short: "Greenworks 60V Inverter",
-      price: 748, priceDisplay: "$748",
+      price: 699.99, priceDisplay: "$699.99",
       rating: "4.2 stars from 20 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2000, surgeW: 3000, batteryWh: null, // inverter-only: 0 Ah built in; up to 1,728Wh with the owner's own 60V batteries
@@ -1137,6 +1148,90 @@
       link: "https://walmrt.us/4A1CjLR",
       reviewUrl: "/reviews/dyna-glo-bfss30lpt-4p/"
     },
+    "champion-201169": {
+      name: "Champion 201169 — 6500W Tri-Fuel Generator",
+      short: "201169",
+      price: 999, priceDisplay: "$999.00",
+      rating: "4.8 stars from 129 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 6500, gasPeakW: 8125,
+      propaneRunningW: 6000, propanePeakW: 7500,
+      runtime: "up to 12 hours at 50% load on gas; 6.5 hours at 50% load on propane",
+      noiseDba: 74, weightLb: 206,
+      specs: "8,125 peak / 6,500 running watts on gas · 7,500 / 6,000 on propane · 6,875 / 5,500 on natural gas · up to 12 hours at 50% load on gas · 74 dBA · 206 lb · CO Shield · electric start · 120/240V",
+      link: "https://walmrt.us/4tFkYGP",
+      reviewUrl: "/reviews/champion-201169-tri-fuel-generator/"
+    },
+    "ecoflow-delta-3-ultra": {
+      name: "EcoFlow DELTA 3 Ultra — Portable Power Station",
+      short: "DELTA 3 Ultra",
+      price: 1369, priceDisplay: "$1,369.00",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      continuousW: 3600, surgeW: null, batteryWh: 3072, // surge watts not published on the EcoFlow listing — never invent one
+      runtime: null,
+      noiseDba: null, weightLb: 72, // no operating-noise figure published on the EcoFlow listing
+      specs: "3,072Wh LiFePO4 · 3,600W continuous output · 800W solar input · 120V only, no 240V · fixed battery, no expansion · 72 lb · indoor-safe",
+      link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fecoflow-delta-3-ultra-portable-power-station-3072wh",
+      reviewUrl: "/reviews/ecoflow-delta-3-ultra/"
+    },
+    "be-power-4700w": {
+      name: "BE Power 4700W — Dual-Fuel Inverter Generator",
+      short: "4700W",
+      price: 1399.99, priceDisplay: "$1,399.99",
+      rating: "4.6 stars from 5 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 4000, gasPeakW: 4700,
+      propaneRunningW: 3500, propanePeakW: 3800,
+      runtime: null,
+      noiseDba: null, weightLb: null, // runtime, noise and weight NOT published on the listing
+      specs: "4,700 peak / 4,000 running watts on gas · 3,800 peak / 3,500 running on propane · 160cc · electric start · CO detector · runtime, noise, weight and outlets not published",
+      link: "https://walmrt.us/4Bck5bl",
+      reviewUrl: "/reviews/be-power-4700w-dual-fuel-inverter-generator/"
+    },
+    "all-power-g10000egl": {
+      name: "All Power G10000EGL — Dual Fuel Generator",
+      short: "G10000EGL",
+      price: 1250, priceDisplay: "$1,250.00",
+      rating: "4.8 stars from 4 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7000, gasPeakW: 10000,
+      propaneRunningW: null, propanePeakW: 8500, // propane running watts NOT published on the listing — only the 8,500W peak
+      runtime: "11 hours (load level not stated)",
+      noiseDba: null, weightLb: null, // noise and weight NOT published on the listing
+      specs: "10,000W peak on gas · 8,500W peak on propane · 7,000W continuous · 458cc · 11-hour runtime · noise and weight not published · $49.97 freight shipping",
+      link: "https://walmrt.us/4fg1geU",
+      reviewUrl: "/reviews/all-power-g10000egl-dual-fuel-generator/"
+    },
+    "a-ipower-2300w": {
+      name: "A-iPower 2300W — Portable Inverter Generator",
+      short: "2300W",
+      price: 575, priceDisplay: "$575.00",
+      rating: "4.5 stars from 270 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1800, gasPeakW: 2300,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "Up to 9 hours at 25% load",
+      noiseDba: 61, weightLb: 40.8,
+      specs: "2,300 peak / 1,800 running watts · 80cc · 61 dBA · 40.8 lb · up to 9 hours at 25% load · pure sine wave under 3% THD · CO Sensor Shutdown · parallel-ready, cables included · wheel kit",
+      link: "https://walmrt.us/4AsNdLD",
+      reviewUrl: "/reviews/a-ipower-2300w-inverter-generator/"
+    },
+    "mr-heater-mhvfrd30ngt": {
+      name: "Mr. Heater MHVFRD30NGT — 30,000 BTU Radiant Natural Gas Heater",
+      short: "MHVFRD30NGT",
+      type: "heater",
+      price: 219.99, priceDisplay: "$219.99 (was $239.99)",
+      rating: "4.44 stars from 86 reviews",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "30,000 BTU radiant natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · 99.9% efficiency · ODS shutoff · battery ignition · not approved for California or Canada",
+      link: "https://walmrt.us/4CyuzDo",
+      reviewUrl: "/reviews/mr-heater-30000-btu-radiant-natural-gas-heater/"
+    },
 
   };
 
@@ -1256,7 +1351,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 3, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 4, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1379,7 +1474,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 3, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 4, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");
