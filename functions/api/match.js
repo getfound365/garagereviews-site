@@ -401,7 +401,7 @@ const ROSTER = [
     name: "A-iPower GXS4300i — Inverter Generator",
     short: "GXS4300i",
     price: 599.99,
-    price_display: "$499.99",
+    price_display: "$599.99",
     rating: "4.8 stars from 72 ratings",
     rating_value: 4.8,
     rating_count: 72,
@@ -417,7 +417,7 @@ const ROSTER = [
     noise_dba: null, // DISPUTED: 62 dB per A-iPower spec sheet (at half load) vs 52 dBA advertised on Walmart — never pick one
     weight_lb: 48.9,
     specs: "4,300 peak / 3,450 running watts · gas inverter · CO sensor · electric start · 48.9 lb · up to 9.5 hours at 25% load",
-    fit: "A mid-size inverter with a CO sensor and electric start at $499.99 (was $599.99 Nov 27) — but the noise figure is disputed (62 dB spec sheet vs 52 dBA listing), so do not buy it for quiet campground use on the claim alone. Thin review pool: 72 ratings.",
+    fit: "A mid-size inverter with a CO sensor and electric start at $599.99 (was $499.99 Nov 27–Dec 3, 2026) — but the noise figure is disputed (62 dB spec sheet vs 52 dBA listing), so do not buy it for quiet campground use on the claim alone. Thin review pool: 72 ratings.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3VG15CZ",
@@ -1027,7 +1027,7 @@ const ROSTER = [
     rating_value: 4.5,
     rating_count: 300,
     stock: "out",
-    stock_display: "Preorder — releases Dec 5",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042, // Jackery maker figure; bundle name says 2,036Wh — rounding difference
@@ -1038,7 +1038,7 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker, 45 dB at full load — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle name says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 0–100% in about 1.7 hours · 4,000 cycles",
-    fit: "The big Jackery station — 2,200W continuous for a fridge plus more, with a sub-20ms UPS. Preorder at Walmart as of Dec 3, 2026 — released Dec 5, arrives Dec 15 (the $1,189 variant was out of stock as of Nov 24 and was not re-checked); the Pecron F1000LFP at $369 is the in-stock alternative for smaller loads. Jackery direct lists the unit-only version at $999 pre-order, shipping Dec 14.",
+    fit: "The big Jackery station — 2,200W continuous for a fridge plus more, with a sub-20ms UPS. Out of stock at Walmart as of Dec 4, 2026 (the $1,189 variant was out of stock as of Nov 24 and was not re-checked); the Pecron F1000LFP at $369 is the in-stock alternative for smaller loads. Jackery direct lists the unit-only version at $999 pre-order, shipping Dec 14.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kuPEYW", // bare /ip/ URL — no slugged URL on the listing
@@ -1129,8 +1129,8 @@ const ROSTER = [
     id: "greenworks-60v-2000w-inverter",
     name: "Greenworks 60V 2000W 4-Slot Battery Inverter",
     short: "Greenworks 60V Inverter",
-    price: 748,
-    price_display: "$748",
+    price: 699.99,
+    price_display: "$699.99",
     rating: "4.2 stars from 20 ratings",
     rating_value: 4.2,
     rating_count: 20,
@@ -1146,7 +1146,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions not published anywhere found — never invent them
     specs: "2,000W continuous / 3,000W surge inverter — BATTERIES NOT INCLUDED (0 Ah built in; up to 1,728Wh with the owner's own 60V batteries) · 3 AC outlets · 1,500W fast charger · smart LCD + Bluetooth app",
-    fit: "NOT a standalone power station — an inverter for owners who already own Greenworks 60V batteries, and only for them: with no batteries it does absolutely nothing. Do not compare its $748 against standalone stations as if it were one; the complete Pecron F1000LFP at $469 is the cheaper way into a 1,500W station with a battery included.",
+    fit: "NOT a standalone power station — an inverter for owners who already own Greenworks 60V batteries, and only for them: with no batteries it does absolutely nothing. Do not compare its $699.99 (was $748.00) against standalone stations as if it were one; the complete Pecron F1000LFP at $469 is the cheaper way into a 1,500W station with a battery included.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3WQIwwi",
