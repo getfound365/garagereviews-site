@@ -2,6 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://garagereviews.us/reviews/a-ipower-gxs4300i/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/a5MStEnKmp0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>A-iPower GXS4300i — The Highest-Rated Inverter in Our Batch?</video:title>
+      <video:description>Full video review of the A-iPower GXS4300i inverter generator: 4,300 peak watts, 3,450 running watts, CO sensor, electric start, and whether it is the highest-rated inverter in our batch.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/a5MStEnKmp0</video:player_loc>
+      <video:publication_date>2026-12-04T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TUO-N9zN3vE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>A-iPower GXS4300i — The Highest-Rated Inverter in Our Batch? — Garage Reviews Short</video:title>
+      <video:description>Short: the A-iPower GXS4300i — the highest-rated inverter in our batch, 4.8 stars from 72 buyers, keeps the essentials running when the power goes out.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/TUO-N9zN3vE</video:player_loc>
+      <video:publication_date>2026-12-04T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://garagereviews.us/best-inverter-generator/</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/_vztJuSepDY/hqdefault.jpg</video:thumbnail_loc>
