@@ -18,7 +18,7 @@
     { name: "Pulsar G1200SG", url: "/reviews/pulsar-g1200sg/", cat: "Generators", price: "$179" },
     { name: "EcoFlow DELTA 3 Classical 1000", url: "/reviews/ecoflow-delta-3-classical-1000/", cat: "Generators", price: "$479.00" },
     { name: "Jackery Explorer 1000 v2", url: "/reviews/jackery-explorer-1000-v2/", cat: "Generators", price: "$589" },
-    { name: "A-iPower GXS4300i", url: "/reviews/a-ipower-gxs4300i/", cat: "Generators", price: "$499.99" },
+    { name: "A-iPower GXS4300i", url: "/reviews/a-ipower-gxs4300i/", cat: "Generators", price: "$599.99" },
     { name: "Aceup Energy AI4000S", url: "/reviews/aceup-energy-ai4000s/", cat: "Generators", price: "$399.99" },
     { name: "WEN 4750W Generator 56475", url: "/reviews/wen-4750w-56475/", cat: "Generators", price: "$525" },
     { name: "WEN DF472", url: "/reviews/wen-df472/", cat: "Generators", price: "$499.52" },
