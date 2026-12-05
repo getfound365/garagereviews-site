@@ -2,6 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://garagereviews.us/reviews/pulsar-g1200sg/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WXGLFXjUEk4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Pulsar G1200SG Review — Is the Cheapest Generator in Our Batch Worth It?</video:title>
+      <video:description>Full video review of the Pulsar G1200SG 2-stroke generator: 1,200 peak watts, 900 running watts, 40:1 gas/oil mix, and whether the cheapest generator in our batch is worth it.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/WXGLFXjUEk4</video:player_loc>
+      <video:publication_date>2026-12-05T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/obV4LVIE-HM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Pulsar G1200SG Review — Is the Cheapest Generator in Our Batch Worth It? — Garage Reviews Short</video:title>
+      <video:description>Short: the Pulsar G1200SG — the cheapest generator in our batch at $179, 4.0 stars from 326 buyers — and whether it is worth the gamble.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/obV4LVIE-HM</video:player_loc>
+      <video:publication_date>2026-12-05T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://garagereviews.us/reviews/a-ipower-gxs4300i/</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/a5MStEnKmp0/hqdefault.jpg</video:thumbnail_loc>
