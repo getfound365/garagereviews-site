@@ -174,6 +174,7 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // be-power-4700w-dual-fuel-inverter-generator,
 // all-power-g10000egl-dual-fuel-generator,
 // a-ipower-2300w-inverter-generator). Prices/stock as of Dec 4, 2026.
+// Dec 5, 2026: +1 model (firman-p03613-gas-generator) — verified from the live review page that day. Firman is gas-only (no propane fields in the matcher); runtime, tank size, weight, noise and outlets NOT published (nulls). Prices/stock as of Dec 5, 2026.
 // Champion is verified TRI-FUEL (gas/propane/natural gas) but the matcher
 // has no tri-fuel bucket, so it sits in dual-fuel; specs + fit carry the
 // third fuel. DELTA 3 Ultra has NO buyer ratings published and no published
@@ -1119,8 +1120,8 @@ const ROSTER = [
     rating: "4.6 stars from 5 ratings",
     rating_value: 4.6,
     rating_count: 5,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2048,
@@ -1131,7 +1132,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: 48.5,
     specs: "2,048Wh LiFePO4 battery · 2,400W continuous / 4,800W surge · 500W solar input · <10ms EPS · 48.5 lb · 3,500+ cycles",
-    fit: "No fuel, no fumes, safe indoors — 2,400W of clean power in a 48.5 lb box at $659.99, the same price as the Bailibatt 2000W but with a stated 2,048Wh battery the Bailibatt listing never states. Flag: Walmart's Brand field reads FFpower, not OUKITEL — the seller is OUKITEL-Official-US. Thin review base (4.6 stars from 5 ratings), so the rating is early, not proven.",
+    fit: "No fuel, no fumes, safe indoors — 2,400W of clean power in a 48.5 lb box at the $659.99 last live price, the same price as the Bailibatt 2000W but with a stated 2,048Wh battery the Bailibatt listing never states. Flag: Walmart's Brand field reads FFpower, not OUKITEL — the seller is OUKITEL-Official-US. Thin review base (4.6 stars from 5 ratings), so the rating is early, not proven. Out of stock at Walmart as of Dec 5, 2026 — no price shown.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tjxDzd",
@@ -1239,7 +1240,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions NOT stated on the listing — never invent them
     specs: "1,024Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · sub-10ms UPS · 6,000 cycles to 70%+ · 50-min Emergency Charge",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at the $659.99 last live price is the step up to 2,400W — out of stock as of Dec 5, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49ge811",
@@ -1303,8 +1304,8 @@ const ROSTER = [
     id: "pulsar-pg12000b",
     name: "Pulsar PG12000B — Dual Fuel Portable Generator",
     short: "PG12000B",
-    price: 899,
-    price_display: "$899",
+    price: 1091.47,
+    price_display: "$1,091.47",
     rating: "3.9 stars from 169 ratings",
     rating_value: 3.9,
     rating_count: 169,
@@ -1320,7 +1321,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209,
     specs: "12,000 peak / 9,500 running watts · dual fuel · up to 12 hours at 50% load · 74 dB · 14-50R transfer-switch outlet · 209 lb",
-    fit: "12,000 peak / 9,500 running watts for $899 (was $1,299) — the most watts per dollar in today's set while it was in stock, sold by Pulsar Products Inc. Out of stock at Walmart as of Dec 3, 2026. Flags, stated plainly: NO carbon-monoxide auto-shutoff (Pulsar's own spec table says so), and a CARB conflict — the Walmart title says CARB Approved while Pulsar's spec sheet says CARB Certified: No. Not an inverter and not parallel capable. The weakest rating in today's set (3.9 stars from 169 ratings), with both poles quoted on the review page.",
+    fit: "12,000 peak / 9,500 running watts for $1,091.47 (was $1,299) — the most watts per dollar in today's set while it was in stock, sold by Pulsar Products Inc. Out of stock at Walmart as of Dec 5, 2026. Flags, stated plainly: NO carbon-monoxide auto-shutoff (Pulsar's own spec table says so), and a CARB conflict — the Walmart title says CARB Approved while Pulsar's spec sheet says CARB Certified: No. Not an inverter and not parallel capable. The weakest rating in today's set (3.9 stars from 169 ratings), with both poles quoted on the review page.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4j7EvuI", // verified resolving to item 695477131
@@ -1875,8 +1876,8 @@ const ROSTER = [
     rating: "No ratings yet",
     rating_value: 0,
     rating_count: 0,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Listing not found",
     fuel: "gas",
     type: "inverter",
     gas_peak_w: 5500,
@@ -1887,7 +1888,7 @@ const ROSTER = [
     noise_dba: null, // no verified noise figure on the listing — never invent one
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "5,500 peak / 3,800 running watts · hybrid battery-boost · CO sensor · EPA certified · RV / home / emergency",
-    fit: "New brand on the site — a hybrid inverter with a battery boost, 3,800 running watts at $799.99, in stock. Honest catch: Amazon sells the same unit for $639.99, $160 less, through Dec 1 — check both before you buy. No reviews yet.",
+    fit: "New brand on the site — a hybrid inverter with a battery boost, 3,800 running watts at the $799.99 last live price. The Walmart listing was not found Dec 5, 2026. Honest catch: Amazon sells the same unit for $639.99, $160 less, through Dec 1 — check both before you buy. No reviews yet.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Portable-Hybrid-Inverter-Generator-GENMAX-GM5500iHD-5500W-Peak-3800W-Rated-CO-Sensor-Ultra-Quiet-EPA-Certified-for-RV-Home-Emergency-Use/20334160178",
@@ -2167,8 +2168,8 @@ const ROSTER = [
     id: "vtoman-jump-600x",
     name: "VTOMAN Jump 600X — Portable Power Station",
     short: "Jump 600X",
-    price: 229.99,
-    price_display: "$229.99",
+    price: 249.99,
+    price_display: "$249.99",
     rating: "4.1 stars from 74 ratings",
     rating_value: 4.1,
     rating_count: 74,
@@ -2184,7 +2185,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no engine
     weight_lb: 9.92,
     specs: "600W continuous / 1,200W surge · LiFePO4 · 9.92 lb · indoor-safe — capacity CONTESTED: pattern label says 299Wh, listing title says 268.8Wh",
-    fit: "The small-station pick at $229.99 (was $479.98), in stock. 600W continuous covers laptops, phones, router and lights — but the capacity is contested (299Wh pattern label vs 268.8Wh title), so treat runtime estimates as approximate.",
+    fit: "The small-station pick at $249.99 (was $479.98), in stock. 600W continuous covers laptops, phones, router and lights — but the capacity is contested (299Wh pattern label vs 268.8Wh title), so treat runtime estimates as approximate.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/VTOMAN-Jump-600X-Portable-Power-Station-600W-268-8Wh-LiFePO4-Battery-Solar-Generator-for-Home-Camping-Backup-Rvs-Outdoors/2641473565",
@@ -2280,8 +2281,8 @@ const ROSTER = [
     rating: "4.8 stars from 225 ratings",
     rating_value: 4.8,
     rating_count: 225,
-    stock: "out", // PREORDER — released Dec 5, arrives Dec 11; same "out" + preorder stock_display pattern as the jackery2000v2 solar-bundle entry
-    stock_display: "Preorder — released Dec 5, arrives Dec 11",
+    stock: "in",
+    stock_display: "In stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042, // Jackery maker figure; bundle title lists 2,036Wh — rounding difference
@@ -2292,7 +2293,7 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-    fit: "The $999 preorder bundle — the same 2,042Wh / 2,200W station as the $1,349 solar-bundle page, with a 12V car-charging cable instead of a panel. Preorder at Walmart as of Dec 3, 2026 — released Dec 5, arrives Dec 11. 4.8 stars from 225 ratings.",
+    fit: "The $999 bundle — the same 2,042Wh / 2,200W station as the $1,349 solar-bundle page, with a 12V car-charging cable instead of a panel. In stock at Walmart as of Dec 5, 2026 — released Dec 5, arrives Dec 10–11. 4.8 stars from 225 ratings.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4jixJUp",
@@ -2354,8 +2355,8 @@ const ROSTER = [
     id: "champion-201169-tri-fuel-generator",
     name: "Champion 201169 — 6500W Tri-Fuel Generator",
     short: "201169",
-    price: 999,
-    price_display: "$999.00",
+    price: 1048.49,
+    price_display: "$1,048.49",
     rating: "4.8 stars from 129 ratings",
     rating_value: 4.8,
     rating_count: 129,
@@ -2371,7 +2372,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 206,
     specs: "8,125 peak / 6,500 running watts on gas · 7,500 / 6,000 on propane · 6,875 / 5,500 on natural gas · up to 12 hours at 50% load on gas · 74 dBA · 206 lb · CO Shield · electric start · 120/240V",
-    fit: "The tri-fuel pick at $999, in stock — 6,500 running watts on gas with propane and natural gas as backups, CO Shield and electric start. The trade is noise and weight: 74 dBA and 206 lb, and it is a conventional (non-inverter) unit under 5% THD. Sold by Champion Power Equipment (marketplace).",
+    fit: "The tri-fuel pick at $1,048.49, in stock — 6,500 running watts on gas with propane and natural gas as backups, CO Shield and electric start. The trade is noise and weight: 74 dBA and 206 lb, and it is a conventional (non-inverter) unit under 5% THD. Sold by Omnihop (marketplace).",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tFkYGP",
@@ -2386,8 +2387,8 @@ const ROSTER = [
     rating: "No ratings yet",
     rating_value: 0,
     rating_count: 0,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Preorder — ships in late December",
     fuel: "solar",
     type: "power-station",
     battery_wh: 3072,
@@ -2398,7 +2399,7 @@ const ROSTER = [
     noise_dba: null, // no operating-noise figure published on the EcoFlow listing
     weight_lb: 72,
     specs: "3,072Wh LiFePO4 · 3,600W continuous output · 800W solar input · 120V only, no 240V · fixed battery, no expansion · 72 lb · indoor-safe",
-    fit: "The biggest EcoFlow station at $1,369 (was $1,599), in stock at EcoFlow US — 3,072Wh and 3,600W continuous with a TT-30 RV outlet. Limits, stated plainly: 120V only, fixed battery with no expansion, 800W solar cap, and EcoFlow says limited stock with no restock planned. No buyer ratings published yet. Buy link is the EcoFlow US affiliate link (Awin).",
+    fit: "The biggest EcoFlow station at $1,369 (was $1,599), preorder at EcoFlow US as of Dec 5, 2026 — ships in late December. 3,072Wh and 3,600W continuous with a TT-30 RV outlet. Limits, stated plainly: 120V only, fixed battery with no expansion, 800W solar cap, and no buyer ratings published yet. Buy link is the EcoFlow US affiliate link (Awin).",
     status: "coming",
     video: null,
     link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fecoflow-delta-3-ultra-portable-power-station-3072wh",
@@ -2482,6 +2483,31 @@ const ROSTER = [
     video: null,
     link: "https://walmrt.us/4AsNdLD",
     review_url: "/reviews/a-ipower-2300w-inverter-generator/",
+  },
+  {
+    id: "firman-p03613-gas-generator",
+    name: "Firman P03613 — Gas Generator",
+    short: "P03613",
+    price: 682.19,
+    price_display: "$682.19",
+    rating: "4.8 stars from 96 ratings",
+    rating_value: 4.8,
+    rating_count: 96,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "open-frame",
+    gas_peak_w: 4550,
+    gas_running_w: 3650,
+    runtime_h: null, // runtime NOT published on the listing — never invent one
+    noise_dba: null, // noise NOT published on the listing
+    weight_lb: null, // weight NOT published on the listing
+    specs: "4,550 peak / 3,650 running watts · gasoline only · recoil start · CO Alert · 120V · runtime, tank size, weight, noise and outlets not published",
+    fit: "Sub-$700 gas generator at $682.19, in stock — 3,650 running watts with CO Alert and recoil start. Sold by FIRMAN Power Equipment, Inc. (marketplace). Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4fjoDo1",
+    review_url: "/reviews/firman-p03613-gas-generator/",
   },
 
 ];
@@ -2753,7 +2779,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 4, 2026)" : "In stock on Walmart (checked Dec 4, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 5, 2026)" : "In stock on Walmart (checked Dec 5, 2026)");
   else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 3, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
@@ -2829,7 +2855,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 4, 2026",
+      checked: "Dec 5, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );

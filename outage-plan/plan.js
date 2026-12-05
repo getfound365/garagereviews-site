@@ -128,6 +128,14 @@
   // no published surge watts (null). BE Power runtime/noise/weight/outlets
   // NOT published (nulls). All Power propane running watts + noise +
   // weight NOT published (nulls).
+  // Dec 5, 2026: +2 models (firman-p03613, mr-heater-mhvbf30ngt) — both
+  // verified from the live review pages that day. Firman is gas-only
+  // (propane fields null); runtime, noise and weight NOT published
+  // (nulls). Mr. Heater blue flame is a HEATER (type "heater") — backup
+  // heat with no electricity needed, not a generator: it renders through
+  // the heater branch below, never through the watts fit check. Its 4.4
+  // stars from 1,060 ratings is a variant-family figure (natural gas +
+  // propane), stated as such on the review page.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -618,7 +626,7 @@
       short: "P2001 Plus",
       price: 659.99, priceDisplay: "$659.99",
       rating: "4.6 stars from 5 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2400, surgeW: 4800, batteryWh: 2048,
       runtime: null,
       noiseDba: null, weightLb: 48.5,
@@ -708,7 +716,7 @@
     "pulsar-pg12000b": {
       name: "Pulsar PG12000B — Dual Fuel Portable Generator",
       short: "PG12000B",
-      price: 899, priceDisplay: "$899",
+      price: 1091.47, priceDisplay: "$1,091.47",
       rating: "3.9 stars from 169 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12000,
@@ -890,7 +898,7 @@
       short: "GM5500iHD",
       price: 799.99, priceDisplay: "$799.99",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Listing not found", inStock: false,
       gasRunningW: 3800, gasPeakW: 5500,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -1042,7 +1050,7 @@
     "vtoman-jump-600x": {
       name: "VTOMAN Jump 600X — Portable Power Station",
       short: "Jump 600X",
-      price: 229.99, priceDisplay: "$229.99",
+      price: 249.99, priceDisplay: "$249.99",
       rating: "4.1 stars from 74 ratings",
       stock: "In stock", inStock: true,
       continuousW: 600, surgeW: 1200, batteryWh: 299, // pattern label — title says 268.8Wh; contested
@@ -1097,7 +1105,7 @@
       short: "Explorer 2000 v2 12V Bundle",
       price: 999, priceDisplay: "$999.00",
       rating: "4.8 stars from 225 ratings",
-      stock: "Preorder — released Dec 5, arrives Dec 11", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle title says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -1151,7 +1159,7 @@
     "champion-201169": {
       name: "Champion 201169 — 6500W Tri-Fuel Generator",
       short: "201169",
-      price: 999, priceDisplay: "$999.00",
+      price: 1048.49, priceDisplay: "$1,048.49",
       rating: "4.8 stars from 129 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 6500, gasPeakW: 8125,
@@ -1167,7 +1175,7 @@
       short: "DELTA 3 Ultra",
       price: 1369, priceDisplay: "$1,369.00",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Preorder", inStock: false,
       continuousW: 3600, surgeW: null, batteryWh: 3072, // surge watts not published on the EcoFlow listing — never invent one
       runtime: null,
       noiseDba: null, weightLb: 72, // no operating-noise figure published on the EcoFlow listing
@@ -1231,6 +1239,35 @@
       specs: "30,000 BTU radiant natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · 99.9% efficiency · ODS shutoff · battery ignition · not approved for California or Canada",
       link: "https://walmrt.us/4CyuzDo",
       reviewUrl: "/reviews/mr-heater-30000-btu-radiant-natural-gas-heater/"
+    },
+    "firman-p03613": {
+      name: "Firman P03613 — Gas Generator",
+      short: "P03613",
+      price: 682.19, priceDisplay: "$682.19",
+      rating: "4.8 stars from 96 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3650, gasPeakW: 4550,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null, // runtime NOT published on the listing
+      noiseDba: null, weightLb: null, // noise and weight NOT published on the listing
+      specs: "4,550 peak / 3,650 running watts · gasoline only · recoil start · CO Alert · 120V · runtime, tank size, weight, noise and outlets not published",
+      link: "https://walmrt.us/4fjoDo1",
+      reviewUrl: "/reviews/firman-p03613-gas-generator/"
+    },
+    "mr-heater-mhvbf30ngt": {
+      name: "Mr. Heater MHVFBF30NGT — 30,000 BTU Blue Flame Natural Gas Heater",
+      short: "MHVFBF30NGT",
+      type: "heater",
+      price: 208, priceDisplay: "$208.00 (was $239.99)",
+      rating: "4.4 stars from 1,060 ratings (variant-family figure)",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "30,000 BTU blue-flame (convection) natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · thermostat · battery ignition · ODS shutoff",
+      link: "https://walmrt.us/4A0f7NR",
+      reviewUrl: "/reviews/mr-heater-30000-btu-blue-flame-natural-gas-heater/"
     },
 
   };
@@ -1351,7 +1388,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 4, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 5, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1474,7 +1511,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 4, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 5, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

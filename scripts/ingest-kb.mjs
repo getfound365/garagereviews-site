@@ -167,6 +167,9 @@ const PAGES = [
   { file: 'reviews/dynamic-elite-1-person-sauna/index.html', url: 'https://garagereviews.us/reviews/dynamic-elite-1-person-sauna/', title: 'Dynamic Saunas Elite 1-Person Far Infrared Sauna Review' },
   { file: 'reviews/seizeen-5-drawer-rolling-tool-chest/index.html', url: 'https://garagereviews.us/reviews/seizeen-5-drawer-rolling-tool-chest/', title: 'Seizeen 5-Drawer Rolling Tool Chest Review' },
   { file: 'reviews/bupplee-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/bupplee-2-person-infrared-sauna/', title: 'BUPPLEE 2-Person Far Infrared Sauna Review' },
+  { file: 'reviews/mr-heater-30000-btu-blue-flame-natural-gas-heater/index.html', url: 'https://garagereviews.us/reviews/mr-heater-30000-btu-blue-flame-natural-gas-heater/', title: 'Mr. Heater MHVFBF30NGT 30,000 BTU Blue Flame Natural Gas Heater Review' },
+  { file: 'reviews/firman-p03613-gas-generator/index.html', url: 'https://garagereviews.us/reviews/firman-p03613-gas-generator/', title: 'Firman P03613 4550/3650W Gas Generator Review' },
+  { file: 'reviews/moultrie-edge-2-2-pack/index.html', url: 'https://garagereviews.us/reviews/moultrie-edge-2-2-pack/', title: 'Moultrie Edge 2 Cellular Trail Camera 2-Pack Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;
