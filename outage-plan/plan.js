@@ -625,8 +625,8 @@
       name: "OUKITEL P2001 Plus — Portable Power Station",
       short: "P2001 Plus",
       price: 659.99, priceDisplay: "$659.99",
-      rating: "4.6 stars from 5 ratings",
-      stock: "Out of stock", inStock: false,
+      rating: "4.7 stars from 6 ratings",
+      stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 4800, batteryWh: 2048,
       runtime: null,
       noiseDba: null, weightLb: 48.5,
@@ -1105,7 +1105,7 @@
       short: "Explorer 2000 v2 12V Bundle",
       price: 999, priceDisplay: "$999.00",
       rating: "4.8 stars from 225 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle title says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -1388,7 +1388,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 5, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 6, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1511,7 +1511,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 5, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 6, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

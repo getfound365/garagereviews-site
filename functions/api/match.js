@@ -1117,11 +1117,11 @@ const ROSTER = [
     short: "P2001 Plus",
     price: 659.99,
     price_display: "$659.99",
-    rating: "4.6 stars from 5 ratings",
-    rating_value: 4.6,
-    rating_count: 5,
-    stock: "out",
-    stock_display: "Out of stock",
+    rating: "4.7 stars from 6 ratings",
+    rating_value: 4.7,
+    rating_count: 6,
+    stock: "in",
+    stock_display: "In stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2048,
@@ -1132,7 +1132,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: 48.5,
     specs: "2,048Wh LiFePO4 battery · 2,400W continuous / 4,800W surge · 500W solar input · <10ms EPS · 48.5 lb · 3,500+ cycles",
-    fit: "No fuel, no fumes, safe indoors — 2,400W of clean power in a 48.5 lb box at the $659.99 last live price, the same price as the Bailibatt 2000W but with a stated 2,048Wh battery the Bailibatt listing never states. Flag: Walmart's Brand field reads FFpower, not OUKITEL — the seller is OUKITEL-Official-US. Thin review base (4.6 stars from 5 ratings), so the rating is early, not proven. Out of stock at Walmart as of Dec 5, 2026 — no price shown.",
+    fit: "No fuel, no fumes, safe indoors — 2,400W of clean power in a 48.5 lb box at $659.99, the same price as the Bailibatt 2000W but with a stated 2,048Wh battery the Bailibatt listing never states. Flag: Walmart's Brand field reads FFpower, not OUKITEL — the seller is OUKITEL-Official-US. Thin review base (4.7 stars from 6 ratings), so the rating is early, not proven. In stock at Walmart as of Dec 6, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tjxDzd",
@@ -1240,7 +1240,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions NOT stated on the listing — never invent them
     specs: "1,024Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · sub-10ms UPS · 6,000 cycles to 70%+ · 50-min Emergency Charge",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at the $659.99 last live price is the step up to 2,400W — out of stock as of Dec 5, 2026.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W — in stock as of Dec 6, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49ge811",
@@ -2281,8 +2281,8 @@ const ROSTER = [
     rating: "4.8 stars from 225 ratings",
     rating_value: 4.8,
     rating_count: 225,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042, // Jackery maker figure; bundle title lists 2,036Wh — rounding difference
@@ -2293,7 +2293,7 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-    fit: "The $999 bundle — the same 2,042Wh / 2,200W station as the $1,349 solar-bundle page, with a 12V car-charging cable instead of a panel. In stock at Walmart as of Dec 5, 2026 — released Dec 5, arrives Dec 10–11. 4.8 stars from 225 ratings.",
+    fit: "The $999 bundle — the same 2,042Wh / 2,200W station as the $1,349 solar-bundle page, with a 12V car-charging cable instead of a panel. Out of stock at Walmart as of Dec 6, 2026 — released Dec 5, sold out the next day. 4.8 stars from 225 ratings.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4jixJUp",
@@ -2779,7 +2779,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 5, 2026)" : "In stock on Walmart (checked Dec 5, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 6, 2026)" : "In stock on Walmart (checked Dec 6, 2026)");
   else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 3, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
