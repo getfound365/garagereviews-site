@@ -170,6 +170,14 @@ const PAGES = [
   { file: 'reviews/mr-heater-30000-btu-blue-flame-natural-gas-heater/index.html', url: 'https://garagereviews.us/reviews/mr-heater-30000-btu-blue-flame-natural-gas-heater/', title: 'Mr. Heater MHVFBF30NGT 30,000 BTU Blue Flame Natural Gas Heater Review' },
   { file: 'reviews/firman-p03613-gas-generator/index.html', url: 'https://garagereviews.us/reviews/firman-p03613-gas-generator/', title: 'Firman P03613 4550/3650W Gas Generator Review' },
   { file: 'reviews/moultrie-edge-2-2-pack/index.html', url: 'https://garagereviews.us/reviews/moultrie-edge-2-2-pack/', title: 'Moultrie Edge 2 Cellular Trail Camera 2-Pack Review' },
+  { file: 'reviews/firman-p06701-gas-generator/index.html', url: 'https://garagereviews.us/reviews/firman-p06701-gas-generator/', title: 'Firman P06701 8350/6700W Gas Generator Review' },
+  { file: 'reviews/mr-heater-20000-btu-blue-flame-natural-gas-heater/index.html', url: 'https://garagereviews.us/reviews/mr-heater-20000-btu-blue-flame-natural-gas-heater/', title: 'Mr. Heater MHVFBF20NGT 20,000 BTU Blue Flame Natural Gas Heater Review' },
+  { file: 'reviews/vevor-8kw-diesel-air-heater/index.html', url: 'https://garagereviews.us/reviews/vevor-8kw-diesel-air-heater/', title: 'VEVOR 8kW Diesel Air Heater Review' },
+  { file: 'reviews/spypoint-flex-m2-cellular-trail-camera/index.html', url: 'https://garagereviews.us/reviews/spypoint-flex-m2-cellular-trail-camera/', title: 'SPYPOINT FLEX-M2 Cellular Trail Camera Review' },
+  { file: 'reviews/dewalt-dcd1007ww1-hammer-drill-kit/index.html', url: 'https://garagereviews.us/reviews/dewalt-dcd1007ww1-hammer-drill-kit/', title: 'DeWalt DCD1007WW1 Hammer Drill Kit Review' },
+  { file: 'reviews/stealth-cam-spectre-4k-pro/index.html', url: 'https://garagereviews.us/reviews/stealth-cam-spectre-4k-pro/', title: 'Stealth Cam Spectre 4K Pro Cellular Trail Camera Review' },
+  { file: 'reviews/milwaukee-2967-22r-impact-wrench-kit/index.html', url: 'https://garagereviews.us/reviews/milwaukee-2967-22r-impact-wrench-kit/', title: 'Milwaukee M18 FUEL 2967-22R Impact Wrench Kit Review' },
+  { file: 'reviews/jnh-ensi-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/jnh-ensi-2-person-infrared-sauna/', title: 'JNH Lifestyles Ensi+ 2-Person Far Infrared Sauna Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;

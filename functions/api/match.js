@@ -175,6 +175,7 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // all-power-g10000egl-dual-fuel-generator,
 // a-ipower-2300w-inverter-generator). Prices/stock as of Dec 4, 2026.
 // Dec 5, 2026: +1 model (firman-p03613-gas-generator) — verified from the live review page that day. Firman is gas-only (no propane fields in the matcher); runtime, tank size, weight, noise and outlets NOT published (nulls). Prices/stock as of Dec 5, 2026.
+// Dec 6, 2026: +1 model (firman-p06701-gas-generator) — verified from the live review page that day. Gas-only; 12h runtime at 50% load and 74 dBA per PDP copy; tank size (9 vs 8.0 gal) and weight (178 vs 212 lb) conflict on listing — weight null, tank conflict in specs. Prices/stock as of Dec 6, 2026.
 // Champion is verified TRI-FUEL (gas/propane/natural gas) but the matcher
 // has no tri-fuel bucket, so it sits in dual-fuel; specs + fit carry the
 // third fuel. DELTA 3 Ultra has NO buyer ratings published and no published
@@ -2508,6 +2509,31 @@ const ROSTER = [
     video: null,
     link: "https://walmrt.us/4fjoDo1",
     review_url: "/reviews/firman-p03613-gas-generator/",
+  },
+  {
+    id: "firman-p06701-gas-generator",
+    name: "Firman P06701 — Gas Generator",
+    short: "P06701",
+    price: 1100,
+    price_display: "$1,100.00",
+    rating: "4.6 stars from 14 ratings",
+    rating_value: 4.6,
+    rating_count: 14,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "open-frame",
+    gas_peak_w: 8350,
+    gas_running_w: 6700,
+    runtime_h: "12 hours at 50% load",
+    noise_dba: 74,
+    weight_lb: null, // weight NOT published consistently (178 vs 212 lb conflict) — never invent one
+    specs: "8,350 peak / 6,700 running watts · gasoline only · recoil start · 120/240V 30A · 12 hours at 50% load · 74 dBA · tank size (8 vs 9 gal) and weight conflict on listing",
+    fit: "Big sub-$1,100 open-frame generator at $1,100, in stock — 6,700 running watts for whole-home storm backup with 120/240V output. Sold by Edicodo LLC, Fulfilled by Walmart (marketplace). Honest catches: gasoline only with no propane option, recoil-only start, and the listing conflicts on tank size (9 gal in key features vs 8.0 gal in the manual) and weight.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4A1ytSL",
+    review_url: "/reviews/firman-p06701-gas-generator/",
   },
 
 ];

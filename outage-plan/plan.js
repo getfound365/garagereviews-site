@@ -136,6 +136,7 @@
   // the heater branch below, never through the watts fit check. Its 4.4
   // stars from 1,060 ratings is a variant-family figure (natural gas +
   // propane), stated as such on the review page.
+  // Dec 6, 2026: +3 models (firman-p06701, mr-heater-mhvbf20ngt, vevor-8kw-diesel-air-heater) — verified from the live review pages that day. Firman is gas-only; 12h runtime at 50% load, 74 dBA; tank/weight conflict on listing. Mr. Heater 20K is a HEATER (type "heater") — backup heat with no electricity needed. VEVOR diesel heater is a HEATER (type "heater") — needs 12V power and exhaust routing indoors, stated in its specs.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -1268,6 +1269,50 @@
       specs: "30,000 BTU blue-flame (convection) natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · thermostat · battery ignition · ODS shutoff",
       link: "https://walmrt.us/4A0f7NR",
       reviewUrl: "/reviews/mr-heater-30000-btu-blue-flame-natural-gas-heater/"
+    },
+    "firman-p06701": {
+      name: "Firman P06701 — Gas Generator",
+      short: "P06701",
+      price: 1100, priceDisplay: "$1,100.00",
+      rating: "4.6 stars from 14 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 6700, gasPeakW: 8350,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "12 hours at 50% load",
+      noiseDba: 74, weightLb: null, // weight conflicts on listing (178 vs 212 lb)
+      specs: "8,350 peak / 6,700 running watts · gasoline only · recoil start · 120/240V 30A · 12 hours at 50% load · 74 dBA · tank size (8 vs 9 gal) and weight conflict on listing",
+      link: "https://walmrt.us/4A1ytSL",
+      reviewUrl: "/reviews/firman-p06701-gas-generator/"
+    },
+    "mr-heater-mhvbf20ngt": {
+      name: "Mr. Heater MHVFBF20NGT — 20,000 BTU Blue Flame Natural Gas Heater",
+      short: "MHVFBF20NGT",
+      type: "heater",
+      price: 154.53, priceDisplay: "$154.53 (was $213.95)",
+      rating: "4.2 stars from 219 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "20,000 BTU blue-flame (convection) natural gas vent-free wall heater · heats up to 700 sq ft · no electricity required — keeps heating when the power is out · thermostat · battery ignition · ODS shutoff",
+      link: "https://walmrt.us/4Bi3N0F",
+      reviewUrl: "/reviews/mr-heater-20000-btu-blue-flame-natural-gas-heater/"
+    },
+    "vevor-8kw-diesel-air-heater": {
+      name: "VEVOR 8kW Diesel Air Heater — Style 3 / CY-29",
+      short: "VEVOR 8kW",
+      type: "heater",
+      price: 115.11, priceDisplay: "$115.11",
+      rating: "4.1 stars from 31 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "8 kW diesel air heater (Style 3 / CY-29) · heats 161–215 sq ft · DC 12–24V power required · 5L tank · indoor use needs ventilation and exhaust routing",
+      link: "https://walmrt.us/4jAR95S",
+      reviewUrl: "/reviews/vevor-8kw-diesel-air-heater/"
     },
 
   };
