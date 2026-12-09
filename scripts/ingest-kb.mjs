@@ -195,6 +195,16 @@ const PAGES = [
   { file: 'reviews/comfort-glow-cgp150/index.html', url: 'https://garagereviews.us/reviews/comfort-glow-cgp150/', title: 'Comfort Glow CGP150 10,000 BTU Blue Flame Propane Wall Heater Review' },
   { file: 'reviews/workpro-62-inch-rolling-tool-chest/index.html', url: 'https://garagereviews.us/reviews/workpro-62-inch-rolling-tool-chest/', title: 'WORKPRO 62-Inch Rolling Tool Chest Review' },
   { file: 'reviews/wen-gg531t-tool-chest/index.html', url: 'https://garagereviews.us/reviews/wen-gg531t-tool-chest/', title: 'WEN GG531T 52-Inch Tool Chest Review' },
+  { file: 'reviews/a-ipower-gxs7600ird/index.html', url: 'https://garagereviews.us/reviews/a-ipower-gxs7600ird/', title: 'A-iPower GXS7600iRD Review' },
+  { file: 'reviews/procom-mn180hpa-b/index.html', url: 'https://garagereviews.us/reviews/procom-mn180hpa-b/', title: 'ProCom MN180HPA-B Review' },
+  { file: 'reviews/jackery-e300new/index.html', url: 'https://garagereviews.us/reviews/jackery-e300new/', title: 'Jackery E300New Review' },
+  { file: 'reviews/westinghouse-wgen7500c/index.html', url: 'https://garagereviews.us/reviews/westinghouse-wgen7500c/', title: 'Westinghouse WGen7500c Review' },
+  { file: 'reviews/ecoflow-river-2/index.html', url: 'https://garagereviews.us/reviews/ecoflow-river-2/', title: 'EcoFlow RIVER 2 Review' },
+  { file: 'reviews/tactacam-reveal-x-2-0-2-pack/index.html', url: 'https://garagereviews.us/reviews/tactacam-reveal-x-2-0-2-pack/', title: 'Tactacam Reveal X Gen 2.0 2-Pack Review' },
+  { file: 'reviews/westinghouse-igen2550dfc/index.html', url: 'https://garagereviews.us/reviews/westinghouse-igen2550dfc/', title: 'Westinghouse iGen2550DFc Review' },
+  { file: 'reviews/spypoint-flex-m2-twin-pack/index.html', url: 'https://garagereviews.us/reviews/spypoint-flex-m2-twin-pack/', title: 'SPYPOINT FLEX-M2 Twin Pack Review' },
+  { file: 'reviews/audew-8kw-diesel-air-heater/index.html', url: 'https://garagereviews.us/reviews/audew-8kw-diesel-air-heater/', title: 'Audew 8kW Diesel Air Heater Review' },
+  { file: 'reviews/backyard-discovery-rylan-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/backyard-discovery-rylan-2-person-infrared-sauna/', title: 'Backyard Discovery Rylan 2-Person Infrared Sauna Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;

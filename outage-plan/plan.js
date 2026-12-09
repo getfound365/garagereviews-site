@@ -138,6 +138,7 @@
   // propane), stated as such on the review page.
   // Dec 6, 2026: +3 models (firman-p06701, mr-heater-mhvbf20ngt, vevor-8kw-diesel-air-heater)
   // Dec 8, 2026: +3 models (champion-201324, dyna-glo-30000-btu-propane-infrared-wall-heater, comfort-glow-cgp150) — verified from the live review pages that day. Champion is a gas-only inverter (4,500/3,500W, 61 dBA). Both heaters are type "heater" — backup heat with no electricity needed. — verified from the live review pages that day. Firman is gas-only; 12h runtime at 50% load, 74 dBA; tank/weight conflict on listing. Mr. Heater 20K is a HEATER (type "heater") — backup heat with no electricity needed. VEVOR diesel heater is a HEATER (type "heater") — needs 12V power and exhaust routing indoors, stated in its specs.
+  // Dec 9, 2026: +7 models (a-ipower-gxs7600ird, westinghouse-wgen7500c, westinghouse-igen2550dfc, jackery-e300new, ecoflow-river-2, procom-mn180hpa-b, audew-8kw-diesel-air-heater) — verified from the live review pages that day. Roster now 100 models. Both heaters are type "heater" — backup heat with no electricity needed (Audew needs 12V power + exhaust routing indoors). RIVER 2 continuous watts not stated on the listing (surge 600W only). Prices/stock as of Dec 9, 2026.
   // Dec 8, 2026: deal-watcher updates — WGen9500DF OUT OF STOCK; Jackery
   // 1000 v2 PREORDER (releases Jan 4, 2027, arrives Jan 12; eBay $529.99
   // still the buyable option); Jackery 2000 v2 12V bundle BACK IN STOCK;
@@ -236,9 +237,9 @@
     g12kbn: {
       name: "Pulsar G12KBN — Dual Fuel Portable Generator",
       short: "G12KBN",
-      price: 929.99, priceDisplay: "$929.99",
-      rating: "4.3 stars from 630 ratings",
-      stock: "Out of stock", inStock: false,
+      price: 999.99, priceDisplay: "$999.99",
+      rating: "4.3 stars from 636 ratings",
+      stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12000,
       propaneRunningW: 8550, propanePeakW: 10800,
       runtime: null,
@@ -250,8 +251,8 @@
     delta3classical1000: {
       name: "EcoFlow DELTA 3 Classical 1000 — Portable Power Station",
       short: "DELTA 3 Classical 1000",
-      price: 479.00, priceDisplay: "$479.00",
-      rating: "4.5 stars from 2,229 ratings",
+      price: 529.00, priceDisplay: "$529.00",
+      rating: "4.4 stars from 2,409 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1800, surgeW: 3600, batteryWh: 1024,
       runtime: null,
@@ -545,7 +546,7 @@
       short: "Explorer 1000 Plus (Restored)",
       price: 559, priceDisplay: "$559.00",
       rating: "5.0 stars from 5 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2000, surgeW: 4000, batteryWh: 1264,
       runtime: null,
       noiseDba: 0, weightLb: 40,
@@ -784,7 +785,7 @@
       name: "Pulsar GD10KBN — Dual Fuel Inverter Generator",
       short: "GD10KBN",
       price: 999, priceDisplay: "$999",
-      rating: "4.3 stars from 630 ratings",
+      rating: "4.3 stars from 636 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 8000, gasPeakW: 10500,
       propaneRunningW: 7200, propanePeakW: 9400,
@@ -1047,7 +1048,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 899.9, priceDisplay: "$899.90",
+      price: 909.48, priceDisplay: "$909.48",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1254,7 +1255,7 @@
     "firman-p03613": {
       name: "Firman P03613 — Gas Generator",
       short: "P03613",
-      price: 688.87, priceDisplay: "$688.87",
+      price: 682.19, priceDisplay: "$682.19",
       rating: "4.8 stars from 97 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3650, gasPeakW: 4550,
@@ -1412,7 +1413,7 @@
       name: "Dyna-Glo 30,000 BTU Liquid Propane Infrared Wall Heater",
       short: "Dyna-Glo 30K LP IR",
       type: "heater",
-      price: 247.99, priceDisplay: "$247.99",
+      price: 240, priceDisplay: "$240.00",
       rating: "4.4 stars from 260 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1427,7 +1428,7 @@
       name: "Comfort Glow CGP150 — 10,000 BTU Blue Flame Propane Wall Heater",
       short: "CGP150",
       type: "heater",
-      price: 138, priceDisplay: "$138.00",
+      price: 130, priceDisplay: "$130.00",
       rating: "4.6 stars from 16 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1437,6 +1438,104 @@
       specs: "10,000 BTU blue-flame (convection) propane vent-free wall heater · heats up to 400 sq ft · no electricity required — keeps heating when the power is out",
       link: "https://walmrt.us/4l0umCM",
       reviewUrl: "/reviews/comfort-glow-cgp150/"
+    },
+    "a-ipower-gxs7600ird": {
+      name: "A-iPower GXS7600iRD — Dual-Fuel Inverter Generator",
+      short: "GXS7600iRD",
+      price: 1329.99, priceDisplay: "$1,329.99",
+      rating: "3.9 stars from 8 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 6100, gasPeakW: 7600,
+      propaneRunningW: 5500, propanePeakW: 6900,
+      runtime: "10 hours",
+      noiseDba: 68, weightLb: 131,
+      specs: "7,600 peak / 6,100 running watts on gas · 6,900 peak / 5,500 running on propane · remote start · CO sensor · 68 dB · 131 lb · 10 hr runtime — CR 'Don't Buy' safety alert: CO shutoff failed in testing",
+      link: "https://walmrt.us/4A7UZtd",
+      reviewUrl: "/reviews/a-ipower-gxs7600ird/"
+    },
+    "westinghouse-wgen7500c": {
+      name: "Westinghouse WGen7500c — Gas Generator",
+      short: "WGen7500c",
+      price: 849, priceDisplay: "$849.00",
+      rating: "4.8 stars from 6,478 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7500, gasPeakW: 9500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "11 hours",
+      noiseDba: 72, weightLb: 197.1,
+      specs: "9,500 peak / 7,500 running watts · gasoline only · 120/240V with L14-30R transfer-switch outlet · CO sensor · remote + push-button + recoil start · 72 dB · 197.1 lb · 11 hr runtime",
+      link: "https://walmrt.us/4u69Hjj",
+      reviewUrl: "/reviews/westinghouse-wgen7500c/"
+    },
+    "westinghouse-igen2550dfc": {
+      name: "Westinghouse iGen2550DFc — Dual-Fuel Inverter Generator",
+      short: "iGen2550DFc",
+      price: 529, priceDisplay: "$529.00",
+      rating: "4.7 stars from 3,946 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1900, gasPeakW: 2550,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: 52, weightLb: 43.2,
+      specs: "2,550 peak / 1,900 running watts · dual fuel · CO sensor · 52 dBA · 43.2 lb",
+      link: "https://walmrt.us/49cGZn2",
+      reviewUrl: "/reviews/westinghouse-igen2550dfc/"
+    },
+    "jackery-e300new": {
+      name: "Jackery E300New — Portable Power Station",
+      short: "E300New",
+      price: 289, priceDisplay: "$289.00",
+      rating: "4.4 stars from 118 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 300, surgeW: 600, batteryWh: 290,
+      runtime: null,
+      noiseDba: 0, weightLb: 7.1,
+      specs: "290Wh LiFePO4 battery (listing; Jackery lists 292Wh) · 300W continuous / 600W surge · 100W USB-C · 4,000 cycles to 70%+ · 7.1 lb",
+      link: "https://walmrt.us/4Avsaba",
+      reviewUrl: "/reviews/jackery-e300new/"
+    },
+    "ecoflow-river-2": {
+      name: "EcoFlow RIVER 2 — Portable Power Station",
+      short: "RIVER 2",
+      price: 189, priceDisplay: "$189.00",
+      rating: "4.5 stars from 354 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: null, surgeW: 600, batteryWh: 240,
+      runtime: null,
+      noiseDba: 0, weightLb: 7.7,
+      specs: "240Wh LiFePO4 battery (listing; EcoFlow lists 256Wh) · 600W surge output · 1-hour fast recharge · 3,000 cycles · 7.7 lb",
+      link: "https://walmrt.us/4jJkET2",
+      reviewUrl: "/reviews/ecoflow-river-2/"
+    },
+    "procom-mn180hpa-b": {
+      name: "ProCom MN180HPA-B — 18,000 BTU Natural Gas Infrared Heater",
+      short: "MN180HPA-B",
+      type: "heater",
+      price: 169.99, priceDisplay: "$169.99",
+      rating: "4.3 stars from 106 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "18,000 BTU natural-gas vent-free infrared plaque heater · heats up to 900 sq ft · manual control · base feet included · no electricity required — keeps heating when the power is out",
+      link: "https://walmrt.us/4k5cFRu",
+      reviewUrl: "/reviews/procom-mn180hpa-b/"
+    },
+    "audew-8kw-diesel-air-heater": {
+      name: "Audew 8kW Diesel Air Heater",
+      short: "Audew 8kW",
+      type: "heater",
+      price: 239.99, priceDisplay: "$239.99",
+      rating: "4.1 stars from 120 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "8kW all-in-one diesel air heater · 12V DC + 110V AC · app control · altitude mode · remote control — needs 12V power and exhaust routing indoors; pictured unit carries Hcalory markings, not Audew branding",
+      link: "https://walmrt.us/4tJewP8",
+      reviewUrl: "/reviews/audew-8kw-diesel-air-heater/"
     },
 
   };
