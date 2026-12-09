@@ -178,6 +178,23 @@ const PAGES = [
   { file: 'reviews/stealth-cam-spectre-4k-pro/index.html', url: 'https://garagereviews.us/reviews/stealth-cam-spectre-4k-pro/', title: 'Stealth Cam Spectre 4K Pro Cellular Trail Camera Review' },
   { file: 'reviews/milwaukee-2967-22r-impact-wrench-kit/index.html', url: 'https://garagereviews.us/reviews/milwaukee-2967-22r-impact-wrench-kit/', title: 'Milwaukee M18 FUEL 2967-22R Impact Wrench Kit Review' },
   { file: 'reviews/jnh-ensi-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/jnh-ensi-2-person-infrared-sauna/', title: 'JNH Lifestyles Ensi+ 2-Person Far Infrared Sauna Review' },
+  { file: 'reviews/westinghouse-wgen9500tfc/index.html', url: 'https://garagereviews.us/reviews/westinghouse-wgen9500tfc/', title: 'Westinghouse WGen9500TFc 12,500/9,500W Tri-Fuel Generator Review' },
+  { file: 'reviews/ecoflow-delta-3/index.html', url: 'https://garagereviews.us/reviews/ecoflow-delta-3/', title: 'EcoFlow DELTA 3 1024Wh Portable Power Station Review' },
+  { file: 'reviews/anker-solix-c800x/index.html', url: 'https://garagereviews.us/reviews/anker-solix-c800x/', title: 'Anker SOLIX C800X 768Wh Portable Power Station Review' },
+  { file: 'reviews/dewalt-dwst08450-rolling-toolbox/index.html', url: 'https://garagereviews.us/reviews/dewalt-dwst08450-rolling-toolbox/', title: 'DeWalt ToughSystem 2.0 Rolling Toolbox DWST08450 Review' },
+  { file: 'reviews/stealth-cam-deceptor-max-3-0/index.html', url: 'https://garagereviews.us/reviews/stealth-cam-deceptor-max-3-0/', title: 'Stealth Cam Deceptor Max 3.0 Cellular Trail Camera Review' },
+  { file: 'reviews/stealth-cam-fusion-max-3-0/index.html', url: 'https://garagereviews.us/reviews/stealth-cam-fusion-max-3-0/', title: 'Stealth Cam Fusion Max 3.0 Cellular Trail Camera Review' },
+  { file: 'reviews/mr-heater-30000-btu-blue-flame-propane-heater/index.html', url: 'https://garagereviews.us/reviews/mr-heater-30000-btu-blue-flame-propane-heater/', title: 'Mr. Heater MHVFBF30LPT 30,000 BTU Blue Flame Propane Heater Review' },
+  { file: 'reviews/mr-heater-20000-btu-blue-flame-propane-heater/index.html', url: 'https://garagereviews.us/reviews/mr-heater-20000-btu-blue-flame-propane-heater/', title: 'Mr. Heater MHVFBF20LPT 20,000 BTU Blue Flame Propane Heater Review' },
+  { file: 'reviews/champion-201324/index.html', url: 'https://garagereviews.us/reviews/champion-201324/', title: 'Champion 201324 4,500W Wireless Remote Start Inverter Generator Review' },
+  { file: 'reviews/lausaint-12x20-carport/index.html', url: 'https://garagereviews.us/reviews/lausaint-12x20-carport/', title: "LAUSAINT HOME 12' x 20' Outdoor Metal Carport Review" },
+  { file: 'reviews/dyna-glo-30000-btu-propane-infrared-wall-heater/index.html', url: 'https://garagereviews.us/reviews/dyna-glo-30000-btu-propane-infrared-wall-heater/', title: 'Dyna-Glo 30,000 BTU Liquid Propane Infrared Vent-Free Wall Heater Review' },
+  { file: 'reviews/milwaukee-packout-48-22-8427/index.html', url: 'https://garagereviews.us/reviews/milwaukee-packout-48-22-8427/', title: 'Milwaukee PACKOUT 48-22-8427 Rolling Tool Box Review' },
+  { file: 'reviews/moultrie-edge-3-pro/index.html', url: 'https://garagereviews.us/reviews/moultrie-edge-3-pro/', title: 'Moultrie Edge 3 Pro Cellular Trail Camera Review' },
+  { file: 'reviews/stealth-cam-revolver-360-2-0/index.html', url: 'https://garagereviews.us/reviews/stealth-cam-revolver-360-2-0/', title: 'Stealth Cam Revolver 360 2.0 Cellular Trail Camera Review' },
+  { file: 'reviews/comfort-glow-cgp150/index.html', url: 'https://garagereviews.us/reviews/comfort-glow-cgp150/', title: 'Comfort Glow CGP150 10,000 BTU Blue Flame Propane Wall Heater Review' },
+  { file: 'reviews/workpro-62-inch-rolling-tool-chest/index.html', url: 'https://garagereviews.us/reviews/workpro-62-inch-rolling-tool-chest/', title: 'WORKPRO 62-Inch Rolling Tool Chest Review' },
+  { file: 'reviews/wen-gg531t-tool-chest/index.html', url: 'https://garagereviews.us/reviews/wen-gg531t-tool-chest/', title: 'WEN GG531T 52-Inch Tool Chest Review' },
 ];
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;

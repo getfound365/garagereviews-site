@@ -2,6 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://garagereviews.us/reviews/reliance-controls-310crk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OoHB1Rg7xeM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Reliance 310CRK — Stop Running Extension Cords When the Power Goes Out?</video:title>
+      <video:description>Full video review of the Reliance Controls 310CRK manual transfer switch kit: 10 circuits, 30 amps, 7,500 watts max, two analog wattmeters, a 10-foot cord and outdoor inlet box included, and whether it is the safe way to run house circuits from the generator you already own.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/OoHB1Rg7xeM</video:player_loc>
+      <video:publication_date>2026-12-08T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jHtjAxV6uRU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Reliance 310CRK — Power Your House, Not Just a Cord? — Garage Reviews Short</video:title>
+      <video:description>Short: the Reliance 310CRK — 10 circuits, 30 amps, no extension cords through the window — your generator runs the house wiring itself.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/jHtjAxV6uRU</video:player_loc>
+      <video:publication_date>2026-12-08T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/reviews/westinghouse-wgen9500df/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/7Y4QOkFUaHs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Westinghouse WGen9500DF — Whole-Home Backup Without the Whole-Home Price?</video:title>
+      <video:description>Full video review of the Westinghouse WGen9500DF dual-fuel generator: 12,500 peak / 9,500 running watts on gas, 11,200 peak / 8,500 running on propane, remote start, transfer-switch ready, and whether it is the whole-home pick without the whole-home price.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/7Y4QOkFUaHs</video:player_loc>
+      <video:publication_date>2026-12-07T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/yX4PZhrQEeg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Westinghouse WGen9500DF — Whole-Home Backup for Less? — Garage Reviews Short</video:title>
+      <video:description>Short: the Westinghouse WGen9500DF — 12,500 peak watts, 9,500 running, dual fuel, remote start — whole-home backup for less.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/yX4PZhrQEeg</video:player_loc>
+      <video:publication_date>2026-12-07T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/reviews/firman-p06701-gas-generator/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/z6EpyZJu7EU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Firman P06701 Review — Whole-Home Watts Without the Whole-Home Price</video:title>
+      <video:description>Full video review of the Firman P06701 open-frame generator: 8,350 starting / 6,700 running watts at 120/240V, recoil start, 12-hour runtime at half load, and whether it is the whole-home pick without the whole-home price.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/z6EpyZJu7EU</video:player_loc>
+      <video:publication_date>2026-12-06T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Ti_P1hHJKsk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Firman P06701 — Whole-Home Backup Without the Whole-Home Price? — Garage Reviews Short</video:title>
+      <video:description>Short: the Firman P06701 — 6,700 running watts at 120/240V with a pull cord — whole-home backup without the whole-home price.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/Ti_P1hHJKsk</video:player_loc>
+      <video:publication_date>2026-12-06T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://garagereviews.us/reviews/pulsar-g1200sg/</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/WXGLFXjUEk4/hqdefault.jpg</video:thumbnail_loc>

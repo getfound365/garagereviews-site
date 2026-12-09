@@ -90,7 +90,7 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // champion-7250w-open-frame-inverter, pulsar-gd10kbn). Prices/stock as of
 // Nov 26, 2026. WEN DF451i is OUT OF STOCK ($879.99); its fit copy points
 // at the in-stock Pulsar PGX60BiSRCO and Champion 6500W. The Jackery bundle
-// is a DISTINCT SKU from the standalone Explorer 2000 v2 ($1,349) — same
+// is a DISTINCT SKU from the standalone Explorer 2000 v2 ($879) — same
 // 2,042Wh / 2,200W station, two 100W Mini panels instead of one 200W
 // panel; it has NO ratings yet (0 ratings on the PDP). Pulsar PG12000B
 // lists the same 9,500W running watts for gas and propane per Pulsar's own
@@ -175,7 +175,9 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // all-power-g10000egl-dual-fuel-generator,
 // a-ipower-2300w-inverter-generator). Prices/stock as of Dec 4, 2026.
 // Dec 5, 2026: +1 model (firman-p03613-gas-generator) — verified from the live review page that day. Firman is gas-only (no propane fields in the matcher); runtime, tank size, weight, noise and outlets NOT published (nulls). Prices/stock as of Dec 5, 2026.
-// Dec 6, 2026: +1 model (firman-p06701-gas-generator) — verified from the live review page that day. Gas-only; 12h runtime at 50% load and 74 dBA per PDP copy; tank size (9 vs 8.0 gal) and weight (178 vs 212 lb) conflict on listing — weight null, tank conflict in specs. Prices/stock as of Dec 6, 2026.
+// Dec 6, 2026: +1 model (firman-p06701-gas-generator)
+// Dec 7, 2026: +3 models (wgen9500tfc tri-fuel, delta3, anker-solix-c800x)
+// Dec 8, 2026: +1 model (champion-201324) — verified from the live review page that day. Gas-only inverter; wireless remote start, 61 dBA, 100.6 lb; 14h runtime at 25% load. Prices/stock as of Dec 8, 2026. — verified from the live review pages that day. TFc sits in dual-fuel (no tri-fuel bucket; Champion precedent); DELTA 3 + C800X are solar power stations. Prices/stock as of Dec 7, 2026. — verified from the live review page that day. Gas-only; 12h runtime at 50% load and 74 dBA per PDP copy; tank size (9 vs 8.0 gal) and weight (178 vs 212 lb) conflict on listing — weight null, tank conflict in specs. Prices/stock as of Dec 6, 2026.
 // Champion is verified TRI-FUEL (gas/propane/natural gas) but the matcher
 // has no tri-fuel bucket, so it sits in dual-fuel; specs + fit carry the
 // third fuel. DELTA 3 Ultra has NO buyer ratings published and no published
@@ -189,6 +191,15 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // numbers match the propane column). Dyna-Glo heater, LZBEITEM shed and
 // PABIMIA sauna are not backup-power gear and stay out of the matcher
 // (KB + deal watcher only; heater is in the outage plan only).
+// Dec 8, 2026: deal-watcher updates — WGen9500DF OUT OF STOCK; Jackery
+// 1000 v2 PREORDER (releases Jan 4, 2027, arrives Jan 12; eBay $529.99
+// still the buyable option); Jackery 2000 v2 12V bundle BACK IN STOCK;
+// GP3300i $719 -> $899.90 (Max Warehouse); DELTA 3 $599 -> $629;
+// DELTA 3 Ultra $1,369 -> $1,499 (still preorder); Greenworks 60V
+// $699.99 -> $748.00; Jackery 1000 Plus (Restored) $449 -> $559 (HK JEST,
+// low stock); ratings: HomePower 1000 v2 3.5/11, 2000 v2 solar bundle
+// 4.6/10, GM10500XiT 5.0/1; PG12000B seller now Brandsmart USA.
+// Prices/stock as of Dec 8, 2026.
 
 const ROSTER = [
   {
@@ -227,8 +238,8 @@ const ROSTER = [
     rating: "4.8 stars from 26,408 ratings",
     rating_value: 4.8,
     rating_count: 26408,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel",
     type: "open-frame",
     gas_peak_w: 12500,
@@ -281,8 +292,8 @@ const ROSTER = [
     rating: "4.9 stars from 299 ratings",
     rating_value: 4.9,
     rating_count: 299,
-    stock: "out", // Walmart listing out of stock; eBay alternative below is in stock
-    stock_display: "Out of stock on Walmart",
+    stock: "out", // Walmart listing is a PREORDER (releases Jan 4, 2027); eBay alternative below is in stock
+    stock_display: "Preorder — releases Jan 4, 2027",
     fuel: "solar",
     type: "power-station",
     battery_wh: 1060,
@@ -293,7 +304,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no fuel, no engine
     weight_lb: 23.8,
     specs: "1,060 Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · 23.8 lb · charges from the wall or sun",
-    fit: "No fuel, no fumes, safe indoors — runs a fridge for hours, not days. Add solar panels for longer outages. (Walmart titles this listing 'Jackery E1000AC Sand Gold 1060Wh' — same Explorer 1000 v2 unit.)",
+    fit: "No fuel, no fumes, safe indoors — runs a fridge for hours, not days. Add solar panels for longer outages. Preorder on Walmart — releases Jan 4, 2027, arrives Jan 12, 2027; the eBay option below ($529.99, in stock) is buyable now. (Walmart titles this listing 'Jackery E1000AC Sand Gold 1060Wh' — same Explorer 1000 v2 unit.)",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4zsmKfO",
@@ -360,11 +371,11 @@ const ROSTER = [
     id: "g12kbn",
     name: "Pulsar G12KBN — Dual Fuel Portable Generator",
     short: "G12KBN",
-    price: 749,
-    price_display: "$749",
-    rating: "4.3 stars from 596 ratings",
+    price: 929.99,
+    price_display: "$929.99",
+    rating: "4.3 stars from 630 ratings",
     rating_value: 4.3,
-    rating_count: 596,
+    rating_count: 630,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "dual-fuel",
@@ -441,11 +452,11 @@ const ROSTER = [
     id: "ai4000s",
     name: "Aceup Energy AI4000S — Inverter Generator",
     short: "AI4000S",
-    price: 399.99,
-    price_display: "$399.99",
-    rating: "4.3 stars from 170 ratings",
-    rating_value: 4.3,
-    rating_count: 170,
+    price: 378.88,
+    price_display: "$378.88",
+    rating: "4.2 stars from 180 ratings",
+    rating_value: 4.2,
+    rating_count: 180,
     stock: "in",
     stock_display: "In stock",
     fuel: "gas",
@@ -458,7 +469,7 @@ const ROSTER = [
     noise_dba: null, // no dBA figure verified — never invent one
     weight_lb: 50.7,
     specs: "4,000 peak / 3,200 running watts (manual states 3,400) · gas inverter · CO sensor · 50.7 lb · up to 8.5 hours at 25% load",
-    fit: "The cheapest in-stock inverter in this batch at $399.99 (down from $599.99) — 3,200 running watts with a CO sensor. Note the running-watts conflict: the listing says 3,200, the manual says 3,400; we use the listing figure.",
+    fit: "The cheapest in-stock inverter in this batch at $378.88 (down from $599.99) — 3,200 running watts with a CO sensor. Note the running-watts conflict: the listing says 3,200, the manual says 3,400; we use the listing figure.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3WL1Lr2",
@@ -566,7 +577,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 212,
     specs: "12,500 peak / 9,500 running watts on gas · 11,200 peak / 8,500 running on propane · up to 12 hours at 25% load · 74 dBA · CO sensor · transfer-switch ready · 212 lb",
-    fit: "The big dual-fuel home-backup unit with a CO sensor — 9,500 running watts and a transfer-switch outlet. Out of stock at Walmart right now, so check the listing before you buy; the non-CO-sensor WGen9500DF is the in-stock sibling.",
+    fit: "The big dual-fuel home-backup unit with a CO sensor — 9,500 running watts and a transfer-switch outlet. Out of stock at Walmart right now, so check the listing before you buy; the non-CO-sensor WGen9500DF is also out of stock as of Dec 8, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/48FabCY",
@@ -819,11 +830,11 @@ const ROSTER = [
     id: "anker-solix-c1000x-gen2",
     name: "Anker SOLIX C1000X Gen 2 — Portable Power Station",
     short: "SOLIX C1000X Gen 2",
-    price: 499.99,
-    price_display: "$499.99",
-    rating: "4.5 stars from 57 ratings",
+    price: 569.99,
+    price_display: "$569.99",
+    rating: "4.5 stars from 62 ratings",
     rating_value: 4.5,
-    rating_count: 57,
+    rating_count: 62,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "solar",
@@ -836,7 +847,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no fuel, no engine
     weight_lb: 27.12,
     specs: "1,024Wh LiFePO4 battery · 2,000W continuous · 49-minute recharge · 4,000+ cycles · 27.12 lb · charges from the wall or sun",
-    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power in a 27.12 lb box at $499.99 (was $799.99). Runs a fridge for hours, not days; add solar panels for longer outages. Surge watts are contested on the listing (2,400W marketing copy vs 3,000W spec table) — we use the 2,000W continuous figure, which both sources agree on. Out of stock at Walmart right now, so check the listing before you buy.",
+    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power in a 27.12 lb box at $569.99 (was $799.99). Runs a fridge for hours, not days; add solar panels for longer outages. Surge watts are contested on the listing (2,400W marketing copy vs 3,000W spec table) — we use the 2,000W continuous figure, which both sources agree on. Out of stock at Walmart right now, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4zHAtQ2",
@@ -927,8 +938,8 @@ const ROSTER = [
     id: "jackery1000plus-restored",
     name: "Jackery Explorer 1000 Plus (Restored) + 100W Mini Panel — Portable Power Station",
     short: "Explorer 1000 Plus (Restored)",
-    price: 449,
-    price_display: "$449",
+    price: 559,
+    price_display: "$559.00",
     rating: "5.0 stars from 5 ratings",
     rating_value: 5.0,
     rating_count: 5,
@@ -944,7 +955,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no fuel, no engine
     weight_lb: 40,
     specs: "1,264Wh LiFePO4 battery · 2,000W continuous / 4,000W peak · 800W solar input · 40 lb · expandable to ~5kWh · includes 100W Mini solar panel",
-    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power with a 100W Mini solar panel in the box at $449. This is a RESTORED unit of a DISCONTINUED model (replaced Sept 2026 by the HomePower 1000 Plus v2), and delivery runs Dec 10–18 — the $449 buys the restored unit plus the panel. Runs a fridge for hours, not days; add solar panels for longer outages. Thin review base: 5 ratings, no written reviews.",
+    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power with a 100W Mini solar panel in the box at $559. This is a RESTORED unit of a DISCONTINUED model (replaced Sept 2026 by the HomePower 1000 Plus v2), and delivery runs Dec 10–18 — the $559 buys the restored unit plus the panel. Sold by HK JEST — low stock. Runs a fridge for hours, not days; add solar panels for longer outages. Thin review base: 5 ratings, no written reviews.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4eVey0a",
@@ -954,11 +965,11 @@ const ROSTER = [
     id: "river3plus",
     name: "EcoFlow RIVER 3 Plus — Portable Power Station",
     short: "RIVER 3 Plus",
-    price: 289,
-    price_display: "From $289",
-    rating: "4.6 stars from 58 ratings",
+    price: 239,
+    price_display: "From $239",
+    rating: "4.6 stars from 76 ratings",
     rating_value: 4.6,
-    rating_count: 58,
+    rating_count: 76,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "solar",
@@ -971,7 +982,7 @@ const ROSTER = [
     noise_dba: null, // "under 30 dB" per the maker — no single dBA figure verified; not silent-zero like the fanless stations
     weight_lb: 10.4,
     specs: "286Wh LiFePO4 battery (maker figure; bundle name says 268Wh) · 600W continuous (1,200W with X-Boost) · sub-10ms UPS · under 30 dB · 10.4 lb · 0–100% in 1 hour",
-    fit: "No fuel, no fumes, safe indoors — 600W of clean power in a 10.4 lb box from $289, with a sub-10ms UPS for a router or CPAP through a short outage. Runs small loads for hours, not days; add solar panels for longer outages. Capacity is contested on the listing (286Wh per EcoFlow vs 268Wh in the bundle name) and the EB600 bundle named in the title has no variant or price shown. Out of stock at Walmart right now, so check the listing before you buy.",
+    fit: "No fuel, no fumes, safe indoors — 600W of clean power in a 10.4 lb box from $239, with a sub-10ms UPS for a router or CPAP through a short outage. Runs small loads for hours, not days; add solar panels for longer outages. Capacity is contested on the listing (286Wh per EcoFlow vs 268Wh in the bundle name) and the EB600 bundle named in the title has no variant or price shown. Out of stock at Walmart right now, so check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tozcMf", // verified RIVER 3 Plus item (picker + build footnote + BV confirm today). NOTE: the live review page's own "Check price" link wrongly points at the DELTA 3 item 1108904221 — build-agent fix needed; do NOT copy that link here.
@@ -1035,11 +1046,11 @@ const ROSTER = [
     id: "jackery2000v2",
     name: "Jackery Explorer 2000 v2 — Portable Power Station",
     short: "Jackery Explorer 2000 v2",
-    price: 1349,
-    price_display: "$1,349",
-    rating: "4.5 stars from 300 ratings",
-    rating_value: 4.5,
-    rating_count: 300,
+    price: 879,
+    price_display: "$879",
+    rating: "4.4 stars from 317 ratings",
+    rating_value: 4.4,
+    rating_count: 317,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "solar",
@@ -1143,8 +1154,8 @@ const ROSTER = [
     id: "greenworks-60v-2000w-inverter",
     name: "Greenworks 60V 2000W 4-Slot Battery Inverter",
     short: "Greenworks 60V Inverter",
-    price: 699.99,
-    price_display: "$699.99",
+    price: 748,
+    price_display: "$748.00",
     rating: "4.2 stars from 20 ratings",
     rating_value: 4.2,
     rating_count: 20,
@@ -1160,7 +1171,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions not published anywhere found — never invent them
     specs: "2,000W continuous / 3,000W surge inverter — BATTERIES NOT INCLUDED (0 Ah built in; up to 1,728Wh with the owner's own 60V batteries) · 3 AC outlets · 1,500W fast charger · smart LCD + Bluetooth app",
-    fit: "NOT a standalone power station — an inverter for owners who already own Greenworks 60V batteries, and only for them: with no batteries it does absolutely nothing. Do not compare its $699.99 (was $748.00) against standalone stations as if it were one; the complete Pecron F1000LFP at $469 is the cheaper way into a 1,500W station with a battery included.",
+    fit: "NOT a standalone power station — an inverter for owners who already own Greenworks 60V batteries, and only for them: with no batteries it does absolutely nothing. Do not compare its $748.00 (was $699.99) against standalone stations as if it were one; the complete Pecron F1000LFP at $469 is the cheaper way into a 1,500W station with a battery included.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3WQIwwi",
@@ -1226,9 +1237,9 @@ const ROSTER = [
     short: "HomePower 1000 v2",
     price: 549,
     price_display: "$549",
-    rating: "No ratings yet",
-    rating_value: 0,
-    rating_count: 0,
+    rating: "3.5 stars from 11 ratings",
+    rating_value: 3.5,
+    rating_count: 11,
     stock: "in",
     stock_display: "In stock",
     fuel: "solar",
@@ -1241,7 +1252,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions NOT stated on the listing — never invent them
     specs: "1,024Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · sub-10ms UPS · 6,000 cycles to 70%+ · 50-min Emergency Charge",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). No owner ratings yet on this listing, so there is no proven rating to quote. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W — in stock as of Dec 6, 2026.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). Rated 3.5 stars from 11 ratings — a thin base, so treat the rating as early. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W — in stock as of Dec 6, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49ge811",
@@ -1280,11 +1291,11 @@ const ROSTER = [
     short: "Explorer 2000 v2 Solar Bundle",
     price: 999,
     price_display: "$999",
-    rating: "No ratings yet",
-    rating_value: 0,
-    rating_count: 0,
+    rating: "4.6 stars from 10 ratings",
+    rating_value: 4.6,
+    rating_count: 10,
     stock: "in",
-    stock_display: "Out of stock",
+    stock_display: "In stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042,
@@ -1295,7 +1306,7 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
     weight_lb: 39.5, // 17.9 kg per Jackery
     specs: "2,042Wh LiFePO4 battery · 2,200W continuous · 2×100W Mini solar panels included · ≤20ms UPS · under 30 dB · 39.5 lb · LiFePO4 rated 10+ years",
-    fit: "A DISTINCT SKU from the standalone Explorer 2000 v2 ($1,349) — the same 2,042Wh / 2,200W station, but with two 100W Mini panels instead of one 200W panel, at $999 ($380 below Jackery direct, which is out of stock). No owner ratings yet for this exact bundle, so there is no proven rating to quote. Not expandable — 2,042Wh is the ceiling.",
+    fit: "A DISTINCT SKU from the standalone Explorer 2000 v2 ($879) — the same 2,042Wh / 2,200W station, but with two 100W Mini panels instead of one 200W panel, at $999 ($380 below Jackery direct, which is out of stock). Rated 4.6 stars from 10 ratings for this exact bundle — a thin base. Not expandable — 2,042Wh is the ceiling.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/15009717653",
@@ -1322,7 +1333,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209,
     specs: "12,000 peak / 9,500 running watts · dual fuel · up to 12 hours at 50% load · 74 dB · 14-50R transfer-switch outlet · 209 lb",
-    fit: "12,000 peak / 9,500 running watts for $1,091.47 (was $1,299) — the most watts per dollar in today's set while it was in stock, sold by Pulsar Products Inc. Out of stock at Walmart as of Dec 5, 2026. Flags, stated plainly: NO carbon-monoxide auto-shutoff (Pulsar's own spec table says so), and a CARB conflict — the Walmart title says CARB Approved while Pulsar's spec sheet says CARB Certified: No. Not an inverter and not parallel capable. The weakest rating in today's set (3.9 stars from 169 ratings), with both poles quoted on the review page.",
+    fit: "12,000 peak / 9,500 running watts for $1,091.47 (was $1,299) — the most watts per dollar in today's set while it was in stock, sold by Brandsmart USA. Out of stock at Walmart as of Dec 5, 2026. Flags, stated plainly: NO carbon-monoxide auto-shutoff (Pulsar's own spec table says so), and a CARB conflict — the Walmart title says CARB Approved while Pulsar's spec sheet says CARB Certified: No. Not an inverter and not parallel capable. The weakest rating in today's set (3.9 stars from 169 ratings), with both poles quoted on the review page.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4j7EvuI", // verified resolving to item 695477131
@@ -1413,11 +1424,11 @@ const ROSTER = [
     id: "pulsar-gd10kbn",
     name: "Pulsar GD10KBN — Dual Fuel Inverter Generator",
     short: "GD10KBN",
-    price: 779,
-    price_display: "$779",
-    rating: "4.3 stars from 602 ratings",
+    price: 999,
+    price_display: "$999",
+    rating: "4.3 stars from 630 ratings",
     rating_value: 4.3,
-    rating_count: 602,
+    rating_count: 630,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "dual-fuel",
@@ -1430,7 +1441,7 @@ const ROSTER = [
     noise_dba: 68, // spec-block figure; the listing copy claims 50 dB and one buyer measured ~72–75 dB — flagged on the review page
     weight_lb: 125,
     specs: "10,500 peak / 8,000 running watts on gas · 9,400 peak / 7,200 running on propane · up to 10 hours at half load · 68 dB · electric push-button start · 14-50R RV outlet · 125 lb",
-    fit: "$779 (was $999, Black Friday) — but read the rating honestly: the PDP's 4.3 stars from 602 ratings is a FAMILY FIGURE aggregating every wattage variant on the listing; the 10,500W variant's own base is 3.97 stars from 37 Bazaarvoice reviews. Noise is contested too — the spec block says 68 dB, the listing copy claims 50 dB, and one buyer measured roughly 72–75 dB; 68 dB is the figure used here. The 12,000W ($749) and 15,000W ($1,299) variants on the same listing are both out of stock and are never presented as buyable.",
+    fit: "$999 — but read the rating honestly: the PDP's 4.3 stars from 630 ratings is a FAMILY FIGURE aggregating every wattage variant on the listing; the 10,500W variant's own base is 3.97 stars from 37 Bazaarvoice reviews. Noise is contested too — the spec block says 68 dB, the listing copy claims 50 dB, and one buyer measured roughly 72–75 dB; 68 dB is the figure used here. The 12,000W ($929.99) and 15,000W ($1,299) variants on the same listing are both out of stock and are never presented as buyable.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/12533757646",
@@ -1791,8 +1802,8 @@ const ROSTER = [
     id: "aceup-4000w",
     name: "Aceup Energy 4000W Dual Fuel Inverter Generator",
     short: "Aceup 4000W",
-    price: 469.99,
-    price_display: "$469.99",
+    price: 415.99,
+    price_display: "$415.99",
     rating: "4.4 stars from 21 ratings",
     rating_value: 4.4,
     rating_count: 21,
@@ -1808,7 +1819,7 @@ const ROSTER = [
     noise_dba: 62,
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "4,000 peak / 3,200 running watts · dual fuel (gasoline/propane) · 62 dB · 149cc · RV-ready · EPA compliant",
-    fit: "Dual-fuel 4,000 peak / 3,200 running watts at $469.99 (was $699.99), 62 dB, RV-ready — sold by Aceup Energy and Fulfilled by Walmart. This is the $469.99 listing (item 17964252048), not the $415.99 twin.",
+    fit: "Dual-fuel 4,000 peak / 3,200 running watts at $415.99 (was $699.99), 62 dB, RV-ready — sold by Aceup Energy and Fulfilled by Walmart. This is the dual-fuel listing (item 17964252048), distinct from the single-fuel AI4000S.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Aceup-Energy-4000W-Dual-Fuel-Inverter-Generator-3200W-Running-149Cc-Rv-Ready-Pull-Cord-Start-Epa-Compliant-Charger-Gas-Home/17964252048",
@@ -2090,9 +2101,9 @@ const ROSTER = [
     short: "GM10500XiT",
     price: 1399.99,
     price_display: "$1,399.99",
-    rating: "No ratings yet",
-    rating_value: 0,
-    rating_count: 0,
+    rating: "5.0 stars from 1 rating",
+    rating_value: 5.0,
+    rating_count: 1,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "dual-fuel", // listing specs table says Dual Fuel; manual claims tri-fuel (gas/propane/NG) — contested, see fit copy
@@ -2105,7 +2116,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 123.5,
     specs: "10,500 peak / 7,800 running watts on gasoline · tri-fuel per manual (9,500/7,000 propane, 8,500/6,250 natural gas) — listing says Dual Fuel, contested · 74 dBA · 123.5 lb · 50A outlet · ATS port",
-    fit: "The biggest open-frame inverter in the set — 7,800 running watts at $1,399.99, out of stock as of Dec 3, 2026. Honest catch: the manual calls it tri-fuel, but the listing's own specs table says Dual Fuel, so do not buy it as a settled tri-fuel unit until the listing is corrected. No reviews yet.",
+    fit: "The biggest open-frame inverter in the set — 7,800 running watts at $1,399.99, out of stock as of Dec 3, 2026. Honest catch: the manual calls it tri-fuel, but the listing's own specs table says Dual Fuel, so do not buy it as a settled tri-fuel unit until the listing is corrected. Rated 5.0 stars from 1 rating — a single review, so treat the rating as unproven.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/10500W-Genmax-Tri-Fuel-Open-Frame-Inverter-Generator-Ats-Port-Low-Noise-CO-Safety-Sensor-Digital-Readout-50A-Outlet-RV-Construction-Household-Backup/20500253685",
@@ -2132,7 +2143,7 @@ const ROSTER = [
     noise_dba: 68, // listing figure — third-party sources cite 67 dBA
     weight_lb: 70,
     specs: "4,000 surge / 3,500 running watts · 212cc · 7 hours at 50% load · 68 dB per the listing (third-party sources cite 67 dBA) · 70 lb · CO Watchdog · TT-30R RV outlet",
-    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $749.",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $899.90.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/WEN-RV-Ready-4000-Watt-Open-Frame-Inverter-Generator-with-CO-Watchdog-GN400iX/506908692",
@@ -2142,8 +2153,8 @@ const ROSTER = [
     id: "generac-gp3300i",
     name: "Generac GP3300i — Portable Inverter Generator",
     short: "GP3300i",
-    price: 749,
-    price_display: "$749.00",
+    price: 899.9,
+    price_display: "$899.90",
     rating: "4.3 stars from 396 ratings",
     rating_value: 4.3,
     rating_count: 396,
@@ -2159,7 +2170,7 @@ const ROSTER = [
     noise_dba: null, // no published noise figure on the listing — never invent one
     weight_lb: 59.5,
     specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
-    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $749 (was $849), in stock, sold by Generac itself. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
+    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $899.90, in stock, sold by Max Warehouse. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
@@ -2169,11 +2180,11 @@ const ROSTER = [
     id: "vtoman-jump-600x",
     name: "VTOMAN Jump 600X — Portable Power Station",
     short: "Jump 600X",
-    price: 249.99,
-    price_display: "$249.99",
-    rating: "4.1 stars from 74 ratings",
+    price: 229.99,
+    price_display: "$229.99",
+    rating: "4.1 stars from 76 ratings",
     rating_value: 4.1,
-    rating_count: 74,
+    rating_count: 76,
     stock: "in",
     stock_display: "In stock",
     fuel: "solar",
@@ -2186,7 +2197,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no engine
     weight_lb: 9.92,
     specs: "600W continuous / 1,200W surge · LiFePO4 · 9.92 lb · indoor-safe — capacity CONTESTED: pattern label says 299Wh, listing title says 268.8Wh",
-    fit: "The small-station pick at $249.99 (was $479.98), in stock. 600W continuous covers laptops, phones, router and lights — but the capacity is contested (299Wh pattern label vs 268.8Wh title), so treat runtime estimates as approximate.",
+    fit: "The small-station pick at $229.99 (was $479.98), in stock. 600W continuous covers laptops, phones, router and lights — but the capacity is contested (299Wh pattern label vs 268.8Wh title), so treat runtime estimates as approximate.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/VTOMAN-Jump-600X-Portable-Power-Station-600W-268-8Wh-LiFePO4-Battery-Solar-Generator-for-Home-Camping-Backup-Rvs-Outdoors/2641473565",
@@ -2282,8 +2293,8 @@ const ROSTER = [
     rating: "4.8 stars from 225 ratings",
     rating_value: 4.8,
     rating_count: 225,
-    stock: "out",
-    stock_display: "Out of stock",
+    stock: "in",
+    stock_display: "In stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042, // Jackery maker figure; bundle title lists 2,036Wh — rounding difference
@@ -2294,7 +2305,7 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-    fit: "The $999 bundle — the same 2,042Wh / 2,200W station as the $1,349 solar-bundle page, with a 12V car-charging cable instead of a panel. Out of stock at Walmart as of Dec 6, 2026 — released Dec 5, sold out the next day. 4.8 stars from 225 ratings.",
+    fit: "The $999 bundle — the same 2,042Wh / 2,200W station as the $879 solar-bundle page, with a 12V car-charging cable instead of a panel. In stock at Walmart as of Dec 8, 2026 — released Dec 5, sold out Dec 6, back in stock Dec 8. 4.8 stars from 225 ratings.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4jixJUp",
@@ -2383,8 +2394,8 @@ const ROSTER = [
     id: "ecoflow-delta-3-ultra",
     name: "EcoFlow DELTA 3 Ultra — Portable Power Station",
     short: "DELTA 3 Ultra",
-    price: 1369,
-    price_display: "$1,369.00",
+    price: 1499,
+    price_display: "$1,499.00",
     rating: "No ratings yet",
     rating_value: 0,
     rating_count: 0,
@@ -2400,7 +2411,7 @@ const ROSTER = [
     noise_dba: null, // no operating-noise figure published on the EcoFlow listing
     weight_lb: 72,
     specs: "3,072Wh LiFePO4 · 3,600W continuous output · 800W solar input · 120V only, no 240V · fixed battery, no expansion · 72 lb · indoor-safe",
-    fit: "The biggest EcoFlow station at $1,369 (was $1,599), preorder at EcoFlow US as of Dec 5, 2026 — ships in late December. 3,072Wh and 3,600W continuous with a TT-30 RV outlet. Limits, stated plainly: 120V only, fixed battery with no expansion, 800W solar cap, and no buyer ratings published yet. Buy link is the EcoFlow US affiliate link (Awin).",
+    fit: "The biggest EcoFlow station at $1,499 (was $1,599), preorder at EcoFlow US as of Dec 8, 2026 — ships in late December. 3,072Wh and 3,600W continuous with a TT-30 RV outlet. Limits, stated plainly: 120V only, fixed battery with no expansion, 800W solar cap, and no buyer ratings published yet. Buy link is the EcoFlow US affiliate link (Awin).",
     status: "coming",
     video: null,
     link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fecoflow-delta-3-ultra-portable-power-station-3072wh",
@@ -2489,11 +2500,11 @@ const ROSTER = [
     id: "firman-p03613-gas-generator",
     name: "Firman P03613 — Gas Generator",
     short: "P03613",
-    price: 682.19,
-    price_display: "$682.19",
-    rating: "4.8 stars from 96 ratings",
+    price: 688.87,
+    price_display: "$688.87",
+    rating: "4.8 stars from 97 ratings",
     rating_value: 4.8,
-    rating_count: 96,
+    rating_count: 97,
     stock: "in",
     stock_display: "In stock",
     fuel: "gas",
@@ -2504,7 +2515,7 @@ const ROSTER = [
     noise_dba: null, // noise NOT published on the listing
     weight_lb: null, // weight NOT published on the listing
     specs: "4,550 peak / 3,650 running watts · gasoline only · recoil start · CO Alert · 120V · runtime, tank size, weight, noise and outlets not published",
-    fit: "Sub-$700 gas generator at $682.19, in stock — 3,650 running watts with CO Alert and recoil start. Sold by FIRMAN Power Equipment, Inc. (marketplace). Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
+    fit: "Sub-$700 gas generator at $688.87, in stock — 3,650 running watts with CO Alert and recoil start. Sold by SIM Supply Inc (marketplace). Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4fjoDo1",
@@ -2534,6 +2545,114 @@ const ROSTER = [
     video: null,
     link: "https://walmrt.us/4A1ytSL",
     review_url: "/reviews/firman-p06701-gas-generator/",
+  },
+  {
+    id: "wgen9500tfc",
+    name: "Westinghouse WGen9500TFc — Tri-Fuel Generator",
+    short: "WGen9500TFc",
+    price: 1149,
+    price_display: "$1,149.00",
+    rating: "4.8 stars from 48,226 ratings",
+    rating_value: 4.8,
+    rating_count: 48226,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
+    type: "open-frame",
+    gas_peak_w: 12500,
+    gas_running_w: 9500,
+    propane_peak_w: 11200,
+    propane_running_w: 8500,
+    runtime_h: "Up to 12 hours at 25% load on gas",
+    noise_dba: 74,
+    weight_lb: 215,
+    specs: "12,500 peak / 9,500 running watts on gas · 11,200 / 8,500 on propane · 9,500 / 7,500 on natural gas · tri-fuel · remote electric start · CO sensor · 74 dBA · 215 lb · up to 12 hours at 25% load on gas · transfer-switch ready",
+    fit: "The tri-fuel whole-home pick at $1,149, in stock — 9,500 running watts on gas with propane and natural gas as backups, remote start and CO sensor. Sold and shipped by Westinghouse Outdoor Power. Honest catches: 74 dBA and 215 lb, and a conventional (non-inverter) unit with THD under 23% — not for sensitive electronics.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4AOJ5G5",
+    review_url: "/reviews/westinghouse-wgen9500tfc/",
+  },
+  {
+    id: "champion-201324",
+    name: "Champion 201324 — Wireless Remote Start Inverter Generator",
+    short: "201324",
+    price: 900,
+    price_display: "$900.00",
+    rating: "4.8 stars from 212 ratings",
+    rating_value: 4.8,
+    rating_count: 212,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 4500,
+    gas_running_w: 3500,
+    propane_peak_w: null, // gas-only — no propane option
+    propane_running_w: null, // gas-only — no propane option
+    runtime_h: "14 hours at 25% load",
+    noise_dba: 61,
+    weight_lb: 100.6,
+    specs: "4,500 peak / 3,500 running watts · gasoline only · wireless remote start · 61 dBA · CO Shield · RV-ready · 100.6 lb",
+    fit: "Quiet 61 dBA inverter at $900, in stock — 3,500 running watts with wireless remote start and CO Shield for RV and home backup. Sold by METROGOODS USA (marketplace). Honest catches: gasoline only with no propane option, third-party seller, and the price just dropped from $999.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4tUh64X",
+    review_url: "/reviews/champion-201324/",
+  },
+  {
+    id: "delta3",
+    name: "EcoFlow DELTA 3 — Portable Power Station",
+    short: "DELTA 3",
+    price: 629,
+    price_display: "$629.00",
+    rating: "4.4 stars from 319 ratings",
+    rating_value: 4.4,
+    rating_count: 319,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 1024,
+    continuous_w: 1800,
+    surge_w: 3600,
+    solar_input_w: 500,
+    runtime_h: null,
+    noise_dba: 0, // silent — under 30 dB below 600W per EcoFlow, no engine
+    weight_lb: 27.6,
+    specs: "1,024 Wh LiFePO4 battery · 1,800W continuous / 3,600W surge · 500W solar input · 27.6 lb · extra-battery expansion to 5 kWh · 4,000 cycles to 80%",
+    fit: "No fuel, no fumes, safe indoors — 1,800W of clean power in a 27.6 lb box at $629, in stock, with extra-battery expansion to 5 kWh. Runs a fridge for hours, not days; add solar panels or an extra battery for longer outages. Sold and shipped by EcoFlow Technology Inc.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/3Ycv3zf",
+    review_url: "/reviews/ecoflow-delta-3/",
+  },
+  {
+    id: "anker-solix-c800x",
+    name: "Anker SOLIX C800X — Portable Power Station",
+    short: "C800X",
+    price: 708.88,
+    price_display: "$708.88",
+    rating: "4.6 stars from 14 ratings",
+    rating_value: 4.6,
+    rating_count: 14,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "solar",
+    type: "power-station",
+    battery_wh: 768,
+    continuous_w: 1200,
+    surge_w: 1600,
+    solar_input_w: 300,
+    runtime_h: null,
+    noise_dba: 0, // no engine — silent in operation; no dB figure published
+    weight_lb: 23.1,
+    specs: "768 Wh LiFePO4 battery · 1,200W continuous / 1,600W surge · 300W solar input · 23.1 lb · 10 outlets · retractable camping light · 58-minute recharge",
+    fit: "No fuel, no fumes, safe indoors — 1,200W in a 23.1 lb box at $708.88, in stock, with a retractable camping light. Sold by Martin and Co US (marketplace, not Anker). Honest catches: $708.88 is above Anker direct's larger C1000 Gen 2 at $699.99, and the listing's own copy names the C800 Plus inside C800X copy — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4tIxSnD",
+    review_url: "/reviews/anker-solix-c800x/",
   },
 
 ];
@@ -2805,7 +2924,7 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 6, 2026)" : "In stock on Walmart (checked Dec 6, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 7, 2026)" : "In stock on Walmart (checked Dec 7, 2026)");
   else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 3, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");

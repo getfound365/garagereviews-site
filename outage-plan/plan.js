@@ -66,7 +66,7 @@
   // pulsar-pg12000b, pulsar-pgx60bisrco, wen-df451i,
   // champion-7250w-open-frame-inverter, pulsar-gd10kbn). Prices/stock as of
   // Nov 26, 2026. WEN DF451i is OUT OF STOCK ($879.99). The Jackery bundle
-  // is a DISTINCT SKU from the standalone Explorer 2000 v2 ($1,349) and has
+  // is a DISTINCT SKU from the standalone Explorer 2000 v2 ($879) and has
   // NO ratings yet; surgeW null (not stated on the Jackery page) and
   // noiseDba null ("<30 dB" per the maker — no single figure). PG12000B
   // propane watts equal the gas watts per Pulsar's own spec table, and it
@@ -136,7 +136,17 @@
   // the heater branch below, never through the watts fit check. Its 4.4
   // stars from 1,060 ratings is a variant-family figure (natural gas +
   // propane), stated as such on the review page.
-  // Dec 6, 2026: +3 models (firman-p06701, mr-heater-mhvbf20ngt, vevor-8kw-diesel-air-heater) — verified from the live review pages that day. Firman is gas-only; 12h runtime at 50% load, 74 dBA; tank/weight conflict on listing. Mr. Heater 20K is a HEATER (type "heater") — backup heat with no electricity needed. VEVOR diesel heater is a HEATER (type "heater") — needs 12V power and exhaust routing indoors, stated in its specs.
+  // Dec 6, 2026: +3 models (firman-p06701, mr-heater-mhvbf20ngt, vevor-8kw-diesel-air-heater)
+  // Dec 8, 2026: +3 models (champion-201324, dyna-glo-30000-btu-propane-infrared-wall-heater, comfort-glow-cgp150) — verified from the live review pages that day. Champion is a gas-only inverter (4,500/3,500W, 61 dBA). Both heaters are type "heater" — backup heat with no electricity needed. — verified from the live review pages that day. Firman is gas-only; 12h runtime at 50% load, 74 dBA; tank/weight conflict on listing. Mr. Heater 20K is a HEATER (type "heater") — backup heat with no electricity needed. VEVOR diesel heater is a HEATER (type "heater") — needs 12V power and exhaust routing indoors, stated in its specs.
+  // Dec 8, 2026: deal-watcher updates — WGen9500DF OUT OF STOCK; Jackery
+  // 1000 v2 PREORDER (releases Jan 4, 2027, arrives Jan 12; eBay $529.99
+  // still the buyable option); Jackery 2000 v2 12V bundle BACK IN STOCK;
+  // GP3300i $719 -> $899.90 (Max Warehouse); DELTA 3 $599 -> $629;
+  // DELTA 3 Ultra $1,369 -> $1,499 (still preorder); Greenworks 60V
+  // $699.99 -> $748.00; Jackery 1000 Plus (Restored) $449 -> $559 (HK JEST,
+  // low stock); MHVFBF30LPT $249.99 -> $208.00; ratings: HomePower 1000 v2
+  // 3.5/11, 2000 v2 solar bundle 4.6/10, GM10500XiT 5.0/1. Prices/stock
+  // as of Dec 8, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -157,7 +167,7 @@
       short: "WGen9500DF",
       price: 999, priceDisplay: "$999",
       rating: "4.8 stars from 26,408 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "up to 12 hours",
@@ -185,7 +195,7 @@
       short: "Jackery Explorer 1000 v2",
       price: 589, priceDisplay: "$589",
       rating: "4.9 stars from 299 ratings",
-      stock: "Out of stock on Walmart", inStock: false,
+      stock: "Preorder — releases Jan 4, 2027", inStock: false,
       continuousW: 1500, surgeW: 3000, batteryWh: 1060,
       runtime: null,
       noiseDba: 0, weightLb: 23.8,
@@ -226,8 +236,8 @@
     g12kbn: {
       name: "Pulsar G12KBN — Dual Fuel Portable Generator",
       short: "G12KBN",
-      price: 749, priceDisplay: "$749",
-      rating: "4.3 stars from 596 ratings",
+      price: 929.99, priceDisplay: "$929.99",
+      rating: "4.3 stars from 630 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12000,
       propaneRunningW: 8550, propanePeakW: 10800,
@@ -268,8 +278,8 @@
     ai4000s: {
       name: "Aceup Energy AI4000S — Inverter Generator",
       short: "AI4000S",
-      price: 399.99, priceDisplay: "$399.99",
-      rating: "4.3 stars from 170 ratings",
+      price: 378.88, priceDisplay: "$378.88",
+      rating: "4.2 stars from 180 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4000, // listing states 3,200 running watts; manual states 3,400
       propaneRunningW: null, propanePeakW: null,
@@ -478,8 +488,8 @@
     "anker-solix-c1000x-gen2": {
       name: "Anker SOLIX C1000X Gen 2 — Portable Power Station",
       short: "SOLIX C1000X Gen 2",
-      price: 599.99, priceDisplay: "$599.99",
-      rating: "4.5 stars from 57 ratings",
+      price: 569.99, priceDisplay: "$569.99",
+      rating: "4.5 stars from 62 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 2000, surgeW: null, batteryWh: 1024, // surge CONTESTED: 2,400W marketing vs 3,000W spec table — never pick one
       runtime: null,
@@ -533,7 +543,7 @@
     "jackery1000plus-restored": {
       name: "Jackery Explorer 1000 Plus (Restored) + 100W Mini Panel — Portable Power Station",
       short: "Explorer 1000 Plus (Restored)",
-      price: 449, priceDisplay: "$449",
+      price: 559, priceDisplay: "$559.00",
       rating: "5.0 stars from 5 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2000, surgeW: 4000, batteryWh: 1264,
@@ -546,8 +556,8 @@
     river3plus: {
       name: "EcoFlow RIVER 3 Plus — Portable Power Station",
       short: "RIVER 3 Plus",
-      price: 289, priceDisplay: "From $289",
-      rating: "4.6 stars from 58 ratings",
+      price: 239, priceDisplay: "From $239",
+      rating: "4.6 stars from 76 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 600, surgeW: null, batteryWh: 286, // surge null: 1,200W X-Boost is per the bundle variant name only, not a verified surge rating; battery 286Wh maker figure, bundle name says 268Wh
       runtime: null,
@@ -586,8 +596,8 @@
     jackery2000v2: {
       name: "Jackery Explorer 2000 v2 — Portable Power Station",
       short: "Jackery Explorer 2000 v2",
-      price: 1349, priceDisplay: "$1,349",
-      rating: "4.5 stars from 300 ratings",
+      price: 879, priceDisplay: "$879",
+      rating: "4.4 stars from 317 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle name says 2,036Wh — rounding difference
       runtime: null,
@@ -638,7 +648,7 @@
     "greenworks-60v-2000w-inverter": {
       name: "Greenworks 60V 2000W 4-Slot Battery Inverter",
       short: "Greenworks 60V Inverter",
-      price: 699.99, priceDisplay: "$699.99",
+      price: 748, priceDisplay: "$748.00",
       rating: "4.2 stars from 20 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2000, surgeW: 3000, batteryWh: null, // inverter-only: 0 Ah built in; up to 1,728Wh with the owner's own 60V batteries
@@ -678,7 +688,7 @@
       name: "Jackery HomePower 1000 v2 — Portable Power Station",
       short: "HomePower 1000 v2",
       price: 549, priceDisplay: "$549",
-      rating: "No ratings yet",
+      rating: "3.5 stars from 11 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1500, surgeW: 3000, batteryWh: 1024,
       runtime: "8 hours", // listing spec-block figure
@@ -705,8 +715,8 @@
       name: "Jackery Explorer 2000 v2 + 2×100W Mini Solar Panels — Portable Power Station",
       short: "Explorer 2000 v2 Solar Bundle",
       price: 999, priceDisplay: "$999",
-      rating: "No ratings yet",
-      stock: "Out of stock", inStock: false,
+      rating: "4.6 stars from 10 ratings",
+      stock: "In stock", inStock: true,
       continuousW: 2200, surgeW: null, batteryWh: 2042, // surge wattage NOT stated on the Jackery page — never invent one
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -773,8 +783,8 @@
     "pulsar-gd10kbn": {
       name: "Pulsar GD10KBN — Dual Fuel Inverter Generator",
       short: "GD10KBN",
-      price: 779, priceDisplay: "$779",
-      rating: "4.3 stars from 602 ratings",
+      price: 999, priceDisplay: "$999",
+      rating: "4.3 stars from 630 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 8000, gasPeakW: 10500,
       propaneRunningW: 7200, propanePeakW: 9400,
@@ -857,7 +867,7 @@
     "aceup-4000w": {
       name: "Aceup Energy 4000W Dual Fuel Inverter Generator",
       short: "Aceup 4000W",
-      price: 469.99, priceDisplay: "$469.99",
+      price: 415.99, priceDisplay: "$415.99",
       rating: "4.4 stars from 21 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4000,
@@ -1010,7 +1020,7 @@
       name: "Genmax GM10500XiT — Tri-Fuel Open Frame Inverter Generator",
       short: "GM10500XiT",
       price: 1399.99, priceDisplay: "$1,399.99",
-      rating: "No ratings yet",
+      rating: "5.0 stars from 1 rating",
       stock: "Out of stock", inStock: false,
       gasRunningW: 7800, gasPeakW: 10500,
       propaneRunningW: 7000, propanePeakW: 9500, // manual figures — tri-fuel claim contested (listing says Dual Fuel)
@@ -1037,7 +1047,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 749, priceDisplay: "$749.00",
+      price: 899.9, priceDisplay: "$899.90",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1051,8 +1061,8 @@
     "vtoman-jump-600x": {
       name: "VTOMAN Jump 600X — Portable Power Station",
       short: "Jump 600X",
-      price: 249.99, priceDisplay: "$249.99",
-      rating: "4.1 stars from 74 ratings",
+      price: 229.99, priceDisplay: "$229.99",
+      rating: "4.1 stars from 76 ratings",
       stock: "In stock", inStock: true,
       continuousW: 600, surgeW: 1200, batteryWh: 299, // pattern label — title says 268.8Wh; contested
       runtime: null,
@@ -1106,7 +1116,7 @@
       short: "Explorer 2000 v2 12V Bundle",
       price: 999, priceDisplay: "$999.00",
       rating: "4.8 stars from 225 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle title says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -1174,7 +1184,7 @@
     "ecoflow-delta-3-ultra": {
       name: "EcoFlow DELTA 3 Ultra — Portable Power Station",
       short: "DELTA 3 Ultra",
-      price: 1369, priceDisplay: "$1,369.00",
+      price: 1499, priceDisplay: "$1,499.00",
       rating: "No ratings yet",
       stock: "Preorder", inStock: false,
       continuousW: 3600, surgeW: null, batteryWh: 3072, // surge watts not published on the EcoFlow listing — never invent one
@@ -1244,8 +1254,8 @@
     "firman-p03613": {
       name: "Firman P03613 — Gas Generator",
       short: "P03613",
-      price: 682.19, priceDisplay: "$682.19",
-      rating: "4.8 stars from 96 ratings",
+      price: 688.87, priceDisplay: "$688.87",
+      rating: "4.8 stars from 97 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3650, gasPeakW: 4550,
       propaneRunningW: null, propanePeakW: null,
@@ -1313,6 +1323,120 @@
       specs: "8 kW diesel air heater (Style 3 / CY-29) · heats 161–215 sq ft · DC 12–24V power required · 5L tank · indoor use needs ventilation and exhaust routing",
       link: "https://walmrt.us/4jAR95S",
       reviewUrl: "/reviews/vevor-8kw-diesel-air-heater/"
+    },
+    "wgen9500tfc": {
+      name: "Westinghouse WGen9500TFc — Tri-Fuel Generator",
+      short: "WGen9500TFc",
+      price: 1149, priceDisplay: "$1,149.00",
+      rating: "4.8 stars from 48,226 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 9500, gasPeakW: 12500,
+      propaneRunningW: 8500, propanePeakW: 11200,
+      runtime: "Up to 12 hours at 25% load on gas",
+      noiseDba: 74, weightLb: 215,
+      specs: "12,500 peak / 9,500 running watts on gas · 11,200 / 8,500 on propane · 9,500 / 7,500 on natural gas · tri-fuel · remote electric start · CO sensor · 74 dBA · 215 lb · transfer-switch ready",
+      link: "https://walmrt.us/4AOJ5G5",
+      reviewUrl: "/reviews/westinghouse-wgen9500tfc/"
+    },
+    "delta3": {
+      name: "EcoFlow DELTA 3 — Portable Power Station",
+      short: "DELTA 3",
+      price: 629, priceDisplay: "$629.00",
+      rating: "4.4 stars from 319 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 1800, surgeW: 3600, batteryWh: 1024,
+      runtime: null,
+      noiseDba: 0, weightLb: 27.6,
+      specs: "1,024 Wh LiFePO4 battery · 1,800W continuous / 3,600W surge · 500W solar input · 27.6 lb · extra-battery expansion to 5 kWh · 4,000 cycles to 80%",
+      link: "https://walmrt.us/3Ycv3zf",
+      reviewUrl: "/reviews/ecoflow-delta-3/"
+    },
+    "anker-solix-c800x": {
+      name: "Anker SOLIX C800X — Portable Power Station",
+      short: "C800X",
+      price: 708.88, priceDisplay: "$708.88",
+      rating: "4.6 stars from 14 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 1200, surgeW: 1600, batteryWh: 768,
+      runtime: null,
+      noiseDba: 0, weightLb: 23.1,
+      specs: "768 Wh LiFePO4 battery · 1,200W continuous / 1,600W surge · 300W solar input · 23.1 lb · 10 outlets · retractable camping light · 58-minute recharge",
+      link: "https://walmrt.us/4tIxSnD",
+      reviewUrl: "/reviews/anker-solix-c800x/"
+    },
+    "mr-heater-mhvbf30lpt": {
+      name: "Mr. Heater MHVFBF30LPT — 30,000 BTU Blue Flame Propane Heater",
+      short: "MHVFBF30LPT",
+      type: "heater",
+      price: 208, priceDisplay: "$208.00",
+      rating: "4.4 stars from 1,070 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "30,000 BTU blue-flame (convection) propane vent-free wall heater · heats up to 1,000 sq ft (some listings say 750 — plan for 750) · no electricity required — keeps heating when the power is out · thermostat · battery ignition · ODS shutoff",
+      link: "https://walmrt.us/4jt10vy",
+      reviewUrl: "/reviews/mr-heater-30000-btu-blue-flame-propane-heater/"
+    },
+    "mr-heater-mhvbf20lpt": {
+      name: "Mr. Heater MHVFBF20LPT — 20,000 BTU Blue Flame Propane Heater",
+      short: "MHVFBF20LPT",
+      type: "heater",
+      price: 179.99, priceDisplay: "$179.99",
+      rating: "4.5 stars from 140 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "20,000 BTU blue-flame (convection) propane vent-free wall heater · heats up to 700 sq ft (manual says ~500 as supplemental heat — plan for 500) · no electricity required — keeps heating when the power is out · thermostat · battery ignition · ODS shutoff",
+      link: "https://walmrt.us/4tI9Itb",
+      reviewUrl: "/reviews/mr-heater-20000-btu-blue-flame-propane-heater/"
+    },
+    "champion-201324": {
+      name: "Champion 201324 — Wireless Remote Start Inverter Generator",
+      short: "201324",
+      price: 900, priceDisplay: "$900.00 (was $999.00)",
+      rating: "4.8 stars from 212 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3500, gasPeakW: 4500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "14 hours at 25% load",
+      noiseDba: 61, weightLb: 100.6,
+      specs: "4,500 peak / 3,500 running watts · gasoline only · wireless remote start · 61 dBA · CO Shield · RV-ready",
+      link: "https://walmrt.us/4tUh64X",
+      reviewUrl: "/reviews/champion-201324/"
+    },
+    "dyna-glo-30000-btu-propane-infrared-wall-heater": {
+      name: "Dyna-Glo 30,000 BTU Liquid Propane Infrared Wall Heater",
+      short: "Dyna-Glo 30K LP IR",
+      type: "heater",
+      price: 247.99, priceDisplay: "$247.99",
+      rating: "4.4 stars from 260 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "30,000 BTU liquid propane infrared (radiant) vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · manual control · 260-review figure is a family figure shared with the natural gas variant",
+      link: "https://walmrt.us/4fjpvZJ",
+      reviewUrl: "/reviews/dyna-glo-30000-btu-propane-infrared-wall-heater/"
+    },
+    "comfort-glow-cgp150": {
+      name: "Comfort Glow CGP150 — 10,000 BTU Blue Flame Propane Wall Heater",
+      short: "CGP150",
+      type: "heater",
+      price: 138, priceDisplay: "$138.00",
+      rating: "4.6 stars from 16 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "10,000 BTU blue-flame (convection) propane vent-free wall heater · heats up to 400 sq ft · no electricity required — keeps heating when the power is out",
+      link: "https://walmrt.us/4l0umCM",
+      reviewUrl: "/reviews/comfort-glow-cgp150/"
     },
 
   };
@@ -1433,7 +1557,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 6, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 7, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     $("buy-link").href = m.link;
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
@@ -1556,7 +1680,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 6, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 7, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");
