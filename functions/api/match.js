@@ -201,6 +201,11 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // low stock); ratings: HomePower 1000 v2 3.5/11, 2000 v2 solar bundle
 // 4.6/10, GM10500XiT 5.0/1; PG12000B seller now Brandsmart USA.
 // Prices/stock as of Dec 8, 2026.
+// Dec 10, 2026: deal-watcher updates — GP3300i $909.48 -> $934.26 (Supply
+// the Home); OUKITEL P2001 Plus $659.99 -> $699.00; A-iPower 2300W $575 ->
+// $500 (fg.com); Firman P03613 $682.19 -> $688.87 (SIM Supply Inc);
+// DuroMax XP5500HX OUT OF STOCK; WGen9500TFc OUT OF STOCK (both keep last
+// live price). Prices/stock as of Dec 10, 2026.
 
 const ROSTER = [
   {
@@ -1128,8 +1133,8 @@ const ROSTER = [
     id: "oukitel-p2001-plus",
     name: "OUKITEL P2001 Plus — Portable Power Station",
     short: "P2001 Plus",
-    price: 659.99,
-    price_display: "$659.99",
+    price: 699,
+    price_display: "$699.00",
     rating: "4.7 stars from 6 ratings",
     rating_value: 4.7,
     rating_count: 6,
@@ -1145,7 +1150,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: 48.5,
     specs: "2,048Wh LiFePO4 battery · 2,400W continuous / 4,800W surge · 500W solar input · <10ms EPS · 48.5 lb · 3,500+ cycles",
-    fit: "No fuel, no fumes, safe indoors — 2,400W of clean power in a 48.5 lb box at $659.99, the same price as the Bailibatt 2000W but with a stated 2,048Wh battery the Bailibatt listing never states. Flag: Walmart's Brand field reads FFpower, not OUKITEL — the seller is OUKITEL-Official-US. Thin review base (4.7 stars from 6 ratings), so the rating is early, not proven. In stock at Walmart as of Dec 6, 2026.",
+    fit: "No fuel, no fumes, safe indoors — 2,400W of clean power in a 48.5 lb box at $699.00, $39.01 more than the Bailibatt 2000W but with a stated 2,048Wh battery the Bailibatt listing never states. Flag: Walmart's Brand field reads FFpower, not OUKITEL — the seller is OUKITEL-Official-US. Thin review base (4.7 stars from 6 ratings), so the rating is early, not proven. In stock at Walmart as of Dec 10, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tjxDzd",
@@ -1226,7 +1231,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions not stated on the listing
     specs: "2,000W continuous / 4,000W surge · LiFePO4 · 4,000+ cycles — Wh capacity NOT stated on the listing, so no battery size is claimed",
-    fit: "CAUTION: the single written review is 1 star and alleges the unit is mislabelled on wattage; no-name brand with no brand site and no stated Wh capacity, weight or warranty. At $659.99 (was $1,099.99) it costs the same as the OUKITEL P2001 Plus, which states a 2,048Wh battery and a named seller — the OUKITEL is the safer buy at the same price.",
+    fit: "CAUTION: the single written review is 1 star and alleges the unit is mislabelled on wattage; no-name brand with no brand site and no stated Wh capacity, weight or warranty. At $659.99 (was $1,099.99) it costs $39.01 less than the OUKITEL P2001 Plus ($699.00), which states a 2,048Wh battery and a named seller — the OUKITEL is the safer buy for $39.01 more.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4th04gY",
@@ -1253,7 +1258,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: null, // weight/dimensions NOT stated on the listing — never invent them
     specs: "1,024Wh LiFePO4 battery · 1,500W continuous / 3,000W surge · 400W solar input · sub-10ms UPS · 6,000 cycles to 70%+ · 50-min Emergency Charge",
-    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). Rated 3.5 stars from 11 ratings — a thin base, so treat the rating as early. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $659.99 is the step up to 2,400W — in stock as of Dec 6, 2026.",
+    fit: "No fuel, no fumes, safe indoors — 1,500W of clean power at $549 (was $629). Rated 3.5 stars from 11 ratings — a thin base, so treat the rating as early. The Pecron F1000LFP at $469 is the cheaper in-stock 1,500W alternative with a rating; the OUKITEL P2001 Plus at $699.00 is the step up to 2,400W — in stock as of Dec 10, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49ge811",
@@ -2144,7 +2149,7 @@ const ROSTER = [
     noise_dba: 68, // listing figure — third-party sources cite 67 dBA
     weight_lb: 70,
     specs: "4,000 surge / 3,500 running watts · 212cc · 7 hours at 50% load · 68 dB per the listing (third-party sources cite 67 dBA) · 70 lb · CO Watchdog · TT-30R RV outlet",
-    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $909.48.",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $934.26.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/WEN-RV-Ready-4000-Watt-Open-Frame-Inverter-Generator-with-CO-Watchdog-GN400iX/506908692",
@@ -2154,8 +2159,8 @@ const ROSTER = [
     id: "generac-gp3300i",
     name: "Generac GP3300i — Portable Inverter Generator",
     short: "GP3300i",
-    price: 909.48,
-    price_display: "$909.48",
+    price: 934.26,
+    price_display: "$934.26",
     rating: "4.3 stars from 396 ratings",
     rating_value: 4.3,
     rating_count: 396,
@@ -2171,7 +2176,7 @@ const ROSTER = [
     noise_dba: null, // no published noise figure on the listing — never invent one
     weight_lb: 59.5,
     specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
-    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $909.48, in stock, sold by Max Warehouse. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
+    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $934.26, in stock, sold by Supply the Home. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
@@ -2267,8 +2272,8 @@ const ROSTER = [
     rating: "4.7 stars from 266 ratings",
     rating_value: 4.7,
     rating_count: 266,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel",
     type: "open-frame",
     gas_peak_w: 5500,
@@ -2279,7 +2284,7 @@ const ROSTER = [
     noise_dba: 69,
     weight_lb: 128,
     specs: "5,500 peak / 4,500 running watts on gas · 5,225 peak / 4,275 running on propane (per DuroMax — listing disagrees) · up to 19 hours at 25% load · 69 dB · 128 lb · CO Alert · remote start · 120/240V",
-    fit: "Dual-fuel open-frame at $629, in stock — 4,500 running watts with remote start, CO Alert and 120/240V. The trade is noise: 69 dB is loud for a campground. Propane watts are per DuroMax's spec sheet; the Walmart listing disagrees with itself on them. Sold by marketplace seller DuroMax Power, not shipped by Walmart.",
+    fit: "Dual-fuel open-frame at $629, out of stock on Walmart as of Dec 10, 2026 — 4,500 running watts with remote start, CO Alert and 120/240V. The trade is noise: 69 dB is loud for a campground. Propane watts are per DuroMax's spec sheet; the Walmart listing disagrees with itself on them. Sold by marketplace seller DuroMax Power, not shipped by Walmart.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4zWg9KG",
@@ -2476,8 +2481,8 @@ const ROSTER = [
     id: "a-ipower-2300w-inverter-generator",
     name: "A-iPower 2300W — Portable Inverter Generator",
     short: "2300W",
-    price: 575,
-    price_display: "$575.00",
+    price: 500,
+    price_display: "$500.00",
     rating: "4.5 stars from 270 ratings",
     rating_value: 4.5,
     rating_count: 270,
@@ -2491,7 +2496,7 @@ const ROSTER = [
     noise_dba: 61,
     weight_lb: 40.8,
     specs: "2,300 peak / 1,800 running watts · 80cc · 61 dBA · 40.8 lb · up to 9 hours at 25% load · pure sine wave under 3% THD · CO Sensor Shutdown · parallel-ready, cables included · wheel kit",
-    fit: "Lightweight gas-only inverter at $575, in stock — 1,800 running watts in a 40.8 lb package with a wheel kit and parallel cables in the box. 61 dBA and under 3% THD, safe for sensitive electronics, with the strongest owner base in this batch (270 ratings). Sold by SALESNOW (marketplace).",
+    fit: "Lightweight gas-only inverter at $500, in stock — 1,800 running watts in a 40.8 lb package with a wheel kit and parallel cables in the box. 61 dBA and under 3% THD, safe for sensitive electronics, with the strongest owner base in this batch (270 ratings). Sold by fg.com (marketplace).",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4AsNdLD",
@@ -2501,8 +2506,8 @@ const ROSTER = [
     id: "firman-p03613-gas-generator",
     name: "Firman P03613 — Gas Generator",
     short: "P03613",
-    price: 682.19,
-    price_display: "$682.19",
+    price: 688.87,
+    price_display: "$688.87",
     rating: "4.8 stars from 97 ratings",
     rating_value: 4.8,
     rating_count: 97,
@@ -2516,7 +2521,7 @@ const ROSTER = [
     noise_dba: null, // noise NOT published on the listing
     weight_lb: null, // weight NOT published on the listing
     specs: "4,550 peak / 3,650 running watts · gasoline only · recoil start · CO Alert · 120V · runtime, tank size, weight, noise and outlets not published",
-    fit: "Sub-$700 gas generator at $682.19, in stock — 3,650 running watts with CO Alert and recoil start. Sold by FIRMAN Power Equipment, Inc. (marketplace). Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
+    fit: "Sub-$700 gas generator at $688.87, in stock — 3,650 running watts with CO Alert and recoil start. Sold by SIM Supply Inc (marketplace). Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4fjoDo1",
@@ -2556,8 +2561,8 @@ const ROSTER = [
     rating: "4.8 stars from 48,226 ratings",
     rating_value: 4.8,
     rating_count: 48226,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
     type: "open-frame",
     gas_peak_w: 12500,
@@ -2568,7 +2573,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 215,
     specs: "12,500 peak / 9,500 running watts on gas · 11,200 / 8,500 on propane · 9,500 / 7,500 on natural gas · tri-fuel · remote electric start · CO sensor · 74 dBA · 215 lb · up to 12 hours at 25% load on gas · transfer-switch ready",
-    fit: "The tri-fuel whole-home pick at $1,149, in stock — 9,500 running watts on gas with propane and natural gas as backups, remote start and CO sensor. Sold and shipped by Westinghouse Outdoor Power. Honest catches: 74 dBA and 215 lb, and a conventional (non-inverter) unit with THD under 23% — not for sensitive electronics.",
+    fit: "The tri-fuel whole-home pick at $1,149, out of stock on Walmart as of Dec 10, 2026 — 9,500 running watts on gas with propane and natural gas as backups, remote start and CO sensor. Sold and shipped by Westinghouse Outdoor Power. Honest catches: 74 dBA and 215 lb, and a conventional (non-inverter) unit with THD under 23% — not for sensitive electronics.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4AOJ5G5",
