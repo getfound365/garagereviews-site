@@ -148,6 +148,15 @@
   // low stock); MHVFBF30LPT $249.99 -> $208.00; ratings: HomePower 1000 v2
   // 3.5/11, 2000 v2 solar bundle 4.6/10, GM10500XiT 5.0/1. Prices/stock
   // as of Dec 8, 2026.
+  // Dec 10, 2026: deal-watcher updates — 310CRK $479.00 -> $453.99
+  // (Northern Tool + Equipment; eBay restocked at $453.99, qty 2);
+  // GP3300i $909.48 -> $934.26 (Supply the Home); OUKITEL P2001 Plus
+  // $659.99 -> $699.00; A-iPower 2300W $575 -> $500 (fg.com); Firman
+  // P03613 $682.19 -> $688.87 (SIM Supply Inc); MHVFRD30NGT $219.99 ->
+  // $229.99 (Northern Tool + Equipment); MHVFBF30LPT $208.00 -> $249.99
+  // (Acme Tools); MHVFBF20LPT $179.99 -> $219.94 (The Factory Depot);
+  // DuroMax XP5500HX OUT OF STOCK; WGen9500TFc OUT OF STOCK (both keep
+  // last live price). Prices/stock as of Dec 10, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -308,7 +317,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 479.00, priceDisplay: "$479.00",
+      price: 453.99, priceDisplay: "$453.99",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -636,7 +645,7 @@
     "oukitel-p2001-plus": {
       name: "OUKITEL P2001 Plus — Portable Power Station",
       short: "P2001 Plus",
-      price: 659.99, priceDisplay: "$659.99",
+      price: 699, priceDisplay: "$699.00",
       rating: "4.7 stars from 6 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 4800, batteryWh: 2048,
@@ -1048,7 +1057,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 909.48, priceDisplay: "$909.48",
+      price: 934.26, priceDisplay: "$934.26",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1103,7 +1112,7 @@
       short: "XP5500HX",
       price: 629, priceDisplay: "$629.00",
       rating: "4.7 stars from 266 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 4500, gasPeakW: 5500,
       propaneRunningW: 4275, propanePeakW: 5225, // per DuroMax spec sheet — Walmart listing disagrees with itself on propane watts
       runtime: "up to 19 hours on gas at 25% load (9 hours at 50%); propane up to 15 hours at 25% load (8 hours at 50%)",
@@ -1226,7 +1235,7 @@
     "a-ipower-2300w": {
       name: "A-iPower 2300W — Portable Inverter Generator",
       short: "2300W",
-      price: 575, priceDisplay: "$575.00",
+      price: 500, priceDisplay: "$500.00",
       rating: "4.5 stars from 270 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2300,
@@ -1241,7 +1250,7 @@
       name: "Mr. Heater MHVFRD30NGT — 30,000 BTU Radiant Natural Gas Heater",
       short: "MHVFRD30NGT",
       type: "heater",
-      price: 219.99, priceDisplay: "$219.99 (was $239.99)",
+      price: 229.99, priceDisplay: "$229.99 (was $239.99)",
       rating: "4.44 stars from 86 reviews",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1255,7 +1264,7 @@
     "firman-p03613": {
       name: "Firman P03613 — Gas Generator",
       short: "P03613",
-      price: 682.19, priceDisplay: "$682.19",
+      price: 688.87, priceDisplay: "$688.87",
       rating: "4.8 stars from 97 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3650, gasPeakW: 4550,
@@ -1330,7 +1339,7 @@
       short: "WGen9500TFc",
       price: 1149, priceDisplay: "$1,149.00",
       rating: "4.8 stars from 48,226 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "Up to 12 hours at 25% load on gas",
@@ -1369,7 +1378,7 @@
       name: "Mr. Heater MHVFBF30LPT — 30,000 BTU Blue Flame Propane Heater",
       short: "MHVFBF30LPT",
       type: "heater",
-      price: 208, priceDisplay: "$208.00",
+      price: 249.99, priceDisplay: "$249.99",
       rating: "4.4 stars from 1,070 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1384,7 +1393,7 @@
       name: "Mr. Heater MHVFBF20LPT — 20,000 BTU Blue Flame Propane Heater",
       short: "MHVFBF20LPT",
       type: "heater",
-      price: 179.99, priceDisplay: "$179.99",
+      price: 219.94, priceDisplay: "$219.94",
       rating: "4.5 stars from 140 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
