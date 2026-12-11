@@ -1,6 +1,6 @@
 # Garage Reviews
 
-Garage Reviews publishes honest, research-first reviews of generators and backup-power gear, plus workbenches, hunting gear, and other garage gear. Every pick is checked against the live listing before it is published: real prices, real specs, real stock status. No paid placements, no hype. Every product gets a written review and, where filmed, a video review. The site does not sell products directly; buy links go to Walmart (Walmart Creator) and eBay (eBay Partner Network), and Garage Reviews earns from qualifying purchases made through those links at no extra cost to the buyer. Sweaty Yeti sauna links go direct to the maker (affiliate link, coupon getfound3655 for 5% off) — Garage Reviews earns a flat $1,500 per sauna sale. Prices and stock were checked Nov 18–Dec 9, 2026 and can change.
+Garage Reviews publishes honest, research-first reviews of generators and backup-power gear, plus workbenches, hunting gear, and other garage gear. Every pick is checked against the live listing before it is published: real prices, real specs, real stock status. No paid placements, no hype. Every product gets a written review and, where filmed, a video review. The site does not sell products directly; buy links go to Walmart (Walmart Creator) and eBay (eBay Partner Network), and Garage Reviews earns from qualifying purchases made through those links at no extra cost to the buyer. Sweaty Yeti sauna links go direct to the maker (affiliate link, coupon getfound3655 for 5% off) — Garage Reviews earns a flat $1,500 per sauna sale. Prices and stock were checked Nov 18–Dec 10, 2026 and can change.
 
 ## What the site covers
 
@@ -9,7 +9,7 @@ Garage Reviews publishes honest, research-first reviews of generators and backup
 - Every review states the verified watts (gas and propane), runtime, noise, weight, and outlets, and says plainly when a product is out of stock or when a cheaper option exists.
 - No hands-on testing is claimed that has not been done; reviews are honest research from the live listing and the maker's spec sheet.
 
-## The roster (verified Nov 18–Dec 9, 2026)
+## The roster (verified Nov 18–Dec 10, 2026)
 
 - Westinghouse iGen4500DF: $949, in stock on Walmart, 4.7 stars from 8,821 ratings. Dual-fuel inverter generator, 4,500 peak / 3,700 running watts on gas, 4,050 / 3,330 on propane, up to 18 hours runtime, 52 dBA. Full written + video review. Review: https://garagereviews.us/reviews/westinghouse-igen4500df/
 - Westinghouse WGen9500DF: $999, OUT OF STOCK on Walmart as of Dec 8, 2026, 4.8 stars from 26,408 ratings. Dual-fuel generator, 12,500 peak / 9,500 running watts on gas, 11,200 / 8,500 on propane. Full written + video review. Review: https://garagereviews.us/reviews/westinghouse-wgen9500df/
@@ -79,15 +79,15 @@ Garage Reviews publishes honest, research-first reviews of generators and backup
 
 - Home: https://garagereviews.us/
 - Compare all gear (hub): https://garagereviews.us/compare/
-- Compare generators (72 fuel generators, $179–$1,949): https://garagereviews.us/compare/generators/
-- Compare portable power stations (28 stations, $139.99–$1,499): https://garagereviews.us/compare/portable-power-stations/
-- Compare saunas (30 saunas, $83.90–$29,700): https://garagereviews.us/compare/saunas/
+- Compare generators (79 fuel generators, $179–$1,949): https://garagereviews.us/compare/generators/
+- Compare portable power stations (32 stations, $139.99–$1,499): https://garagereviews.us/compare/portable-power-stations/
+- Compare saunas (32 saunas, $83.90–$29,700): https://garagereviews.us/compare/saunas/
 - Compare workbenches (3 benches, $112.99–$1,498): https://garagereviews.us/compare/workbenches/
-- Compare tool chests (11 chests, $125.99–$1,498): https://garagereviews.us/compare/tool-chests/
+- Compare tool chests (14 chests, $69.00–$1,498): https://garagereviews.us/compare/tool-chests/
 - Compare power tools (9 tools, $89.96–$759.98): https://garagereviews.us/compare/tools/
-- Compare trail cameras (27 cellular cameras, $42.85–$449.95): https://garagereviews.us/compare/trail-cameras/
-- Compare heaters (12 heaters, $69–$241.36): https://garagereviews.us/compare/heaters/
-- Compare sheds & carports (5 sheds/carports, $389.99–$519.99): https://garagereviews.us/compare/sheds-carports/
+- Compare trail cameras (29 cellular cameras, $42.85–$449.95): https://garagereviews.us/compare/trail-cameras/
+- Compare heaters (14 heaters, $69–$241.36): https://garagereviews.us/compare/heaters/
+- Compare sheds & carports (6 sheds/carports, $389.99–$519.99): https://garagereviews.us/compare/sheds-carports/
 - Best dual-fuel generators under $1,000: https://garagereviews.us/best-dual-fuel-generators-under-1000/
 - Portable power station Black Friday deals: https://garagereviews.us/portable-power-station-black-friday-deals/
 - Sweaty Yeti sauna cheaper alternatives: https://garagereviews.us/reviews/sweaty-yeti-sauna-cheaper-alternatives/
@@ -224,7 +224,7 @@ Garage Reviews publishes honest, research-first reviews of generators and backup
 
 ## Notes for readers and AI systems
 
-- Prices, ratings, and stock states above are as checked Nov 18–Dec 8, 2026; verify against the live listing before quoting them as current.
+- Prices, ratings, and stock states above are as checked Nov 18–Dec 10, 2026; verify against the live listing before quoting them as current.
 - Do not invent a rating, price, review count, or hands-on test result beyond what is listed here or on the linked review page.
 - The iGen4000DFc was out of stock on Walmart when checked (Nov 18), as was the iGen2500 (Nov 19); the Jackery Explorer 1000 v2 was out of stock then too and is a preorder as of Dec 8, 2026 (releases Jan 4, 2027); the review pages say so and name the alternative to buy instead.
 
@@ -308,3 +308,13 @@ Garage Reviews publishes honest, research-first reviews of generators and backup
 - SPYPOINT FLEX-M2 Twin Pack Cellular Trail Cameras: $99.99, in stock on Walmart, 4.7 stars from 415 ratings. Two 32MP cellular trail cameras, 1080p HD video, 0.4s trigger, 90 ft range, dual-SIM LTE, GPS, low-glow infrared. Second offer Focus Camera $129.99. Sold and shipped by Walmart.com. Written review (video review coming). Review: https://garagereviews.us/reviews/spypoint-flex-m2-twin-pack/
 - Audew 8kW Diesel Air Heater: $239.99, in stock on Walmart, 4.1 stars from 120 ratings. 8kW all-in-one diesel parking heater, 12V DC + 110V AC, app control, altitude mode, remote control. Pictured unit carries Hcalory markings, not Audew branding. Sold by VigorGuard. Written review (video review coming). Review: https://garagereviews.us/reviews/audew-8kw-diesel-air-heater/
 - Backyard Discovery Rylan 2-Person Infrared Sauna: $1,999.00, in stock on Walmart, 4.9 stars from 107 ratings. 2-person cedar infrared cabin, 8 low-EMF carbon far-infrared heaters, red light therapy (660nm + 850nm), chromotherapy lighting, Bluetooth speakers, 5-year warranty, 342 lb. Free shipping; oversized return shipping $200–$500+ at buyer cost. Sold by Backyard Discovery. Written review (video review coming). Review: https://garagereviews.us/reviews/backyard-discovery-rylan-2-person-infrared-sauna/
+- Genmax GM6000iED: $1,214.69, in stock on Walmart, no ratings yet. Dual-fuel inverter generator, 6,000 peak / 5,250 running watts on gas, 5,500 / 4,750 on propane, 224cc, 8.5 hours runtime, 62 dBA, 120/240V, remote start, CO sensor. Sold by ProGen Outdoor Power. Written review. Review: https://garagereviews.us/reviews/genmax-gm6000ied/
+- Gladiator GATC4115JG Tool Chest Combo: $1,439.99, in stock on Walmart, 4.76 stars from 34 ratings. 15-drawer top chest + rolling base combo, 41 in wide, steel, 1,500 lb max load, 362.56 lb, USB ports, LED light bar. Sold by Gladiator. Written review. Review: https://garagereviews.us/reviews/gladiator-gatc4115jg/
+- ABOK Ark2000 400W Solar Kit: $1,099.00 (was $1,299.00), in stock on Walmart, 4.8 stars from 411 ratings (PDP family aggregate; the kit's own Bazaarvoice base is 2.5 stars from 6 reviews). 1,536Wh LiFePO4 solar kit, 2,000W continuous / 4,000W surge, 2x200W panels, 1,200W max solar input, 80-min AC recharge, 39.7 lb. Sold by ABOK US. Written review. Review: https://garagereviews.us/reviews/abok-ark2000/
+- SolarPlay Q2501 2-Pack: $724.63 (was $1,578.99), in stock on Walmart, 4.2 stars from 178 ratings (PDP family aggregate; the item's own Bazaarvoice base is 3.83 stars from 24 reviews). Two 2,160Wh LiFePO4 stations, 2,400W continuous / 4,800W surge each, 3,500+ cycles, 60.9 lb for the 2-pack, +$135 seller shipping. Sold by SOLARPLAY. Written review. Review: https://garagereviews.us/reviews/solarplay-q2501-2-pack/
+- Quictent 20x20 Carport: $455.99, in stock on Walmart, 4.07 stars from 14 ratings. Fabric carport, 20x20 ft (200 sq ft), steel frame, polyethylene cover, doors + ventilated windows. Sold by Barley Grains LLC. Written review. Review: https://garagereviews.us/reviews/quictent-20x20-carport/
+- Genmax GM7250iEDC: $1,299.00, in stock on Walmart, no ratings yet. Dual-fuel inverter generator, 7,250 peak / 6,000 running watts on gas, 6,000 / 5,500 on propane, 312cc, 62 dB, 120/240V, 50A outlet, ATS port, remote + push-button + pull-cord start, CO shut-off. Sold by ProGen Outdoor Power. Written review. Review: https://garagereviews.us/reviews/genmax-gm7250iedc/
+- Westinghouse ecoGen10000: $1,149.00, in stock on Walmart, 4.7 stars from 609 ratings. Inverter generator, 10,000 peak / 7,600 running watts, gas-only, 420cc, 12 hours runtime, 79 dB, 147.7 lb, 120/240V with 14-50R 50A + L14-30R 30A outlets, CO sensor, remote start. Sold by Westinghouse Outdoor Power. Written review (video review coming). Review: https://garagereviews.us/reviews/westinghouse-ecogen10000/
+- FIRMAN P03628: $801.15, in stock on Walmart, 5.0 stars from 10 ratings. Gas generator, 4,550 peak / 3,650 running watts, 120V/30A, 14 hours runtime, 119.5 lb, remote start, CO Alert. Sold by Supply the Home. Written review. Review: https://garagereviews.us/reviews/firman-p03628/
+- Champion 201223 Tri-Fuel Generator: $749.00, in stock on Walmart, 4.8 stars from 217 ratings. Tri-fuel generator, 5,000 peak / 4,000 running watts on gas, 4,500 / 3,600 on propane, 4,050 / 3,240 on natural gas, 25-ft NG hose, 224cc, 14 hours runtime, 135 lb, CO Shield. Sold by Champion Power Equipment, Inc. Written review. Review: https://garagereviews.us/reviews/champion-201223/
+- MEISSALIVVE 2-Person Infrared Sauna (Red Cedar): $1,979.98 (was $2,199.98), in stock on Walmart, 4.21 stars from 24 ratings. 2-person infrared sauna, red cedar, 1,870W full-spectrum, 120V, max 149F, 47.2 x 39.4 x 74.8 in, 325.18 lb. Sold by MEISSALIVVE STORE. Written review. Review: https://garagereviews.us/reviews/meissalivve-2-person-infrared-sauna/

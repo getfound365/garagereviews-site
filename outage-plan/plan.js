@@ -139,6 +139,7 @@
   // Dec 6, 2026: +3 models (firman-p06701, mr-heater-mhvbf20ngt, vevor-8kw-diesel-air-heater)
   // Dec 8, 2026: +3 models (champion-201324, dyna-glo-30000-btu-propane-infrared-wall-heater, comfort-glow-cgp150) — verified from the live review pages that day. Champion is a gas-only inverter (4,500/3,500W, 61 dBA). Both heaters are type "heater" — backup heat with no electricity needed. — verified from the live review pages that day. Firman is gas-only; 12h runtime at 50% load, 74 dBA; tank/weight conflict on listing. Mr. Heater 20K is a HEATER (type "heater") — backup heat with no electricity needed. VEVOR diesel heater is a HEATER (type "heater") — needs 12V power and exhaust routing indoors, stated in its specs.
   // Dec 9, 2026: +7 models (a-ipower-gxs7600ird, westinghouse-wgen7500c, westinghouse-igen2550dfc, jackery-e300new, ecoflow-river-2, procom-mn180hpa-b, audew-8kw-diesel-air-heater) — verified from the live review pages that day. Roster now 100 models. Both heaters are type "heater" — backup heat with no electricity needed (Audew needs 12V power + exhaust routing indoors). RIVER 2 continuous watts not stated on the listing (surge 600W only). Prices/stock as of Dec 9, 2026.
+  // Dec 10, 2026: +7 models (genmax-gm6000ied, genmax-gm7250iedc, westinghouse-ecogen10000, firman-p03628, champion-201223, abok-ark2000, solarplay-q2501-2-pack) — verified from the live review pages that day. Roster now 107 models. GM6000iED and GM7250iEDC have zero buyer reviews; ABOK and SolarPlay ratings are PDP family aggregates; GM7250iEDC runtime not verified; P03628 and Champion 201223 noise not published. Prices/stock as of Dec 10, 2026.
   // Dec 8, 2026: deal-watcher updates — WGen9500DF OUT OF STOCK; Jackery
   // 1000 v2 PREORDER (releases Jan 4, 2027, arrives Jan 12; eBay $529.99
   // still the buyable option); Jackery 2000 v2 12V bundle BACK IN STOCK;
@@ -1546,7 +1547,102 @@
       link: "https://walmrt.us/4tJewP8",
       reviewUrl: "/reviews/audew-8kw-diesel-air-heater/"
     },
-
+    "genmax-gm6000ied": {
+      name: "Genmax GM6000iED — Dual-Fuel Inverter Generator",
+      short: "GM6000iED",
+      price: 1214.69, priceDisplay: "$1,214.69",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      gasRunningW: 5250, gasPeakW: 6000,
+      propaneRunningW: 4750, propanePeakW: 5500,
+      runtime: "8.5 hours",
+      noiseDba: 62, weightLb: 117.9,
+      specs: "6,000 peak / 5,250 running watts on gas · 5,500 / 4,750 on propane · 224cc · 3.6 gal tank · 8.5 hr runtime · 62 dBA · remote + push-button start · CO sensor · 117.9 lb · 120/240V",
+      link: "https://walmrt.us/4tPfYj6",
+      reviewUrl: "/reviews/genmax-gm6000ied/"
+    },
+    "genmax-gm7250iedc": {
+      name: "Genmax GM7250iEDC — Dual-Fuel Inverter Generator",
+      short: "GM7250iEDC",
+      price: 1299, priceDisplay: "$1,299.00",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      gasRunningW: 6000, gasPeakW: 7250,
+      propaneRunningW: 5500, propanePeakW: 6000,
+      runtime: null, // no runtime figure verified on the listing — never invent one,
+      noiseDba: 62, weightLb: 114.6,
+      specs: "7,250 peak / 6,000 running watts on gas · 6,000 / 5,500 on propane · 312cc · 62 dB · ATS port · remote + push-button + pull-cord start · CO shut-off · 114.6 lb · 120/240V",
+      link: "https://walmrt.us/4jsTHnI",
+      reviewUrl: "/reviews/genmax-gm7250iedc/"
+    },
+    "westinghouse-ecogen10000": {
+      name: "Westinghouse ecoGen10000 — Inverter Generator",
+      short: "ecoGen10000",
+      price: 1149, priceDisplay: "$1,149.00",
+      rating: "4.7 stars from 609 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7600, gasPeakW: 10000,
+      propaneRunningW: null, // gas-only — no propane option, propanePeakW: null, // gas-only — no propane option,
+      runtime: "12 hours",
+      noiseDba: 79, weightLb: 147.7,
+      specs: "10,000 peak / 7,600 running watts · gasoline only · 120/240V with 14-50R 50A + L14-30R 30A outlets · CO sensor · remote + push-button + recoil start · 79 dB · 147.7 lb · 12 hr runtime",
+      link: "https://walmrt.us/3WjEw7t",
+      reviewUrl: "/reviews/westinghouse-ecogen10000/"
+    },
+    "firman-p03628": {
+      name: "FIRMAN P03628 — Gas Generator",
+      short: "P03628",
+      price: 801.15, priceDisplay: "$801.15",
+      rating: "5.0 stars from 10 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3650, gasPeakW: 4550,
+      propaneRunningW: null, // gas-only — no propane option, propanePeakW: null, // gas-only — no propane option,
+      runtime: "14 hours",
+      noiseDba: null, // no operating-noise figure published on the listing, weightLb: 119.5,
+      specs: "4,550 peak / 3,650 running watts · gasoline only · 120V / 30A · 14 hr runtime · remote start · CO Alert · 119.5 lb",
+      link: "https://walmrt.us/4Aj96My",
+      reviewUrl: "/reviews/firman-p03628/"
+    },
+    "champion-201223": {
+      name: "Champion 201223 — Tri-Fuel Generator",
+      short: "201223",
+      price: 749, priceDisplay: "$749.00",
+      rating: "4.8 stars from 217 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 4000, gasPeakW: 5000,
+      propaneRunningW: 3600, propanePeakW: 4500,
+      runtime: "14 hours",
+      noiseDba: null, // no operating-noise figure published on the listing, weightLb: 135,
+      specs: "5,000 peak / 4,000 running watts on gas · 4,500 / 3,600 on propane · 4,050 / 3,240 on natural gas · 25-ft NG hose included · CO Shield · electric + recoil start · 135 lb · 14 hr runtime",
+      link: "https://walmrt.us/4jMgf1z",
+      reviewUrl: "/reviews/champion-201223/"
+    },
+    "abok-ark2000": {
+      name: "ABOK Ark2000 — 400W Solar Kit",
+      short: "Ark2000",
+      price: 1099, priceDisplay: "$1,099.00",
+      rating: "4.8 stars from 411 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 2000, surgeW: 4000, batteryWh: 1536,
+      runtime: null,
+      noiseDba: 0, weightLb: 39.7,
+      specs: "1,536Wh LiFePO4 battery (expandable to 4,608Wh) · 2,000W continuous / 4,000W surge · 1,200W max solar input · 2x 200W panels included · 80-min AC recharge · 39.7 lb",
+      link: "https://walmrt.us/4k5Z6Aj",
+      reviewUrl: "/reviews/abok-ark2000/"
+    },
+    "solarplay-q2501-2-pack": {
+      name: "SolarPlay Q2501 2-Pack — Portable Power Station",
+      short: "Q2501 2-Pack",
+      price: 724.63, priceDisplay: "$724.63",
+      rating: "4.2 stars from 178 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 2400, surgeW: 4800, batteryWh: 2160,
+      runtime: null,
+      noiseDba: 0, weightLb: 60.9,
+      specs: "2,160Wh LiFePO4 per station (2-pack) · 2,400W continuous / 4,800W surge · 3,500+ cycles · 60.9 lb for the 2-pack · +$135 seller shipping",
+      link: "https://walmrt.us/4tQSc6m",
+      reviewUrl: "/reviews/solarplay-q2501-2-pack/"
+    },
   };
 
   // Job estimates — the same estimates the matcher uses (functions/api/
