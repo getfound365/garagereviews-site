@@ -205,7 +205,27 @@ const PAGES = [
   { file: 'reviews/spypoint-flex-m2-twin-pack/index.html', url: 'https://garagereviews.us/reviews/spypoint-flex-m2-twin-pack/', title: 'SPYPOINT FLEX-M2 Twin Pack Review' },
   { file: 'reviews/audew-8kw-diesel-air-heater/index.html', url: 'https://garagereviews.us/reviews/audew-8kw-diesel-air-heater/', title: 'Audew 8kW Diesel Air Heater Review' },
   { file: 'reviews/backyard-discovery-rylan-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/backyard-discovery-rylan-2-person-infrared-sauna/', title: 'Backyard Discovery Rylan 2-Person Infrared Sauna Review' },
+  { file: 'reviews/genmax-gm6000ied/index.html', url: 'https://garagereviews.us/reviews/genmax-gm6000ied/', title: 'Genmax GM6000iED Review' },
+  { file: 'reviews/gladiator-gatc4115jg/index.html', url: 'https://garagereviews.us/reviews/gladiator-gatc4115jg/', title: 'Gladiator GATC4115JG Review' },
+  { file: 'reviews/abok-ark2000/index.html', url: 'https://garagereviews.us/reviews/abok-ark2000/', title: 'ABOK Ark2000 Review' },
+  { file: 'reviews/solarplay-q2501-2-pack/index.html', url: 'https://garagereviews.us/reviews/solarplay-q2501-2-pack/', title: 'SolarPlay Q2501 2-Pack Review' },
+  { file: 'reviews/quictent-20x20-carport/index.html', url: 'https://garagereviews.us/reviews/quictent-20x20-carport/', title: 'Quictent 20x20 Carport Review' },
+  { file: 'reviews/genmax-gm7250iedc/index.html', url: 'https://garagereviews.us/reviews/genmax-gm7250iedc/', title: 'Genmax GM7250iEDC Review' },
+  { file: 'reviews/westinghouse-ecogen10000/index.html', url: 'https://garagereviews.us/reviews/westinghouse-ecogen10000/', title: 'Westinghouse ecoGen10000 Review' },
+  { file: 'reviews/firman-p03628/index.html', url: 'https://garagereviews.us/reviews/firman-p03628/', title: 'FIRMAN P03628 Review' },
+  { file: 'reviews/champion-201223/index.html', url: 'https://garagereviews.us/reviews/champion-201223/', title: 'Champion 201223 Review' },
+  { file: 'reviews/meissalivve-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/meissalivve-2-person-infrared-sauna/', title: 'MEISSALIVVE 2-Person Infrared Sauna Review' },  { file: 'reviews/durostar-ds13000mxt/index.html', url: 'https://garagereviews.us/reviews/durostar-ds13000mxt/', title: 'DuroStar DS13000MXT Review' },
+  { file: 'reviews/cummins-onan-p9500df/index.html', url: 'https://garagereviews.us/reviews/cummins-onan-p9500df/', title: 'Cummins Onan P9500df Review' },
+  { file: 'reviews/armor-power-ap7500edi/index.html', url: 'https://garagereviews.us/reviews/armor-power-ap7500edi/', title: 'Armor Power AP7500EDi Review' },
+  { file: 'reviews/bluetti-elite-200-mini/index.html', url: 'https://garagereviews.us/reviews/bluetti-elite-200-mini/', title: 'BLUETTI Elite 200 mini Review' },
+  { file: 'reviews/ecoflow-smart-generator-3000/index.html', url: 'https://garagereviews.us/reviews/ecoflow-smart-generator-3000/', title: 'EcoFlow Smart Generator 3000 Review' },
+  { file: 'reviews/jackery-homepower-2000-plus-v2/index.html', url: 'https://garagereviews.us/reviews/jackery-homepower-2000-plus-v2/', title: 'Jackery HomePower 2000 Plus v2 Review' },
+  { file: 'reviews/netaje-12x20-metal-carport/index.html', url: 'https://garagereviews.us/reviews/netaje-12x20-metal-carport/', title: 'NETAJE 12x20 Metal Carport Review' },
+  { file: 'reviews/seychelles-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/seychelles-2-person-infrared-sauna/', title: 'Seychelles 2-Person Infrared Sauna Review' },
+  { file: 'reviews/shopmax-52-15-drawer-tool-chest/index.html', url: 'https://garagereviews.us/reviews/shopmax-52-15-drawer-tool-chest/', title: 'SHOPMAX 52-Inch 15-Drawer Tool Chest Review' },
+  { file: 'reviews/pulsar-pg7750bco/index.html', url: 'https://garagereviews.us/reviews/pulsar-pg7750bco/', title: 'Pulsar PG7750BCO Review' },
 ];
+
 
 const DROP_SECTION = /^(Additional Details|Product Offer|More from the roster|More video reviews coming)$/i;
 const DROP_LINE = /^(Links on this page are paid links|As a Walmart Creator|Prices checked|← Back to Garage Reviews|Compare all generators|Best dual-fuel|Find your generator)/i;

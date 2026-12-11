@@ -158,6 +158,17 @@
   // (Acme Tools); MHVFBF20LPT $179.99 -> $219.94 (The Factory Depot);
   // DuroMax XP5500HX OUT OF STOCK; WGen9500TFc OUT OF STOCK (both keep
   // last live price). Prices/stock as of Dec 10, 2026.
+  // Dec 11, 2026: deal-watcher updates — 310CRK $453.99 -> $491.71
+  // (Champion Values; eBay second option sold out again — this entry has
+  // no alt fields, so nothing to flip here); Pulsar G12KBN OUT OF STOCK
+  // at $999.99 (seller ChiChat; eBay still sold out); GD10KBN seller now
+  // Skytech (still out of stock; no seller field in this roster);
+  // OUKITEL P2001 Plus $699.00 -> $689.99; Firman P03613 $688.87 ->
+  // $682.19 (FIRMAN Power Equipment, Inc.); Anker SOLIX C800X $708.88 ->
+  // $638.00; MHVFBF30NGT $208.00 -> $259.99 (Acme Tools, was-price gone);
+  // MHVFBF20LPT $219.94 -> $179.99 (Walmart.com); Dyna-Glo 30K LP
+  // infrared $240.00 -> $247.99; Comfort Glow CGP150 $130.00 -> $138.00.
+  // Prices/stock as of Dec 11, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -249,7 +260,7 @@
       short: "G12KBN",
       price: 999.99, priceDisplay: "$999.99",
       rating: "4.3 stars from 636 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12000,
       propaneRunningW: 8550, propanePeakW: 10800,
       runtime: null,
@@ -318,7 +329,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 453.99, priceDisplay: "$453.99",
+      price: 491.71, priceDisplay: "$491.71",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -646,7 +657,7 @@
     "oukitel-p2001-plus": {
       name: "OUKITEL P2001 Plus — Portable Power Station",
       short: "P2001 Plus",
-      price: 699, priceDisplay: "$699.00",
+      price: 689.99, priceDisplay: "$689.99",
       rating: "4.7 stars from 6 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 4800, batteryWh: 2048,
@@ -1265,7 +1276,7 @@
     "firman-p03613": {
       name: "Firman P03613 — Gas Generator",
       short: "P03613",
-      price: 688.87, priceDisplay: "$688.87",
+      price: 682.19, priceDisplay: "$682.19",
       rating: "4.8 stars from 97 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3650, gasPeakW: 4550,
@@ -1280,7 +1291,7 @@
       name: "Mr. Heater MHVFBF30NGT — 30,000 BTU Blue Flame Natural Gas Heater",
       short: "MHVFBF30NGT",
       type: "heater",
-      price: 208, priceDisplay: "$208.00 (was $239.99)",
+      price: 259.99, priceDisplay: "$259.99",
       rating: "4.4 stars from 1,060 ratings (variant-family figure)",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1365,7 +1376,7 @@
     "anker-solix-c800x": {
       name: "Anker SOLIX C800X — Portable Power Station",
       short: "C800X",
-      price: 708.88, priceDisplay: "$708.88",
+      price: 638, priceDisplay: "$638.00",
       rating: "4.6 stars from 14 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1200, surgeW: 1600, batteryWh: 768,
@@ -1394,7 +1405,7 @@
       name: "Mr. Heater MHVFBF20LPT — 20,000 BTU Blue Flame Propane Heater",
       short: "MHVFBF20LPT",
       type: "heater",
-      price: 219.94, priceDisplay: "$219.94",
+      price: 179.99, priceDisplay: "$179.99",
       rating: "4.5 stars from 140 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1423,7 +1434,7 @@
       name: "Dyna-Glo 30,000 BTU Liquid Propane Infrared Wall Heater",
       short: "Dyna-Glo 30K LP IR",
       type: "heater",
-      price: 240, priceDisplay: "$240.00",
+      price: 247.99, priceDisplay: "$247.99",
       rating: "4.4 stars from 260 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1438,7 +1449,7 @@
       name: "Comfort Glow CGP150 — 10,000 BTU Blue Flame Propane Wall Heater",
       short: "CGP150",
       type: "heater",
-      price: 130, priceDisplay: "$130.00",
+      price: 138, priceDisplay: "$138.00",
       rating: "4.6 stars from 16 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1642,6 +1653,102 @@
       specs: "2,160Wh LiFePO4 per station (2-pack) · 2,400W continuous / 4,800W surge · 3,500+ cycles · 60.9 lb for the 2-pack · +$135 seller shipping",
       link: "https://walmrt.us/4tQSc6m",
       reviewUrl: "/reviews/solarplay-q2501-2-pack/"
+    },
+    "durostar-ds13000mxt": {
+      name: "DuroStar DS13000MXT — Tri-Fuel Generator",
+      short: "DS13000MXT",
+      price: 999, priceDisplay: "$999.00",
+      rating: "4.60 stars from 47 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 10500, gasPeakW: 13000,
+      propaneRunningW: 10000, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: 255,
+      specs: "13,000 peak / 10,500 running watts on gas · 10,000 running on propane · 9,000 running on natural gas · 500cc · 120/240V with 50A outlet · electric + remote + recoil start · CO Alert · 255 lb",
+      link: "https://walmrt.us/4jOUbDH",
+      reviewUrl: "/reviews/durostar-ds13000mxt/"
+    },
+    "cummins-onan-p9500df": {
+      name: "Cummins Onan P9500df — Dual-Fuel Generator",
+      short: "P9500df",
+      price: 1272, priceDisplay: "$1,272.00",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7500, gasPeakW: 9500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "16 hours at 25% load on gas",
+      noiseDba: null, weightLb: 202,
+      specs: "9,500 peak / 7,500 running watts on gas · dual fuel (gas/propane) · 420cc · 6.6 gal tank · 16 hr runtime at 25% load on gas · remote start to 99 ft · 202 lb · 49-state (not CA)",
+      link: "https://walmrt.us/49b9u4H",
+      reviewUrl: "/reviews/cummins-onan-p9500df/"
+    },
+    "armor-power-ap7500edi": {
+      name: "Armor Power AP7500EDi — Dual-Fuel Inverter Generator",
+      short: "AP7500EDi",
+      price: 1099, priceDisplay: "$1,099.00",
+      rating: "4.91 stars from 22 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 5800, gasPeakW: 7500,
+      propaneRunningW: 5200, propanePeakW: 6900,
+      runtime: "7 hours at 1/4 load",
+      noiseDba: 67, weightLb: 98,
+      specs: "7,500 peak / 5,800 running watts on gas · 6,900 / 5,200 on propane · 230cc · 120/240V 30A twist-lock · parallel capable · 67 dBA at 1/4 load · remote start · CO shutoff · 98 lb",
+      link: "https://walmrt.us/4BlWhlo",
+      reviewUrl: "/reviews/armor-power-ap7500edi/"
+    },
+    "ecoflow-smart-generator-3000": {
+      name: "EcoFlow Smart Generator 3000 — Dual-Fuel Smart Generator",
+      short: "Smart Generator 3000",
+      price: 689, priceDisplay: "$689.00",
+      rating: "4.4 stars from 20 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 2000, gasPeakW: 3000,
+      propaneRunningW: 1800, propanePeakW: null,
+      runtime: "9 hours at 25% load",
+      noiseDba: 69, weightLb: 48,
+      specs: "2,000W rated on gas / 1,800W on LPG (3,000W is the X-Boost peak, not continuous) · 4L tank · up to 9 hr at 25% load · auto start/stop syncs with DELTA 3 Plus · app monitoring · 69 dB at 23 ft · 120V/25A · 48 lb",
+      link: "https://walmrt.us/4AieRKs",
+      reviewUrl: "/reviews/ecoflow-smart-generator-3000/"
+    },
+    "pulsar-pg7750bco": {
+      name: "Pulsar PG7750BCO — Dual-Fuel Generator",
+      short: "PG7750BCO",
+      price: 887, priceDisplay: "$887.00",
+      rating: "4.8 stars from 5 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 6250, gasPeakW: 7750,
+      propaneRunningW: 6000, propanePeakW: 7500,
+      runtime: "9.5 hours at half load",
+      noiseDba: null, weightLb: null,
+      specs: "7,750 peak / 6,250 running watts on gas · 7,500 / 6,000 on propane · 420cc · 6.6 gal tank · 9.5 hr at half load · electric start · CO Sentry · +$49.97 freight ($936.97 delivered)",
+      link: "https://walmrt.us/4AHk67t",
+      reviewUrl: "/reviews/pulsar-pg7750bco/"
+    },
+    "bluetti-elite-200-mini": {
+      name: "BLUETTI Elite 200 mini — Portable Power Station",
+      short: "Elite 200 mini",
+      price: 899, priceDisplay: "$899.00",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      continuousW: 1500, surgeW: 3000, batteryWh: 2009.6,
+      runtime: null,
+      noiseDba: 0, weightLb: 41.45,
+      specs: "2,009.6Wh LiFePO4 battery · 1,500W continuous / 3,000W peak · 1,000W solar input · 6,000+ cycles · 41.45 lb",
+      link: "https://walmrt.us/4BlVvou",
+      reviewUrl: "/reviews/bluetti-elite-200-mini/"
+    },
+    "jackery-homepower-2000-plus-v2": {
+      name: "Jackery HomePower 2000 Plus v2 — Portable Power Station",
+      short: "HomePower 2000 Plus v2",
+      price: 1199, priceDisplay: "$1,199.00",
+      rating: "5.0 stars from 1 rating",
+      stock: "In stock", inStock: true,
+      continuousW: 2400, surgeW: 4800, batteryWh: 2038,
+      runtime: null,
+      noiseDba: 0, weightLb: 40.57,
+      specs: "2,038Wh LiFePO4 battery (expandable to 12kWh) · 2,400W continuous / 4,800W surge · 140W USB-C · 40.57 lb",
+      link: "https://walmrt.us/4D2Gxph",
+      reviewUrl: "/reviews/jackery-homepower-2000-plus-v2/"
     },
   };
 
