@@ -224,6 +224,16 @@ const PAGES = [
   { file: 'reviews/seychelles-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/seychelles-2-person-infrared-sauna/', title: 'Seychelles 2-Person Infrared Sauna Review' },
   { file: 'reviews/shopmax-52-15-drawer-tool-chest/index.html', url: 'https://garagereviews.us/reviews/shopmax-52-15-drawer-tool-chest/', title: 'SHOPMAX 52-Inch 15-Drawer Tool Chest Review' },
   { file: 'reviews/pulsar-pg7750bco/index.html', url: 'https://garagereviews.us/reviews/pulsar-pg7750bco/', title: 'Pulsar PG7750BCO Review' },
+  { file: 'reviews/duromax-xp11000ih/index.html', url: 'https://garagereviews.us/reviews/duromax-xp11000ih/', title: 'DuroMax XP11000iH Review' },
+  { file: 'reviews/tactacam-reveal-x-4-0-2-pack/index.html', url: 'https://garagereviews.us/reviews/tactacam-reveal-x-4-0-2-pack/', title: 'Tactacam REVEAL X 4.0 2-Pack Review' },
+  { file: 'reviews/vyrox-12x20-metal-carport/index.html', url: 'https://garagereviews.us/reviews/vyrox-12x20-metal-carport/', title: 'Vyrox 12x20 Metal Carport Review' },
+  { file: 'reviews/aivolt-8000w-dual-fuel-inverter/index.html', url: 'https://garagereviews.us/reviews/aivolt-8000w-dual-fuel-inverter/', title: 'AIVOLT 8000W Dual-Fuel Inverter Review' },
+  { file: 'reviews/jackery-homepower-3600-plus/index.html', url: 'https://garagereviews.us/reviews/jackery-homepower-3600-plus/', title: 'Jackery HomePower 3600 Plus Review' },
+  { file: 'reviews/ecoflow-titan-5000-classic/index.html', url: 'https://garagereviews.us/reviews/ecoflow-titan-5000-classic/', title: 'EcoFlow TITAN 5000 Classic Review' },
+  { file: 'reviews/dji-power-2000/index.html', url: 'https://garagereviews.us/reviews/dji-power-2000/', title: 'DJI Power 2000 Review' },
+  { file: 'reviews/generac-gp2500i/index.html', url: 'https://garagereviews.us/reviews/generac-gp2500i/', title: 'Generac GP2500i Review' },
+  { file: 'reviews/kunsana-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/kunsana-2-person-infrared-sauna/', title: 'KUNSANA 2-Person Infrared Sauna Review' },
+  { file: 'reviews/garvee-61-tool-chest/index.html', url: 'https://garagereviews.us/reviews/garvee-61-tool-chest/', title: 'Garvee 61-Inch Tool Chest Review' },
 ];
 
 

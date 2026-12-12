@@ -169,6 +169,19 @@
   // MHVFBF20LPT $219.94 -> $179.99 (Walmart.com); Dyna-Glo 30K LP
   // infrared $240.00 -> $247.99; Comfort Glow CGP150 $130.00 -> $138.00.
   // Prices/stock as of Dec 11, 2026.
+  // Dec 12, 2026: +6 models (duromax-xp11000ih, aivolt-8000w-dual-fuel-inverter,
+  // generac-gp2500i, jackery-homepower-3600-plus, ecoflow-titan-5000-classic,
+  // dji-power-2000) — verified Dec 12. Roster now 120 models.
+  // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
+  // (Champion Values; eBay second option still sold out — no alt fields
+  // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
+  // at $999 (Walmart.com); Genmax GM5500iHD RELISTED IN STOCK $799.99
+  // (ProGen Outdoor Power); PowerSmart 3800W $389.99 -> $369.99 (was
+  // $559.99, DOBEST; inStock corrected false -> true); Generac GP3300i
+  // $934.26 -> $934.15 (The Factory Depot); Comfort Glow CGP150 $138.00
+  // -> $148.00; G12KBN seller ChiChat -> Skytech and GD10KBN seller
+  // Skytech -> Explorer Bear (both still out of stock; no seller field
+  // in this roster). Prices/stock as of Dec 12, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -329,7 +342,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 491.71, priceDisplay: "$491.71",
+      price: 503.79, priceDisplay: "$503.79",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -738,7 +751,7 @@
       short: "Explorer 2000 v2 Solar Bundle",
       price: 999, priceDisplay: "$999",
       rating: "4.6 stars from 10 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: null, batteryWh: 2042, // surge wattage NOT stated on the Jackery page — never invent one
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -931,7 +944,7 @@
       short: "GM5500iHD",
       price: 799.99, priceDisplay: "$799.99",
       rating: "No ratings yet",
-      stock: "Listing not found", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 3800, gasPeakW: 5500,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -1027,9 +1040,9 @@
     "powersmart-3800w": {
       name: "PowerSmart 3800W Inverter Generator",
       short: "3800W",
-      price: 389.99, priceDisplay: "$389.99",
+      price: 369.99, priceDisplay: "$369.99",
       rating: "4.3 stars from 249 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 3800,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -1069,7 +1082,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 934.26, priceDisplay: "$934.26",
+      price: 934.15, priceDisplay: "$934.15",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1449,7 +1462,7 @@
       name: "Comfort Glow CGP150 — 10,000 BTU Blue Flame Propane Wall Heater",
       short: "CGP150",
       type: "heater",
-      price: 138, priceDisplay: "$138.00",
+      price: 148, priceDisplay: "$148.00",
       rating: "4.6 stars from 16 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1749,6 +1762,87 @@
       specs: "2,038Wh LiFePO4 battery (expandable to 12kWh) · 2,400W continuous / 4,800W surge · 140W USB-C · 40.57 lb",
       link: "https://walmrt.us/4D2Gxph",
       reviewUrl: "/reviews/jackery-homepower-2000-plus-v2/"
+    },
+    "duromax-xp11000ih": {
+      name: "DuroMax XP11000iH — Dual-Fuel Inverter Generator",
+      short: "XP11000iH",
+      price: 2599, priceDisplay: "$2,599.00",
+      rating: "4.7 stars from 182 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 9000, gasPeakW: 11000,
+      propaneRunningW: 8550, propanePeakW: 10450,
+      runtime: null,
+      noiseDba: 61, weightLb: null,
+      specs: "11,000 peak / 9,000 running watts on gas · 10,450 / 8,550 on propane · 459cc · 61 dB at 25% load · 50A + 30A outlets · CO Alert · not CARB / not 50-state",
+      link: "https://walmrt.us/4tVgV9p",
+      reviewUrl: "/reviews/duromax-xp11000ih/"
+    },
+    "aivolt-8000w-dual-fuel-inverter": {
+      name: "AIVOLT 8000W — Dual-Fuel Inverter Generator",
+      short: "AIVOLT 8000W",
+      price: 1099.99, priceDisplay: "$1,099.99",
+      rating: "5.0 stars from 1 rating",
+      stock: "In stock", inStock: true,
+      gasRunningW: 6100, gasPeakW: 8000,
+      propaneRunningW: 5500, propanePeakW: 7200,
+      runtime: "over 10 hours at 25% load (Eco Mode, maker claim)",
+      noiseDba: 62, weightLb: 129,
+      specs: "8,000 peak / 6,100 running watts on gas · 7,200 / 5,500 on propane · 322cc · 62 dBA claimed · Eco Mode · 129 lb",
+      link: "https://walmrt.us/4AoVSOn",
+      reviewUrl: "/reviews/aivolt-8000w-dual-fuel-inverter/"
+    },
+    "generac-gp2500i": {
+      name: "Generac GP2500i — Inverter Generator",
+      short: "GP2500i",
+      price: 663.89, priceDisplay: "$663.89",
+      rating: "4.4 stars from 569 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 2200, gasPeakW: 2500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: 48,
+      specs: "2,500 peak / 2,200 running watts, gasoline-only · 98cc · COsense · CARB compliant · 48 lb",
+      link: "https://walmrt.us/4AnSDXk",
+      reviewUrl: "/reviews/generac-gp2500i/"
+    },
+    "jackery-homepower-3600-plus": {
+      name: "Jackery HomePower 3600 Plus — Portable Power Station",
+      short: "HomePower 3600 Plus",
+      price: 1899, priceDisplay: "$1,899.00",
+      rating: "5.0 stars from 3 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 3600, surgeW: null, batteryWh: 3574,
+      runtime: null,
+      noiseDba: 0, weightLb: null,
+      specs: "3,574Wh LiFePO4 battery (expandable to 21kWh) · 3,600W continuous output · 2-hour hybrid AC+DC recharge claim",
+      link: "https://walmrt.us/49TZv3O",
+      reviewUrl: "/reviews/jackery-homepower-3600-plus/"
+    },
+    "ecoflow-titan-5000-classic": {
+      name: "EcoFlow TITAN 5000 Classic — Whole-Home Backup Power Station",
+      short: "TITAN 5000 Classic",
+      price: 2399, priceDisplay: "$2,399.00",
+      rating: "5.0 stars from 2 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 4000, surgeW: null, batteryWh: 5017.6,
+      runtime: null,
+      noiseDba: 0, weightLb: null,
+      specs: "5,017.6Wh LFP battery (expandable 5-30kWh) · 4,000W output on 120V only · 3,200W solar input · 10-circuit backup support",
+      link: "https://walmrt.us/4jBy9W4",
+      reviewUrl: "/reviews/ecoflow-titan-5000-classic/"
+    },
+    "dji-power-2000": {
+      name: "DJI Power 2000 — Portable Power Station",
+      short: "DJI Power 2000",
+      price: 759, priceDisplay: "$759.00",
+      rating: "No ratings yet",
+      stock: "In stock", inStock: true,
+      continuousW: 3000, surgeW: null, batteryWh: 2048,
+      runtime: null,
+      noiseDba: 0, weightLb: null,
+      specs: "2,048Wh LFP battery · 3,000W continuous output · four AC outlets · four USB-C + four USB-A ports",
+      link: "https://walmrt.us/4lQQrns",
+      reviewUrl: "/reviews/dji-power-2000/"
     },
   };
 
