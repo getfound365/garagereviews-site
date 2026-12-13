@@ -172,6 +172,10 @@
   // Dec 12, 2026: +6 models (duromax-xp11000ih, aivolt-8000w-dual-fuel-inverter,
   // generac-gp2500i, jackery-homepower-3600-plus, ecoflow-titan-5000-classic,
   // dji-power-2000) — verified Dec 12. Roster now 120 models.
+  // Dec 13, 2026: +6 models (westinghouse-wgen20000c,
+  // champion-201281-7500w-dual-fuel, durostar-ds13000mx, pulsar-gl760bn,
+  // champion-8000w-wireless-remote-start, westinghouse-igen4000-remote-start)
+  // — verified Dec 13. Roster now 126 models. Unverified fields null.
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
@@ -182,6 +186,13 @@
   // -> $148.00; G12KBN seller ChiChat -> Skytech and GD10KBN seller
   // Skytech -> Explorer Bear (both still out of stock; no seller field
   // in this roster). Prices/stock as of Dec 12, 2026.
+  // Dec 13, 2026: deal-watcher updates — BLUETTI Elite 200 mini OUT OF
+  // STOCK at $899.00 (Bluetti Official); Elite 100 Mini main 314.01Ah
+  // variant OUT OF STOCK at $429.00 (314Ah variant still in stock on same
+  // listing; inStock false); Firman P03613 $682.19 -> $688.87 (SIM Supply
+  // Inc.); G12KBN seller Skytech -> ChiChat and GD10KBN seller Explorer
+  // Bear -> Skytech (both still out of stock; no seller field in this
+  // roster). Prices/stock as of Dec 13, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -607,7 +618,7 @@
       price: 549, priceDisplay: "$549.00",
       rating: "4.6 stars from 116 ratings",
       stock: "Out of stock", inStock: false,
-      continuousW: 1000, surgeW: 2000, batteryWh: 768, // shared Elite 100 Mini / AC70 listing — AC70 is the 7,680 mAh $549.00 option, out of stock; $429.00 option is the Elite 100 Mini
+      continuousW: 1000, surgeW: 2000, batteryWh: 768, // shared Elite 100 Mini / AC70 listing — AC70 is the 7,680 mAh $549.00 option, out of stock; $429.00 option is the Elite 100 Mini, whose main variant is out of stock as of Dec 13, 2026
       runtime: null,
       noiseDba: null, weightLb: 22.5, // 45 dB is the Silent charging mode only — no verified operating-noise figure
       specs: "768Wh LiFePO4 battery · 1,000W continuous / 2,000W surge · 500W solar input · 22.5 lb · 850W AC input, 0–100% in about 1.5 hours (Turbo) · Silent charging mode 45 dB",
@@ -931,7 +942,7 @@
       short: "Elite 100 Mini",
       price: 429, priceDisplay: "$429.00",
       rating: "4.5 stars from 116 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 700, surgeW: null, batteryWh: 1004.8,
       runtime: null,
       noiseDba: 0, weightLb: null,
@@ -1289,7 +1300,7 @@
     "firman-p03613": {
       name: "Firman P03613 — Gas Generator",
       short: "P03613",
-      price: 682.19, priceDisplay: "$682.19",
+      price: 688.87, priceDisplay: "$688.87",
       rating: "4.8 stars from 97 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3650, gasPeakW: 4550,
@@ -1742,7 +1753,7 @@
       short: "Elite 200 mini",
       price: 899, priceDisplay: "$899.00",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 1500, surgeW: 3000, batteryWh: 2009.6,
       runtime: null,
       noiseDba: 0, weightLb: 41.45,
@@ -1844,6 +1855,90 @@
       link: "https://walmrt.us/4lQQrns",
       reviewUrl: "/reviews/dji-power-2000/"
     },
+    "westinghouse-wgen20000c": {
+      name: "Westinghouse WGen20000c — Home Backup Generator",
+      short: "WGen20000c",
+      price: 3799, priceDisplay: "$3,799.00",
+      rating: "4.7 stars from 2,496 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 20000, gasPeakW: 28000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: 74, weightLb: null,
+      specs: "28,000 peak / 20,000 running watts, gasoline-only · 999cc V-Twin · 74 dB · 50A 14-50R + 30A L14-30R outlets · remote electric start · not CARB",
+      link: "https://walmrt.us/4BAFZp8",
+      reviewUrl: "/reviews/westinghouse-wgen20000c/"
+    },
+    "champion-201281-7500w-dual-fuel": {
+      name: "Champion 201281 — 7,500W Dual-Fuel Generator",
+      short: "Champion 201281",
+      price: 1099, priceDisplay: "$1,099.00",
+      rating: "4.8 stars from 97 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7500, gasPeakW: 9375,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "10 h per listing specs (load basis not stated)",
+      noiseDba: 74, weightLb: 205,
+      specs: "9,375 peak / 7,500 running watts on gas · dual fuel (propane watts not in verified specs) · CO Shield · electric start · 74 dB · 205 lb · not CARB",
+      link: "https://walmrt.us/4gq3FnF",
+      reviewUrl: "/reviews/champion-201281-7500w-dual-fuel/"
+    },
+    "durostar-ds13000mx": {
+      name: "DuroStar DS13000MX — Dual-Fuel Generator",
+      short: "DS13000MX",
+      price: 899, priceDisplay: "$899.00",
+      rating: "4.6 stars from 108 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 10500, gasPeakW: 13000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "13,000 peak / 10,500 running watts · dual fuel (propane watts not in verified specs) · 500cc · electric start · CO Alert",
+      link: "https://walmrt.us/4tSEekt",
+      reviewUrl: "/reviews/durostar-ds13000mx/"
+    },
+    "pulsar-gl760bn": {
+      name: "Pulsar GL760BN — Dual-Fuel Inverter Generator",
+      short: "GL760BN",
+      price: 999, priceDisplay: "$999.00",
+      rating: "4.4 stars from 319 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 5800, gasPeakW: 7600,
+      propaneRunningW: 5200, propanePeakW: 6800,
+      runtime: "5.4 hr per listing specs (load not stated)",
+      noiseDba: 65, weightLb: 92.6,
+      specs: "7,600 peak / 5,800 running watts on gas · 6,800 / 5,200 on propane · 224cc inverter · 65 dB · pull-cord start · 92.6 lb",
+      link: "https://walmrt.us/4jD2hAi",
+      reviewUrl: "/reviews/pulsar-gl760bn/"
+    },
+    "champion-8000w-wireless-remote-start": {
+      name: "Champion 201506 — 8,000W Wireless Remote Start Generator",
+      short: "Champion 201506",
+      price: 999, priceDisplay: "$999.00",
+      rating: "4.9 stars from 82 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 8000, gasPeakW: 10000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "10 h per listing specs",
+      noiseDba: 74, weightLb: 203.9,
+      specs: "10,000 peak / 8,000 running watts, gasoline-only · wireless remote start to 80 ft · CO Shield · 74 dB · 203.9 lb · not CARB",
+      link: "https://walmrt.us/4CVcq2Z",
+      reviewUrl: "/reviews/champion-8000w-wireless-remote-start/"
+    },
+    "westinghouse-igen4000-remote-start": {
+      name: "Westinghouse iGen4000c — Remote Start Inverter Generator",
+      short: "iGen4000c",
+      price: 749, priceDisplay: "$749.00",
+      rating: "4.8 stars from 876 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3300, gasPeakW: 4000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: 61.7,
+      specs: "4,000 peak / 3,300 running watts, gasoline-only inverter · remote + push-button electric start · TT-30R RV outlet · CO sensor · 61.7 lb · not CARB",
+      link: "https://walmrt.us/4tRNZiE",
+      reviewUrl: "/reviews/westinghouse-igen4000-remote-start/"
+    }
   };
 
   // Job estimates — the same estimates the matcher uses (functions/api/

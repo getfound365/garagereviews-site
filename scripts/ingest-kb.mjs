@@ -234,6 +234,16 @@ const PAGES = [
   { file: 'reviews/generac-gp2500i/index.html', url: 'https://garagereviews.us/reviews/generac-gp2500i/', title: 'Generac GP2500i Review' },
   { file: 'reviews/kunsana-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/kunsana-2-person-infrared-sauna/', title: 'KUNSANA 2-Person Infrared Sauna Review' },
   { file: 'reviews/garvee-61-tool-chest/index.html', url: 'https://garagereviews.us/reviews/garvee-61-tool-chest/', title: 'Garvee 61-Inch Tool Chest Review' },
+  { file: 'reviews/westinghouse-wgen20000c/index.html', url: 'https://garagereviews.us/reviews/westinghouse-wgen20000c/', title: 'Westinghouse WGen20000c Review' },
+  { file: 'reviews/champion-201281-7500w-dual-fuel/index.html', url: 'https://garagereviews.us/reviews/champion-201281-7500w-dual-fuel/', title: 'Champion 201281 7500W Dual Fuel Review' },
+  { file: 'reviews/durostar-ds13000mx/index.html', url: 'https://garagereviews.us/reviews/durostar-ds13000mx/', title: 'DuroStar DS13000MX Review' },
+  { file: 'reviews/pulsar-gl760bn/index.html', url: 'https://garagereviews.us/reviews/pulsar-gl760bn/', title: 'Pulsar GL760BN Review' },
+  { file: 'reviews/champion-8000w-wireless-remote-start/index.html', url: 'https://garagereviews.us/reviews/champion-8000w-wireless-remote-start/', title: 'Champion 8000W Wireless Remote Start Review' },
+  { file: 'reviews/westinghouse-igen4000-remote-start/index.html', url: 'https://garagereviews.us/reviews/westinghouse-igen4000-remote-start/', title: 'Westinghouse iGen4000 Remote Start Review' },
+  { file: 'reviews/stealth-cam-fusion-max-3-0-2-pack/index.html', url: 'https://garagereviews.us/reviews/stealth-cam-fusion-max-3-0-2-pack/', title: 'Stealth Cam Fusion Max 3.0 2-Pack Review' },
+  { file: 'reviews/plunge-chill-pro-tub/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-pro-tub/', title: 'Plunge Chill Pro Tub Review' },
+  { file: 'reviews/clouddwell-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/clouddwell-2-person-infrared-sauna/', title: 'Clouddwell 2-Person Infrared Sauna Review' },
+  { file: 'reviews/workpro-60-workbench/index.html', url: 'https://garagereviews.us/reviews/workpro-60-workbench/', title: 'WORKPRO 60-Inch Workbench Review' },
 ];
 
 
