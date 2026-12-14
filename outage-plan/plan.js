@@ -176,13 +176,17 @@
   // champion-201281-7500w-dual-fuel, durostar-ds13000mx, pulsar-gl760bn,
   // champion-8000w-wireless-remote-start, westinghouse-igen4000-remote-start)
   // — verified Dec 13. Roster now 126 models. Unverified fields null.
+  // Dec 14, 2026: +6 models (firman-p08008, jackery-e2000ac,
+  // powersmart-4800w-inverter-generator, champion-2500w-dual-fuel-inverter,
+  // generac-gp2200i, kingchii-4500w-inverter-generator) — verified Dec 14.
+  // Roster now 132 models. Unverified fields null.
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
   // at $999 (Walmart.com); Genmax GM5500iHD RELISTED IN STOCK $799.99
   // (ProGen Outdoor Power); PowerSmart 3800W $389.99 -> $369.99 (was
   // $559.99, DOBEST; inStock corrected false -> true); Generac GP3300i
-  // $934.26 -> $934.15 (The Factory Depot); Comfort Glow CGP150 $138.00
+  // $934.26 -> $934.09 (The Factory Depot); Comfort Glow CGP150 $138.00
   // -> $148.00; G12KBN seller ChiChat -> Skytech and GD10KBN seller
   // Skytech -> Explorer Bear (both still out of stock; no seller field
   // in this roster). Prices/stock as of Dec 12, 2026.
@@ -955,7 +959,7 @@
       short: "GM5500iHD",
       price: 799.99, priceDisplay: "$799.99",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 3800, gasPeakW: 5500,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -1093,7 +1097,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 934.15, priceDisplay: "$934.15",
+      price: 934.09, priceDisplay: "$934.09",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1766,7 +1770,7 @@
       short: "HomePower 2000 Plus v2",
       price: 1199, priceDisplay: "$1,199.00",
       rating: "5.0 stars from 1 rating",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2400, surgeW: 4800, batteryWh: 2038,
       runtime: null,
       noiseDba: 0, weightLb: 40.57,
@@ -1821,7 +1825,7 @@
       short: "HomePower 3600 Plus",
       price: 1899, priceDisplay: "$1,899.00",
       rating: "5.0 stars from 3 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 3600, surgeW: null, batteryWh: 3574,
       runtime: null,
       noiseDba: 0, weightLb: null,
@@ -1938,6 +1942,89 @@
       specs: "4,000 peak / 3,300 running watts, gasoline-only inverter · remote + push-button electric start · TT-30R RV outlet · CO sensor · 61.7 lb · not CARB",
       link: "https://walmrt.us/4tRNZiE",
       reviewUrl: "/reviews/westinghouse-igen4000-remote-start/"
+    },
+    "firman-p08008": {
+      name: "Firman P08008 \u2014 Remote Start Generator",
+      short: "Firman P08008",
+      price: 1543.87, priceDisplay: "$1,543.87",
+      rating: "5.0 stars from 30 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 8000, gasPeakW: 10000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "12 h claim in listing specs; load basis unverified",
+      noiseDba: null, weightLb: null,
+      specs: "10,000 starting / 8,000 running watts, gasoline-only \u00b7 remote + push-button start \u00b7 120/240V \u00b7 CO Alert \u00b7 wheel kit \u00b7 CARB-compliant per listing",
+      link: "https://walmrt.us/4fAoPPJ",
+      reviewUrl: "/reviews/firman-p08008/"
+    },
+    "jackery-e2000ac": {
+      name: "Jackery E2000AC \u2014 Portable Power Station",
+      short: "Jackery E2000AC",
+      price: 849, priceDisplay: "$849.00",
+      rating: "4.8 stars from 211 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 2200, surgeW: 4400, batteryWh: 2032,
+      runtime: null,
+      noiseDba: 0, weightLb: 39.5,
+      specs: "2032Wh LiFePO4 battery (Walmart SKU figure) \u00b7 2,200W AC output per title/description (specs say 2,030W) \u00b7 4,400W surge \u00b7 100W USB-C PD \u00b7 39.5 lb",
+      link: "https://walmrt.us/4CXWlJE",
+      reviewUrl: "/reviews/jackery-e2000ac/"
+    },
+    "powersmart-4800w-inverter-generator": {
+      name: "PowerSmart PS5045 \u2014 4800W Inverter Generator",
+      short: "PowerSmart PS5045",
+      price: 599.99, priceDisplay: "$599.99",
+      rating: "4.4 stars from 246 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3800, gasPeakW: 4800,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "10 h at 50% load; 13.6 h at 25% load (listing figures)",
+      noiseDba: 67, weightLb: 89,
+      specs: "4,800 peak / 3,800 running watts, gasoline inverter \u00b7 223cc \u00b7 67 dB \u00b7 electric start + recoil \u00b7 89 lb \u00b7 parallel-ready \u00b7 not CARB",
+      link: "https://walmrt.us/4tVNPqH",
+      reviewUrl: "/reviews/powersmart-4800w-inverter-generator/"
+    },
+    "champion-2500w-dual-fuel-inverter": {
+      name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
+      short: "Champion 201323",
+      price: 599, priceDisplay: "$599.00",
+      rating: "4.7 stars from 173 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1850, gasPeakW: 2500,
+      propaneRunningW: 1665, propanePeakW: null,
+      runtime: null,
+      noiseDba: 53, weightLb: null,
+      specs: "2,500 starting / 1,850 running watts on gas \u00b7 1,665 running watts on propane \u00b7 53 dBA at 23 ft \u00b7 CO Shield \u00b7 recoil EZ Start \u00b7 parallel-ready",
+      link: "https://walmrt.us/3XBagW8",
+      reviewUrl: "/reviews/champion-2500w-dual-fuel-inverter/"
+    },
+    "generac-gp2200i": {
+      name: "Generac GP2200i (7117) \u2014 Inverter Generator",
+      short: "Generac GP2200i",
+      price: 569.9, priceDisplay: "$569.90",
+      rating: "4.3 stars from 588 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1700, gasPeakW: 2200,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: 46.6,
+      specs: "2,200 max / 1,700 running watts, gasoline inverter \u00b7 TruePower \u00b7 economy mode \u00b7 USB \u00b7 parallel-ready \u00b7 46.6 lb \u00b7 CARB compliant",
+      link: "https://walmrt.us/49kt6Du",
+      reviewUrl: "/reviews/generac-gp2200i/"
+    },
+    "kingchii-4500w-inverter-generator": {
+      name: "KingChii 4500W \u2014 Inverter Generator",
+      short: "KingChii 4500W",
+      price: 266.99, priceDisplay: "$266.99",
+      rating: "4.3 stars from 299 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3600, gasPeakW: 4500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "8 h at 25% load, ECO mode (listing rating)",
+      noiseDba: 66, weightLb: 61.73,
+      specs: "4,500 peak / 3,600 running watts, gasoline inverter \u00b7 66 dBA at 23 ft \u00b7 30A RV outlet \u00b7 CO sensor \u00b7 pull start \u00b7 61.73 lb \u00b7 not CARB",
+      link: "https://walmrt.us/4jP08jM",
+      reviewUrl: "/reviews/kingchii-4500w-inverter-generator/"
     }
   };
 
