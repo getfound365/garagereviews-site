@@ -244,6 +244,16 @@ const PAGES = [
   { file: 'reviews/plunge-chill-pro-tub/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-pro-tub/', title: 'Plunge Chill Pro Tub Review' },
   { file: 'reviews/clouddwell-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/reviews/clouddwell-2-person-infrared-sauna/', title: 'Clouddwell 2-Person Infrared Sauna Review' },
   { file: 'reviews/workpro-60-workbench/index.html', url: 'https://garagereviews.us/reviews/workpro-60-workbench/', title: 'WORKPRO 60-Inch Workbench Review' },
+  { file: 'reviews/firman-p08008/index.html', url: 'https://garagereviews.us/reviews/firman-p08008/', title: 'Firman P08008 Review' },
+  { file: 'reviews/muchant-12x20-metal-carport/index.html', url: 'https://garagereviews.us/reviews/muchant-12x20-metal-carport/', title: 'MUCHANT 12x20 Metal Carport Review' },
+  { file: 'reviews/dateyes-12x20-metal-carport/index.html', url: 'https://garagereviews.us/reviews/dateyes-12x20-metal-carport/', title: 'Dateyes 12x20 Metal Carport Review' },
+  { file: 'reviews/jackery-e2000ac/index.html', url: 'https://garagereviews.us/reviews/jackery-e2000ac/', title: 'Jackery E2000AC Review' },
+  { file: 'reviews/powersmart-4800w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/powersmart-4800w-inverter-generator/', title: 'PowerSmart PS5045 4800W Inverter Generator Review' },
+  { file: 'reviews/champion-2500w-dual-fuel-inverter/index.html', url: 'https://garagereviews.us/reviews/champion-2500w-dual-fuel-inverter/', title: 'Champion 2500W Dual-Fuel Inverter Generator (201323) Review' },
+  { file: 'reviews/generac-gp2200i/index.html', url: 'https://garagereviews.us/reviews/generac-gp2200i/', title: 'Generac GP2200i (7117) Inverter Generator Review' },
+  { file: 'reviews/plunge-chill-pro-tub-only/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-pro-tub-only/', title: 'PLUNGE CHILL PRO Tub Only Review' },
+  { file: 'reviews/hart-42-tool-chest/index.html', url: 'https://garagereviews.us/reviews/hart-42-tool-chest/', title: 'HART 42-Inch 4-Drawer Steel Tool Chest Review' },
+  { file: 'reviews/kingchii-4500w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/kingchii-4500w-inverter-generator/', title: 'KingChii 4500W Inverter Generator Review' },
 ];
 
 
