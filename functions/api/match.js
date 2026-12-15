@@ -243,6 +243,19 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // still sold out); GD10KBN seller Explorer Bear -> Skytech (still out of
 // stock $999). Prices/stock as of Dec 13, 2026.
 
+// Dec 15, 2026: deal-watcher updates — WGen9500DFc BACK IN STOCK $1,049
+// (Westinghouse Outdoor Power); WGen9500TFc BACK IN STOCK $1,149
+// (Westinghouse Outdoor Power); BLUETTI Elite 10 OUT OF STOCK $139.99
+// (Bluetti Official; never recommended as buyable); WGen7500c OUT OF
+// STOCK $849 (Westinghouse Outdoor Power; never recommended as buyable);
+// RIVER 2 Pro $349 -> $369 (was $549); Generac GP3300i $934.09 ->
+// $934.14 (Supply the Home); SolarPlay Q2501 2-Pack $724.63 -> $918.97
+// (was $1,578.99, SolarPlay Official Store, +$135 shipping = $1,053.97
+// delivered); Champion 201323 $599.00 -> $736.06 (SIM Supply Inc,
+// shipping not verified); G12KBN seller Skytech -> ChiChat and GD10KBN
+// seller Explorer Bear -> Skytech (both still out of stock).
+// Prices/stock as of Dec 15, 2026.
+
 const ROSTER = [
   {
     id: "igen4500df",
@@ -430,7 +443,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209, // compare table: 209–214 lb, sources disagree
     specs: "12,000 peak / 9,500 running watts on gas · 10,800 peak / 8,550 running on propane · 50-amp outlet · 74 dB · 209–214 lb",
-    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet for $999.99 (was $1,099.99), but out of stock at Walmart as of Dec 13, 2026 (seller ChiChat). Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
+    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet for $999.99 (was $1,099.99), but out of stock at Walmart as of Dec 15, 2026 (seller ChiChat). Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kpDiRS",
@@ -607,8 +620,8 @@ const ROSTER = [
     rating: "4.82 stars from 24,633 ratings", // BV product-specific count; PDP count (~48,176) is family-wide
     rating_value: 4.82,
     rating_count: 24633,
-    stock: "out",
-    stock_display: "Out of stock",
+    stock: "in",
+    stock_display: "In stock",
     fuel: "dual-fuel",
     type: "open-frame",
     gas_peak_w: 12500,
@@ -619,10 +632,10 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 212,
     specs: "12,500 peak / 9,500 running watts on gas · 11,200 peak / 8,500 running on propane · up to 12 hours at 25% load · 74 dBA · CO sensor · transfer-switch ready · 212 lb",
-    fit: "The big dual-fuel home-backup unit with a CO sensor — 9,500 running watts and a transfer-switch outlet. Out of stock at Walmart right now, so check the listing before you buy; the non-CO-sensor WGen9500DF is also out of stock as of Dec 8, 2026.",
+    fit: "The big dual-fuel home-backup unit with a CO sensor — 9,500 running watts and a transfer-switch outlet. Back in stock at Walmart as of Dec 15, 2026 at $1,049, sold by Westinghouse Outdoor Power; the non-CO-sensor WGen9500DF is out of stock as of Dec 8, 2026.",
     status: "coming",
     video: null,
-    link: "https://walmrt.us/48FabCY",
+    link: "https://www.walmart.com/ip/205592694",
     review_url: "/reviews/westinghouse-wgen9500dfc/",
   },
   {
@@ -656,8 +669,8 @@ const ROSTER = [
     id: "river2pro",
     name: "EcoFlow RIVER 2 Pro — Portable Power Station",
     short: "RIVER 2 Pro",
-    price: 349,
-    price_display: "$349",
+    price: 369,
+    price_display: "$369",
     rating: "4.5 stars from 805 ratings",
     rating_value: 4.5,
     rating_count: 805,
@@ -673,7 +686,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no fuel, no engine
     weight_lb: 18.2,
     specs: "716Wh LiFePO4 battery (Walmart RIVER 2 Pro 700 variant; standard version is 768Wh) · 800W continuous / 1,600W surge · 18.2 lb · 0–100% in about 70 minutes",
-    fit: "No fuel, no fumes, safe indoors — 800W of clean power in an 18.2 lb box at $349 (down from $549 in the Black Friday sale). Runs a fridge for hours, not days; add solar panels for longer outages. Back in stock at Walmart as of Nov 27, 2026.",
+    fit: "No fuel, no fumes, safe indoors — 800W of clean power in an 18.2 lb box at $369 (was $549). Runs a fridge for hours, not days; add solar panels for longer outages. In stock at Walmart as of Dec 15, 2026.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4jCTSN2",
@@ -1228,8 +1241,8 @@ const ROSTER = [
     rating: "4.7 stars from 3 ratings",
     rating_value: 4.7,
     rating_count: 3,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 128,
@@ -1240,7 +1253,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: 3.97,
     specs: "128Wh LiFePO4 battery · 200W continuous / 300W surge (400W Power Lifting, resistive loads only) · 100W solar input · 10ms UPS · 3.97 lb · 3,000+ cycles",
-    fit: "No fuel, no fumes, safe indoors — the lightest station in the roster at 3.97 lb, at $139.99. Not a Walmart deal: Amazon lists it at $119, stated on the review page. 128Wh runs phones, laptops and lights for hours, not a fridge for a day. Thin review base (4.7 stars from 3 ratings), so the rating is early, not proven.",
+    fit: "No fuel, no fumes, safe indoors — the lightest station in the roster at 3.97 lb, at $139.99. Not a Walmart deal: Amazon lists it at $119, stated on the review page. 128Wh runs phones, laptops and lights for hours, not a fridge for a day. Thin review base (4.7 stars from 3 ratings), so the rating is early, not proven. Out of stock at Walmart as of Dec 15, 2026 — not buyable right now.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49eDNqV",
@@ -1483,7 +1496,7 @@ const ROSTER = [
     noise_dba: 68, // spec-block figure; the listing copy claims 50 dB and one buyer measured ~72–75 dB — flagged on the review page
     weight_lb: 125,
     specs: "10,500 peak / 8,000 running watts on gas · 9,400 peak / 7,200 running on propane · up to 10 hours at half load · 68 dB · electric push-button start · 14-50R RV outlet · 125 lb",
-    fit: "$999 — but read the rating honestly: the PDP's 4.3 stars from 636 ratings is a FAMILY FIGURE aggregating every wattage variant on the listing; the 10,500W variant's own base is 3.97 stars from 37 Bazaarvoice reviews. Noise is contested too — the spec block says 68 dB, the listing copy claims 50 dB, and one buyer measured roughly 72–75 dB; 68 dB is the figure used here. The 12,000W variant ($999.99) is out of stock as of Dec 13, 2026; the 15,000W ($1,299) variant is also out of stock and is never presented as buyable. Seller is now Skytech.",
+    fit: "$999 — but read the rating honestly: the PDP's 4.3 stars from 636 ratings is a FAMILY FIGURE aggregating every wattage variant on the listing; the 10,500W variant's own base is 3.97 stars from 37 Bazaarvoice reviews. Noise is contested too — the spec block says 68 dB, the listing copy claims 50 dB, and one buyer measured roughly 72–75 dB; 68 dB is the figure used here. The 12,000W variant ($999.99) is out of stock as of Dec 13, 2026; the 15,000W ($1,299) variant is also out of stock and is never presented as buyable. Seller is Skytech as of Dec 15, 2026.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/12533757646",
@@ -2195,8 +2208,8 @@ const ROSTER = [
     id: "generac-gp3300i",
     name: "Generac GP3300i — Portable Inverter Generator",
     short: "GP3300i",
-    price: 934.09,
-    price_display: "$934.09",
+    price: 934.14,
+    price_display: "$934.14",
     rating: "4.3 stars from 396 ratings",
     rating_value: 4.3,
     rating_count: 396,
@@ -2212,7 +2225,7 @@ const ROSTER = [
     noise_dba: null, // no published noise figure on the listing — never invent one
     weight_lb: 59.5,
     specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
-    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $934.09, in stock as of Dec 14, 2026, sold by The Factory Depot. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
+    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $934.14, in stock as of Dec 15, 2026, sold by Supply the Home. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
@@ -2597,8 +2610,8 @@ const ROSTER = [
     rating: "4.8 stars from 48,226 ratings",
     rating_value: 4.8,
     rating_count: 48226,
-    stock: "out",
-    stock_display: "Out of stock",
+    stock: "in",
+    stock_display: "In stock",
     fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
     type: "open-frame",
     gas_peak_w: 12500,
@@ -2609,7 +2622,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 215,
     specs: "12,500 peak / 9,500 running watts on gas · 11,200 / 8,500 on propane · 9,500 / 7,500 on natural gas · tri-fuel · remote electric start · CO sensor · 74 dBA · 215 lb · up to 12 hours at 25% load on gas · transfer-switch ready",
-    fit: "The tri-fuel whole-home pick at $1,149, out of stock on Walmart as of Dec 10, 2026 — 9,500 running watts on gas with propane and natural gas as backups, remote start and CO sensor. Sold and shipped by Westinghouse Outdoor Power. Honest catches: 74 dBA and 215 lb, and a conventional (non-inverter) unit with THD under 23% — not for sensitive electronics.",
+    fit: "The tri-fuel whole-home pick at $1,149, back in stock on Walmart as of Dec 15, 2026 — 9,500 running watts on gas with propane and natural gas as backups, remote start and CO sensor. Sold and shipped by Westinghouse Outdoor Power. Honest catches: 74 dBA and 215 lb, and a conventional (non-inverter) unit with THD under 23% — not for sensitive electronics.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4AOJ5G5",
@@ -2732,8 +2745,8 @@ const ROSTER = [
     rating: "4.8 stars from 6,478 ratings",
     rating_value: 4.8,
     rating_count: 6478,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "gas",
     type: "open-frame",
     gas_peak_w: 9500,
@@ -2744,7 +2757,7 @@ const ROSTER = [
     noise_dba: 72,
     weight_lb: 197.1,
     specs: "9,500 peak / 7,500 running watts · gasoline only · 120/240V with L14-30R transfer-switch outlet · CO sensor · remote + push-button + recoil start · 72 dB · 197.1 lb · 11 hr runtime",
-    fit: "Open-frame home backup at $849 (was $1,199) — 7,500 running watts through a transfer-switch outlet with a CO sensor. Gas-only, not an inverter, so louder than the inverter options and not for sensitive electronics without checking THD.",
+    fit: "Open-frame home backup at $849 (was $1,199) — 7,500 running watts through a transfer-switch outlet with a CO sensor. Gas-only, not an inverter, so louder than the inverter options and not for sensitive electronics without checking THD. Out of stock at Walmart as of Dec 15, 2026 — not buyable right now.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4u69Hjj",
@@ -2997,8 +3010,8 @@ const ROSTER = [
     id: "solarplay-q2501-2-pack",
     name: "SolarPlay Q2501 2-Pack — Portable Power Station",
     short: "Q2501 2-Pack",
-    price: 724.63,
-    price_display: "$724.63",
+    price: 918.97,
+    price_display: "$918.97",
     rating: "4.2 stars from 178 ratings", // PDP count is a variant-family aggregate; item base BV is 3.83 stars from 24 reviews
     rating_value: 4.2,
     rating_count: 178,
@@ -3014,7 +3027,7 @@ const ROSTER = [
     noise_dba: 0, // no engine — silent in operation; no dB figure published
     weight_lb: 60.9, // 60.9 lb is the 2-pack figure per the spec table; single-station weight not stated
     specs: "2,160Wh LiFePO4 per station (2-pack) · 2,400W continuous / 4,800W surge · 3,500+ cycles · 60.9 lb for the 2-pack · +$135 seller shipping",
-    fit: "Two 2,160Wh stations for $724.63 (was $1,578.99), in stock — 2,400W continuous each. The 4.2-star figure is a family aggregate; the item's own Bazaarvoice base is 3.83 stars from 24 reviews. Note the $135 seller shipping — the price is not all-in.",
+    fit: "Two 2,160Wh stations for $918.97 (was $1,578.99), in stock as of Dec 15, 2026, sold by SolarPlay Official Store — 2,400W continuous each. The 4.2-star figure is a family aggregate; the item's own Bazaarvoice base is 3.83 stars from 24 reviews. Note the $135 seller shipping — $1,053.97 delivered, so the price is not all-in.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tQSc6m",
@@ -3615,8 +3628,8 @@ const ROSTER = [
     id: "champion-2500w-dual-fuel-inverter",
     name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
     short: "Champion 201323",
-    price: 599,
-    price_display: "$599.00",
+    price: 736.06,
+    price_display: "$736.06",
     rating: "4.7 stars from 173 ratings",
     rating_value: 4.7,
     rating_count: 173,
@@ -3632,7 +3645,7 @@ const ROSTER = [
     noise_dba: 53,
     weight_lb: null,
     specs: "2,500 starting / 1,850 running watts on gas \u00b7 1,665 running watts on propane \u00b7 53 dBA at 23 ft \u00b7 CO Shield \u00b7 recoil EZ Start \u00b7 parallel-ready",
-    fit: "Quiet dual-fuel inverter at $599 plus $24.98 shipping, in stock \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
+    fit: "Quiet dual-fuel inverter at $736.06, in stock as of Dec 15, 2026, sold by SIM Supply Inc (shipping not verified) \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3XBagW8",
