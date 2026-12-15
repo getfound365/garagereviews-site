@@ -180,6 +180,9 @@
   // powersmart-4800w-inverter-generator, champion-2500w-dual-fuel-inverter,
   // generac-gp2200i, kingchii-4500w-inverter-generator) — verified Dec 14.
   // Roster now 132 models. Unverified fields null.
+  // Dec 15, 2026: +2 models (duromax-xp16000iht, pulsar-gs95tisco) —
+  // verified Dec 15. Roster now 134 models. Unverified fields null
+  // (DuroMax running watts/noise/weight/runtime; Pulsar propane/NG watts).
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
@@ -2037,6 +2040,34 @@
       specs: "4,500 peak / 3,600 running watts, gasoline inverter \u00b7 66 dBA at 23 ft \u00b7 30A RV outlet \u00b7 CO sensor \u00b7 pull start \u00b7 61.73 lb \u00b7 not CARB",
       link: "https://walmrt.us/4jP08jM",
       reviewUrl: "/reviews/kingchii-4500w-inverter-generator/"
+    },
+    "duromax-xp16000iht": {
+      name: "DuroMax XP16000iHT \u2014 Tri-Fuel Inverter Generator",
+      short: "DuroMax XP16000iHT",
+      price: 5299, priceDisplay: "$5,299.00",
+      rating: "4.9 stars from 104 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: 16000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "16,000 peak watts verified in listing specs, tri-fuel inverter \u00b7 running watts unverified in spec table (photo graphic claims 13,000 W gasoline) \u00b7 CO shut-off \u00b7 noise and weight unverified",
+      link: "https://walmrt.us/4kgNECT",
+      reviewUrl: "/reviews/duromax-xp16000iht/"
+    },
+    "pulsar-gs95tisco": {
+      name: "Pulsar GS95TiSCO \u2014 Tri-Fuel Inverter Generator",
+      short: "Pulsar GS95TiSCO",
+      price: 1995, priceDisplay: "$1,995.00",
+      rating: "5.0 stars from 4 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7600, gasPeakW: 9500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "3 h claim in listing specs; load basis unverified",
+      noiseDba: 62, weightLb: 243,
+      specs: "9,500 peak / 7,600 rated watts on gasoline, tri-fuel inverter \u00b7 remote + electric start \u00b7 CO Sentry \u00b7 62 dB \u00b7 243 lb \u00b7 propane/natural-gas watts conflict in listing graphics",
+      link: "https://walmrt.us/3XJGQ8b",
+      reviewUrl: "/reviews/pulsar-gs95tisco/"
     }
   };
 

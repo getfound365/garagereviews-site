@@ -254,6 +254,16 @@ const PAGES = [
   { file: 'reviews/plunge-chill-pro-tub-only/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-pro-tub-only/', title: 'PLUNGE CHILL PRO Tub Only Review' },
   { file: 'reviews/hart-42-tool-chest/index.html', url: 'https://garagereviews.us/reviews/hart-42-tool-chest/', title: 'HART 42-Inch 4-Drawer Steel Tool Chest Review' },
   { file: 'reviews/kingchii-4500w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/kingchii-4500w-inverter-generator/', title: 'KingChii 4500W Inverter Generator Review' },
+  { file: 'reviews/duromax-xp16000iht/index.html', url: 'https://garagereviews.us/reviews/duromax-xp16000iht/', title: 'DuroMax XP16000iHT Review' },
+  { file: 'reviews/pulsar-gs95tisco/index.html', url: 'https://garagereviews.us/reviews/pulsar-gs95tisco/', title: 'Pulsar GS95TiSCO Review' },
+  { file: 'reviews/efurden-24-two-stage-snow-blower/index.html', url: 'https://garagereviews.us/reviews/efurden-24-two-stage-snow-blower/', title: 'Efurden 24-Inch Two-Stage Snow Blower Review' },
+  { file: 'reviews/novus-nv24dsgl/index.html', url: 'https://garagereviews.us/reviews/novus-nv24dsgl/', title: 'NOVUS NV24DSGL Review' },
+  { file: 'reviews/generac-9854-homelink/index.html', url: 'https://garagereviews.us/reviews/generac-9854-homelink/', title: 'Generac 9854 HomeLink Review' },
+  { file: 'reviews/heat-hog-18000-btu/index.html', url: 'https://garagereviews.us/reviews/heat-hog-18000-btu/', title: 'Heat Hog 18,000 BTU Propane Radiant Heater Review' },
+  { file: 'reviews/moultrie-edge-3-2-pack/index.html', url: 'https://garagereviews.us/reviews/moultrie-edge-3-2-pack/', title: 'Moultrie Edge 3 Cellular Trail Camera 2-Pack Review' },
+  { file: 'reviews/pabimia-12x20-metal-carport/index.html', url: 'https://garagereviews.us/reviews/pabimia-12x20-metal-carport/', title: 'PABIMIA 12x20 Metal Carport Review' },
+  { file: 'reviews/amerisun-26-two-stage-snow-blower/index.html', url: 'https://garagereviews.us/reviews/amerisun-26-two-stage-snow-blower/', title: 'Amerisun 26-Inch Two-Stage Snow Blower Review' },
+  { file: 'reviews/liberty-257-sump-pump/index.html', url: 'https://garagereviews.us/reviews/liberty-257-sump-pump/', title: 'Liberty 257 Sump Pump Review' },
 ];
 
 

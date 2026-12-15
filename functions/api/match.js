@@ -255,6 +255,10 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // shipping not verified); G12KBN seller Skytech -> ChiChat and GD10KBN
 // seller Explorer Bear -> Skytech (both still out of stock).
 // Prices/stock as of Dec 15, 2026.
+// Dec 15, 2026: +2 models (duromax-xp16000iht, pulsar-gs95tisco) —
+// verified Dec 15. Roster now 130 models. DuroMax running watts/noise/
+// weight/runtime unverified (null; never passes a wattage filter);
+// Pulsar propane/natural-gas watts conflict (null), rating base thin.
 
 const ROSTER = [
   {
@@ -3704,6 +3708,60 @@ const ROSTER = [
     video: null,
     link: "https://walmrt.us/4jP08jM",
     review_url: "/reviews/kingchii-4500w-inverter-generator/",
+  },
+  {
+    id: "duromax-xp16000iht",
+    name: "DuroMax XP16000iHT \u2014 Tri-Fuel Inverter Generator",
+    short: "DuroMax XP16000iHT",
+    price: 5299,
+    price_display: "$5,299.00",
+    rating: "4.9 stars from 104 ratings",
+    rating_value: 4.9,
+    rating_count: 104,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
+    type: "inverter",
+    gas_peak_w: 16000,
+    gas_running_w: null, // running watts not stated in listing specs — never invent one
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: null,
+    noise_dba: null,
+    weight_lb: null,
+    specs: "16,000 peak watts verified in listing specs, tri-fuel inverter \u00b7 running watts unverified in spec table (photo graphic claims 13,000 W gasoline) \u00b7 CO shut-off \u00b7 noise and weight unverified",
+    fit: "Biggest tri-fuel inverter in the roster at $5,299, in stock \u2014 16,000 peak watts verified and 4.9 stars from 104 ratings. Running watts, noise and weight are unverified in the spec table, so it never passes a wattage filter here \u2014 see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4kgNECT",
+    review_url: "/reviews/duromax-xp16000iht/",
+  },
+  {
+    id: "pulsar-gs95tisco",
+    name: "Pulsar GS95TiSCO \u2014 Tri-Fuel Inverter Generator",
+    short: "Pulsar GS95TiSCO",
+    price: 1995,
+    price_display: "$1,995.00",
+    rating: "5.0 stars from 4 ratings",
+    rating_value: 5.0,
+    rating_count: 4,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
+    type: "inverter",
+    gas_peak_w: 9500,
+    gas_running_w: 7600,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "3 h claim in listing specs; load basis unverified",
+    noise_dba: 62,
+    weight_lb: 243,
+    specs: "9,500 peak / 7,600 rated watts on gasoline, tri-fuel inverter \u00b7 remote + electric start \u00b7 CO Sentry \u00b7 62 dB \u00b7 243 lb \u00b7 propane/natural-gas watts conflict in listing graphics",
+    fit: "Tri-fuel inverter home backup at $1,995, in stock \u2014 7,600 rated watts on gasoline, remote start, CO Sentry and 62 dB. Rating base is thin (5.0 stars from 4 ratings) and propane/natural-gas watts conflict \u2014 see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/3XJGQ8b",
+    review_url: "/reviews/pulsar-gs95tisco/",
   },
 ];
 
