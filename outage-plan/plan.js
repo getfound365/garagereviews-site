@@ -197,6 +197,18 @@
   // Inc.); G12KBN seller Skytech -> ChiChat and GD10KBN seller Explorer
   // Bear -> Skytech (both still out of stock; no seller field in this
   // roster). Prices/stock as of Dec 13, 2026.
+  // Dec 15, 2026: deal-watcher updates — WGen9500DFc BACK IN STOCK
+  // $1,049; WGen9500TFc BACK IN STOCK $1,149; BLUETTI Elite 10 OUT OF
+  // STOCK $139.99 (inStock false); WGen7500c OUT OF STOCK $849
+  // (inStock false); RIVER 2 Pro $349 -> $369 (was $549); Generac
+  // GP3300i $934.09 -> $934.14 (Supply the Home); Mr. Heater
+  // MHVFRD30NGT $229.99 -> $228.99 (Acme Tools, was-price no longer
+  // shown); Comfort Glow CGP150 $148.00 -> $138.00; SolarPlay Q2501
+  // 2-Pack $724.63 -> $918.97 (was $1,578.99, +$135 shipping =
+  // $1,053.97 delivered); Champion 201323 $599.00 -> $736.06 (SIM
+  // Supply Inc, shipping not verified); G12KBN/GD10KBN sellers flipped
+  // back to ChiChat/Skytech (both still out of stock; no seller field
+  // in this roster). Prices/stock as of Dec 15, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -402,13 +414,13 @@
       short: "WGen9500DFc",
       price: 1049, priceDisplay: "$1,049",
       rating: "4.82 stars from 24,633 ratings", // BV product-specific count; PDP count (~48,176) is family-wide
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "up to 12 hours on gas at 25% load",
       noiseDba: 74, weightLb: 212,
       specs: "12,500 peak / 9,500 running watts on gas · 11,200 peak / 8,500 running on propane · up to 12 hours at 25% load · 74 dBA · CO sensor · transfer-switch ready · 212 lb",
-      link: "https://walmrt.us/48FabCY",
+      link: "https://www.walmart.com/ip/205592694",
       reviewUrl: "/reviews/westinghouse-wgen9500dfc/"
     },
     champion201319: {
@@ -428,7 +440,7 @@
     river2pro: {
       name: "EcoFlow RIVER 2 Pro — Portable Power Station",
       short: "RIVER 2 Pro",
-      price: 349, priceDisplay: "$349",
+      price: 369, priceDisplay: "$369",
       rating: "4.5 stars from 805 ratings",
       stock: "In stock", inStock: true,
       continuousW: 800, surgeW: 1600, batteryWh: 716, // Walmart RIVER 2 Pro 700 variant; standard version is 768Wh
@@ -713,7 +725,7 @@
       short: "Elite 10",
       price: 139.99, priceDisplay: "$139.99",
       rating: "4.7 stars from 3 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 200, surgeW: 300, batteryWh: 128, // 400W Power Lifting is resistive-only, not surge
       runtime: null,
       noiseDba: null, weightLb: 3.97,
@@ -1097,7 +1109,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 934.09, priceDisplay: "$934.09",
+      price: 934.14, priceDisplay: "$934.14",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1290,7 +1302,7 @@
       name: "Mr. Heater MHVFRD30NGT — 30,000 BTU Radiant Natural Gas Heater",
       short: "MHVFRD30NGT",
       type: "heater",
-      price: 229.99, priceDisplay: "$229.99 (was $239.99)",
+      price: 228.99, priceDisplay: "$228.99",
       rating: "4.44 stars from 86 reviews",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1379,7 +1391,7 @@
       short: "WGen9500TFc",
       price: 1149, priceDisplay: "$1,149.00",
       rating: "4.8 stars from 48,226 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "Up to 12 hours at 25% load on gas",
@@ -1477,7 +1489,7 @@
       name: "Comfort Glow CGP150 — 10,000 BTU Blue Flame Propane Wall Heater",
       short: "CGP150",
       type: "heater",
-      price: 148, priceDisplay: "$148.00",
+      price: 138, priceDisplay: "$138.00",
       rating: "4.6 stars from 16 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1507,7 +1519,7 @@
       short: "WGen7500c",
       price: 849, priceDisplay: "$849.00",
       rating: "4.8 stars from 6,478 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 7500, gasPeakW: 9500,
       propaneRunningW: null, propanePeakW: null,
       runtime: "11 hours",
@@ -1672,7 +1684,7 @@
     "solarplay-q2501-2-pack": {
       name: "SolarPlay Q2501 2-Pack — Portable Power Station",
       short: "Q2501 2-Pack",
-      price: 724.63, priceDisplay: "$724.63",
+      price: 918.97, priceDisplay: "$918.97",
       rating: "4.2 stars from 178 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 4800, batteryWh: 2160,
@@ -1987,7 +1999,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 599, priceDisplay: "$599.00",
+      price: 736.06, priceDisplay: "$736.06",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
