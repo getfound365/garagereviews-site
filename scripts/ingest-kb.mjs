@@ -263,7 +263,16 @@ const PAGES = [
   { file: 'reviews/moultrie-edge-3-2-pack/index.html', url: 'https://garagereviews.us/reviews/moultrie-edge-3-2-pack/', title: 'Moultrie Edge 3 Cellular Trail Camera 2-Pack Review' },
   { file: 'reviews/pabimia-12x20-metal-carport/index.html', url: 'https://garagereviews.us/reviews/pabimia-12x20-metal-carport/', title: 'PABIMIA 12x20 Metal Carport Review' },
   { file: 'reviews/amerisun-26-two-stage-snow-blower/index.html', url: 'https://garagereviews.us/reviews/amerisun-26-two-stage-snow-blower/', title: 'Amerisun 26-Inch Two-Stage Snow Blower Review' },
-  { file: 'reviews/liberty-257-sump-pump/index.html', url: 'https://garagereviews.us/reviews/liberty-257-sump-pump/', title: 'Liberty 257 Sump Pump Review' },
+  { file: 'reviews/liberty-257-sump-pump/index.html', url: 'https://garagereviews.us/reviews/liberty-257-sump-pump/', title: 'Liberty 257 Sump Pump Review' },  { file: 'reviews/tmg-gdi105/index.html', url: 'https://garagereviews.us/reviews/tmg-gdi105/', title: 'TMG GDI105 Review' },
+  { file: 'reviews/reliance-510c/index.html', url: 'https://garagereviews.us/reviews/reliance-510c/', title: 'Reliance 510C Review' },
+  { file: 'reviews/vevor-2500w-sump-backup/index.html', url: 'https://garagereviews.us/reviews/vevor-2500w-sump-backup/', title: 'VEVOR 2500W Sump Pump Battery Backup Review' },
+  { file: 'reviews/ariens-deluxe-24-snow-blower/index.html', url: 'https://garagereviews.us/reviews/ariens-deluxe-24-snow-blower/', title: 'Ariens Deluxe 24 Snow Blower Review' },
+  { file: 'reviews/nexpow-2250w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/nexpow-2250w-inverter-generator/', title: 'NEXPOW 2250W Inverter Generator Review' },
+  { file: 'reviews/dyna-glo-ra18lpdg/index.html', url: 'https://garagereviews.us/reviews/dyna-glo-ra18lpdg/', title: 'Dyna-Glo RA18LPDG Review' },
+  { file: 'reviews/vevor-60000-btu-forced-air-heater/index.html', url: 'https://garagereviews.us/reviews/vevor-60000-btu-forced-air-heater/', title: 'VEVOR 60,000 BTU Forced-Air Propane Heater Review' },
+  { file: 'reviews/patiowell-10x8-metal-shed/index.html', url: 'https://garagereviews.us/reviews/patiowell-10x8-metal-shed/', title: 'Patiowell 10x8 Metal Shed Review' },
+  { file: 'reviews/ion-alpha-plus-8-gen3/index.html', url: 'https://garagereviews.us/reviews/ion-alpha-plus-8-gen3/', title: 'ION Alpha Plus 8 Gen 3 Review' },
+  { file: 'reviews/ecojoy-pro-cold-plunge-chiller/index.html', url: 'https://garagereviews.us/reviews/ecojoy-pro-cold-plunge-chiller/', title: 'Ecojoy Pro Cold Plunge Chiller Review' },
 ];
 
 

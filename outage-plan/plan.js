@@ -183,6 +183,10 @@
   // Dec 15, 2026: +2 models (duromax-xp16000iht, pulsar-gs95tisco) —
   // verified Dec 15. Roster now 134 models. Unverified fields null
   // (DuroMax running watts/noise/weight/runtime; Pulsar propane/NG watts).
+  // Dec 16, 2026: +3 models (tmg-gdi105, nexpow-2250w-inverter-generator,
+  // reliance-510c) — verified Dec 16. Roster now 137 models. Reliance is a
+  // transfer switch (type "transfer-switch", 310CRK precedent), outage only.
+  // VEVOR sump backup has no roster type/branch — KB + deal watcher only.
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
@@ -2068,6 +2072,49 @@
       specs: "9,500 peak / 7,600 rated watts on gasoline, tri-fuel inverter \u00b7 remote + electric start \u00b7 CO Sentry \u00b7 62 dB \u00b7 243 lb \u00b7 propane/natural-gas watts conflict in listing graphics",
       link: "https://walmrt.us/3XJGQ8b",
       reviewUrl: "/reviews/pulsar-gs95tisco/"
+    },
+    "tmg-gdi105": {
+      name: "TMG GDI105 \u2014 Tri-Fuel Inverter Generator",
+      short: "TMG GDI105",
+      price: 2199, priceDisplay: "$2,199.00",
+      rating: "4.86 stars from 14 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 8500, gasPeakW: 10500,
+      propaneRunningW: 8000, propanePeakW: 9500,
+      runtime: "8 hrs at 50% load (listing title claim)",
+      noiseDba: 62, weightLb: 335,
+      specs: "Manual-rated 8,500 running / 10,500 max watts on gasoline, 8,000 / 9,500 on propane, 6,800 / 8,400 on natural gas, tri-fuel inverter \u00b7 458cc \u00b7 62 dB manual figure \u00b7 keyed start \u00b7 335 lb \u00b7 not CARB \u00b7 panel/50A outlet detail unverified",
+      link: "https://walmrt.us/4jOlQV1",
+      reviewUrl: "/reviews/tmg-gdi105/"
+    },
+    "nexpow-2250w-inverter-generator": {
+      name: "NEXPOW 2250W \u2014 Inverter Generator",
+      short: "NEXPOW 2250W",
+      price: 259.98, priceDisplay: "$259.98",
+      rating: "4.2 stars from 686 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1800, gasPeakW: 2250,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "10 h per listing specs; load unverified",
+      noiseDba: 58, weightLb: 39,
+      specs: "2,250 peak / 1,800 running watts, gasoline inverter \u00b7 58 dB \u00b7 eco mode \u00b7 parallel capable per listing \u00b7 pull-cord start \u00b7 39 lb \u00b7 not CARB \u00b7 outlet count unverified",
+      link: "https://walmrt.us/3VtHKFe",
+      reviewUrl: "/reviews/nexpow-2250w-inverter-generator/"
+    },
+    "reliance-510c": {
+      name: "Reliance 510C \u2014 Pro/Tran 2 Transfer Switch",
+      short: "Reliance 510C",
+      type: "transfer-switch",
+      price: 529, priceDisplay: "$529.00",
+      rating: "4.86 stars from 14 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "10-circuit indoor manual transfer switch \u00b7 50-amp \u00b7 12,500W per listing specs \u00b7 connects a portable generator to home circuits \u00b7 inlet/cord/breaker sizes unverified",
+      link: "https://walmrt.us/4fAuzZR",
+      reviewUrl: "/reviews/reliance-510c/"
     }
   };
 

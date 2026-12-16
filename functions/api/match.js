@@ -259,6 +259,10 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // verified Dec 15. Roster now 130 models. DuroMax running watts/noise/
 // weight/runtime unverified (null; never passes a wattage filter);
 // Pulsar propane/natural-gas watts conflict (null), rating base thin.
+// Dec 16, 2026: +2 models (tmg-gdi105, nexpow-2250w-inverter-generator) —
+// verified Dec 16. Roster now 132 models. TMG manual-rated tri-fuel
+// 8,500/8,000/6,800W, listing spec table misleading, panel unverified;
+// NEXPOW runtime load + outlet count unverified.
 
 const ROSTER = [
   {
@@ -3762,6 +3766,60 @@ const ROSTER = [
     video: null,
     link: "https://walmrt.us/3XJGQ8b",
     review_url: "/reviews/pulsar-gs95tisco/",
+  },
+  {
+    id: "tmg-gdi105",
+    name: "TMG GDI105 \u2014 Tri-Fuel Inverter Generator",
+    short: "TMG GDI105",
+    price: 2199,
+    price_display: "$2,199.00",
+    rating: "4.86 stars from 14 ratings",
+    rating_value: 4.86,
+    rating_count: 14,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
+    type: "inverter",
+    gas_peak_w: 10500,
+    gas_running_w: 8500,
+    propane_peak_w: 9500,
+    propane_running_w: 8000,
+    runtime_h: "8 hrs at 50% load (listing title claim)",
+    noise_dba: 62,
+    weight_lb: 335,
+    specs: "Manual-rated 8,500 running / 10,500 max watts on gasoline, 8,000 / 9,500 on propane, 6,800 / 8,400 on natural gas, tri-fuel inverter \u00b7 458cc \u00b7 62 dB manual figure \u00b7 keyed start \u00b7 335 lb \u00b7 not CARB \u00b7 panel/50A outlet detail unverified",
+    fit: "Tri-fuel inverter home backup at $2,199, in stock \u2014 manual-rated 8,500 watts on gasoline, 8,000 on propane, 6,800 on natural gas, 62 dB manual figure. Rating base is thin (4.86 stars from 14 ratings), the listing spec table is misleading, and panel/50A detail is unverified \u2014 see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4jOlQV1",
+    review_url: "/reviews/tmg-gdi105/",
+  },
+  {
+    id: "nexpow-2250w-inverter-generator",
+    name: "NEXPOW 2250W \u2014 Inverter Generator",
+    short: "NEXPOW 2250W",
+    price: 259.98,
+    price_display: "$259.98",
+    rating: "4.2 stars from 686 ratings",
+    rating_value: 4.2,
+    rating_count: 686,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 2250,
+    gas_running_w: 1800,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "10 h per listing specs; load unverified",
+    noise_dba: 58,
+    weight_lb: 39,
+    specs: "2,250 peak / 1,800 running watts, gasoline inverter \u00b7 58 dB \u00b7 eco mode \u00b7 parallel capable per listing \u00b7 pull-cord start \u00b7 39 lb \u00b7 not CARB \u00b7 outlet count unverified",
+    fit: "Budget small inverter at $259.98, in stock \u2014 1,800 running watts, 58 dB, 39 lb and 4.2 stars from 686 ratings. Pull start only, not CARB, runtime load and outlet count unverified \u2014 see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/3VtHKFe",
+    review_url: "/reviews/nexpow-2250w-inverter-generator/",
   },
 ];
 
