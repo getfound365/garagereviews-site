@@ -68,7 +68,8 @@ const TOKEN_SCOPE = "https://api.ebay.com/oauth/api_scope";
 
 // One entry per live eBay listing on the site. price_display / in_stock
 // are the last VERIFIED static figures (Jackery Nov 18, the other seven
-// Nov 19, 2026; 310CRK sold out Nov 21, 2026; DELTA 3 eBay $415 Nov 22, 2026) — used ONLY as the
+// Nov 19, 2026; 310CRK sold out Nov 21, 2026; DELTA 3 eBay $375 Nov 27, 2026;
+// G12KBN eBay sold out, verified Dec 12, 2026) — used ONLY as the
 // fallback when the API cannot be reached. Update them when the deal
 // watcher confirms a real change.
 const ALLOWLIST = {
@@ -89,13 +90,13 @@ const ALLOWLIST = {
   "146761185248": {
     name: "Pulsar G12KBN",
     price_display: "$929.99",
-    in_stock: true,
+    in_stock: false,
     buy_url:
       "https://www.ebay.com/itm/146761185248?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338434176&customid=&toolid=10001&mkevt=1",
   },
   "137928316231": {
     name: "EcoFlow DELTA 3 Classical 1000",
-    price_display: "$415.00",
+    price_display: "$375.00",
     in_stock: true,
     buy_url:
       "https://www.ebay.com/itm/137928316231?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338434176&customid=&toolid=10001&mkevt=1",
@@ -151,7 +152,7 @@ const ALLOWLIST = {
   },
   "900045823592": {
     name: "Moultrie Edge 3 2-Pack",
-    price_display: "$101.99",
+    price_display: "$119.99",
     in_stock: true,
     buy_url:
       "https://www.ebay.com/itm/900045823592?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338434176&customid=&toolid=10001&mkevt=1",
