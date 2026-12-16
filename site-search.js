@@ -60,7 +60,7 @@
     { name: "Pulsar PGX5250BiXCO", url: "/reviews/pulsar-pgx5250bixco/", cat: "Generators", price: "$469" },
     { name: "Champion 5500W Dual Fuel RV Ready (201254)", url: "/reviews/champion-5500w-dual-fuel-rv-ready-201254/", cat: "Generators", price: "$799" },
     { name: "DuroMax XP12000EH", url: "/reviews/duromax-xp12000eh/", cat: "Generators", price: "$1,298.90" },
-    { name: "VTOMAN FlashSpeed 2400", url: "/reviews/vtoman-flashspeed-2400/", cat: "Power Stations", price: "$599.99" },
+    { name: "VTOMAN FlashSpeed 2400", url: "/reviews/vtoman-flashspeed-2400/", cat: "Power Stations", price: "$699.99" },
     { name: "Efurden 5000W Inverter Generator", url: "/reviews/efurden-5000w-inverter-generator/", cat: "Generators", price: "$469.99" },
     { name: "WEN DF525iX", url: "/reviews/wen-df525ix/", cat: "Generators", price: "$789.99" },
     { name: "Pulsar PG5000BiSRCO", url: "/reviews/pulsar-pg5000bisrco/", cat: "Generators", price: "$729" },
