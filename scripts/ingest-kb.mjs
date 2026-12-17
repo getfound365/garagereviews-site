@@ -273,6 +273,16 @@ const PAGES = [
   { file: 'reviews/patiowell-10x8-metal-shed/index.html', url: 'https://garagereviews.us/reviews/patiowell-10x8-metal-shed/', title: 'Patiowell 10x8 Metal Shed Review' },
   { file: 'reviews/ion-alpha-plus-8-gen3/index.html', url: 'https://garagereviews.us/reviews/ion-alpha-plus-8-gen3/', title: 'ION Alpha Plus 8 Gen 3 Review' },
   { file: 'reviews/ecojoy-pro-cold-plunge-chiller/index.html', url: 'https://garagereviews.us/reviews/ecojoy-pro-cold-plunge-chiller/', title: 'Ecojoy Pro Cold Plunge Chiller Review' },
+  { file: 'reviews/champion-201438-tri-fuel/index.html', url: 'https://garagereviews.us/reviews/champion-201438-tri-fuel/', title: 'Champion 201438 Tri-Fuel Generator Review' },
+  { file: 'reviews/champion-201494/index.html', url: 'https://garagereviews.us/reviews/champion-201494/', title: 'Champion 201494 Generator Review' },
+  { file: 'reviews/vevor-50a-transfer-switch/index.html', url: 'https://garagereviews.us/reviews/vevor-50a-transfer-switch/', title: 'VEVOR 50-Amp Transfer Switch Review' },
+  { file: 'reviews/efurden-5800w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/efurden-5800w-inverter-generator/', title: 'Efurden 5800W Inverter Generator Review' },
+  { file: 'reviews/ariens-classic-24-snow-blower/index.html', url: 'https://garagereviews.us/reviews/ariens-classic-24-snow-blower/', title: 'Ariens Classic 24 Snow Blower Review' },
+  { file: 'reviews/heat-hog-9000-btu/index.html', url: 'https://garagereviews.us/reviews/heat-hog-9000-btu/', title: 'Heat Hog 9,000 BTU Heater Review' },
+  { file: 'reviews/procom-mn180tpa-b/index.html', url: 'https://garagereviews.us/reviews/procom-mn180tpa-b/', title: 'ProCom MN180TPA-B Heater Review' },
+  { file: 'reviews/patiowell-10x12-metal-shed/index.html', url: 'https://garagereviews.us/reviews/patiowell-10x12-metal-shed/', title: 'Patiowell 10x12 Metal Shed Review' },
+  { file: 'reviews/plunge-chill-chiller/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-chiller/', title: 'Plunge Chill Chiller Review' },
+  { file: 'reviews/eskimo-e40-8-ice-auger/index.html', url: 'https://garagereviews.us/reviews/eskimo-e40-8-ice-auger/', title: 'Eskimo E40 Ice Auger Review' },
 ];
 
 
