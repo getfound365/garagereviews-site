@@ -283,6 +283,29 @@ const PAGES = [
   { file: 'reviews/patiowell-10x12-metal-shed/index.html', url: 'https://garagereviews.us/reviews/patiowell-10x12-metal-shed/', title: 'Patiowell 10x12 Metal Shed Review' },
   { file: 'reviews/plunge-chill-chiller/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-chiller/', title: 'Plunge Chill Chiller Review' },
   { file: 'reviews/eskimo-e40-8-ice-auger/index.html', url: 'https://garagereviews.us/reviews/eskimo-e40-8-ice-auger/', title: 'Eskimo E40 Ice Auger Review' },
+  { file: 'reviews/plunge-chill-xxl-chiller-tub/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-xxl-chiller-tub/', title: 'Plunge Chill XXL Chiller with Tub Review' },
+  { file: 'reviews/lifepro-nordpod-xl/index.html', url: 'https://garagereviews.us/reviews/lifepro-nordpod-xl/', title: 'LifePro NordPod XL Review' },
+  { file: 'reviews/plunge-chill-max-tub/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-max-tub/', title: 'Plunge Chill Max Tub Review' },
+  { file: 'reviews/plunge-chill-pod/index.html', url: 'https://garagereviews.us/reviews/plunge-chill-pod/', title: 'Plunge Chill Pod Review' },
+  { file: 'reviews/jugrfit-121-gallon-cold-plunge/index.html', url: 'https://garagereviews.us/reviews/jugrfit-121-gallon-cold-plunge/', title: 'JUGRFIT 121-Gallon Tub + Chiller Review' },
+  { file: 'reviews/as-coldplunge-148-gallon-kit/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-148-gallon-kit/', title: 'AS ColdPlunge 148-Gallon Kit Review' },
+  { file: 'reviews/serenelife-slcptbov50-cold-plunge/index.html', url: 'https://garagereviews.us/reviews/serenelife-slcptbov50-cold-plunge/', title: 'SereneLife SLCPTBOV50 Review' },
+  { file: 'reviews/ecojoy-1-2hp-cold-plunge-chiller/index.html', url: 'https://garagereviews.us/reviews/ecojoy-1-2hp-cold-plunge-chiller/', title: 'Ecojoy 1/2 HP Chiller Review' },
+  { file: 'reviews/the-cold-pod-ice-bath/index.html', url: 'https://garagereviews.us/reviews/the-cold-pod-ice-bath/', title: 'The Cold Pod Ice Bath Review' },
+  { file: 'reviews/as-coldplunge-148-gallon-tub/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-148-gallon-tub/', title: 'AS ColdPlunge 148-Gallon Tub Review' },
+  { file: 'best-cold-plunge-tub/index.html', url: 'https://garagereviews.us/best-cold-plunge-tub/', title: 'Best Cold Plunge Tub' },
+  { file: 'compare/cold-plunges/index.html', url: 'https://garagereviews.us/compare/cold-plunges/', title: 'Compare Cold Plunges' },
+  { file: 'videos/champion-201438-review/index.html', url: 'https://garagereviews.us/videos/champion-201438-review/', title: 'Champion 201438 Video Review' },
+  { file: 'reviews/as-coldplunge-148-gallon-external-pump-kit/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-148-gallon-external-pump-kit/', title: 'AS ColdPlunge 148-Gallon External-Pump Kit Review' },
+  { file: 'reviews/sharper-image-1017908-cold-plunge/index.html', url: 'https://garagereviews.us/reviews/sharper-image-1017908-cold-plunge/', title: 'Sharper Image Ice Bath 1017908 Review' },
+  { file: 'reviews/as-coldplunge-216-gallon-tub/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-216-gallon-tub/', title: 'AS ColdPlunge 216-Gallon Tub Review' },
+  { file: 'reviews/as-coldplunge-120-gallon-round-tub/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-120-gallon-round-tub/', title: 'AS ColdPlunge 120-Gallon Round Tub Review' },
+  { file: 'reviews/ecojoy-105-gallon-ice-bath-tub/index.html', url: 'https://garagereviews.us/reviews/ecojoy-105-gallon-ice-bath-tub/', title: 'Ecojoy 105-Gallon XL Ice Bath Tub Review' },
+  { file: 'reviews/enroslu-large-ice-bath-tub/index.html', url: 'https://garagereviews.us/reviews/enroslu-large-ice-bath-tub/', title: 'Enroslu Large Ice Bath Tub Review' },
+  { file: 'reviews/mr-heater-f299820/index.html', url: 'https://garagereviews.us/reviews/mr-heater-f299820/', title: 'Mr. Heater F299820 18,000 BTU Vent-Free Radiant Propane Heater Review' },
+  { file: 'reviews/efurden-4200w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/efurden-4200w-inverter-generator/', title: 'Efurden EDOG12-MM 4200W Inverter Generator Review' },
+  { file: 'reviews/ariens-platinum-24-sho-snow-blower/index.html', url: 'https://garagereviews.us/reviews/ariens-platinum-24-sho-snow-blower/', title: 'Ariens Platinum 24 SHO 921074 Snow Blower Review' },
+  { file: 'reviews/gewna-3450w-dual-fuel-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/gewna-3450w-dual-fuel-inverter-generator/', title: 'Gewna 3450W Dual-Fuel Inverter Generator Review' },
 ];
 
 
@@ -346,7 +369,7 @@ function chunkPage(page, html) {
       if (!buf.trim()) return;
       n += 1;
       out.push({
-        id: `${page.file.split('/')[0] === 'reviews' ? page.file.split('/')[1] : page.file.split('/')[0]}-${n}`,
+        id: `${page.file.split('/')[0] === 'reviews' ? page.file.split('/')[1] : page.file.split('/').slice(0,-1).join('-')}-${n}`, // Dec 18: full dir, else compare/cold-plunges collides with compare/
         url: page.url,
         title: page.title,
         section: b.heading || page.title,

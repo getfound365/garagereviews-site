@@ -314,7 +314,7 @@
       name: "Pulsar G12KBN — Dual Fuel Portable Generator",
       short: "G12KBN",
       price: 999.99, priceDisplay: "$999.99",
-      rating: "4.3 stars from 647 ratings",
+      rating: "4.3 stars from 650 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12000,
       propaneRunningW: 8550, propanePeakW: 10800,
@@ -384,7 +384,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 491.71, priceDisplay: "$491.71",
+      price: 479.00, priceDisplay: "$479.00",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -441,7 +441,7 @@
     champion201319: {
       name: "Champion 201319 4500W Dual Fuel Inverter — Portable Inverter Generator",
       short: "Champion 201319",
-      price: 999, priceDisplay: "$999",
+      price: 1029, priceDisplay: "$1,029",
       rating: "4.8 stars from 200 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3500, gasPeakW: 4500,
@@ -620,7 +620,7 @@
     "jackery1000plus-restored": {
       name: "Jackery Explorer 1000 Plus (Restored) + 100W Mini Panel — Portable Power Station",
       short: "Explorer 1000 Plus (Restored)",
-      price: 559, priceDisplay: "$559.00",
+      price: 559, priceDisplay: "Last $559.00 (Dec 8, 2026) — the listing returns nothing as of Dec 19, 2026",
       rating: "5.0 stars from 5 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 2000, surgeW: 4000, batteryWh: 1264,
@@ -777,9 +777,9 @@
     "champion-6500w-rv-ready-inverter": {
       name: "Champion 6500W RV Ready Inverter Generator",
       short: "6500W RV Ready",
-      price: 999, priceDisplay: "$999",
+      price: 999, priceDisplay: "Last $999 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
       rating: "4.9 stars from 115 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 5000, gasPeakW: 6500,
       propaneRunningW: null, propanePeakW: null,
       runtime: "up to 18 hours at 25% load",
@@ -846,9 +846,9 @@
     "champion-7250w-open-frame-inverter": {
       name: "Champion 7250W Open Frame Inverter Generator",
       short: "7250W Open Frame",
-      price: 999, priceDisplay: "$999",
+      price: 999, priceDisplay: "Last $999 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
       rating: "4.5 stars from 6 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 5500, gasPeakW: 7250,
       propaneRunningW: null, propanePeakW: null,
       runtime: "up to 15 hours at 25% load",
@@ -861,8 +861,8 @@
       name: "Pulsar GD10KBN — Dual Fuel Inverter Generator",
       short: "GD10KBN",
       price: 999, priceDisplay: "$999",
-      rating: "4.3 stars from 647 ratings",
-      stock: "Out of stock", inStock: false,
+      rating: "4.3 stars from 650 ratings",
+      stock: "In stock (back in stock Dec 18, 2026, sold by Skytech; the 12,000W and 15,000W variants are still out)", inStock: true,
       gasRunningW: 8000, gasPeakW: 10500,
       propaneRunningW: 7200, propanePeakW: 9400,
       runtime: "up to 10 hours at half load on gasoline",
@@ -944,9 +944,9 @@
     "aceup-4000w": {
       name: "Aceup Energy 4000W Dual Fuel Inverter Generator",
       short: "Aceup 4000W",
-      price: 415.99, priceDisplay: "$415.99",
+      price: 415.99, priceDisplay: "$415.99 (listed price only — this second AceUp listing is out of stock as of Dec 19, 2026; the primary AI4000S is $378.88 in stock)",
       rating: "4.4 stars from 21 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 3200, gasPeakW: 4000,
       propaneRunningW: null, propanePeakW: null, // propane watts not stated on the listing — never invent one
       runtime: null, // runtime not stated on the listing — never invent one
@@ -1082,8 +1082,8 @@
     "powersmart-3800w": {
       name: "PowerSmart 3800W Inverter Generator",
       short: "3800W",
-      price: 369.99, priceDisplay: "$369.99",
-      rating: "4.3 stars from 249 ratings",
+      price: 365.99, priceDisplay: "$365.99",
+      rating: "4.3 stars from 319 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 3800,
       propaneRunningW: null, propanePeakW: null,
@@ -1124,7 +1124,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 934.02, priceDisplay: "$934.02",
+      price: 933.96, priceDisplay: "$933.96",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1166,7 +1166,7 @@
       short: "DELTA 3 Plus",
       price: 719, priceDisplay: "$719.00",
       rating: "No ratings yet",
-      stock: "In stock", inStock: true,
+      stock: "Sold out at EcoFlow (as of Dec 18, 2026 — no restock date, so this plan carries no buy link)", inStock: false,
       continuousW: 1800, surgeW: 3600, batteryWh: 1024,
       runtime: null,
       noiseDba: 0, weightLb: 27.6,
@@ -1332,7 +1332,7 @@
       name: "Firman P03613 — Gas Generator",
       short: "P03613",
       price: 682.19, priceDisplay: "$682.19",
-      rating: "4.8 stars from 97 ratings",
+      rating: "4.8 stars from 102 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3650, gasPeakW: 4550,
       propaneRunningW: null, propanePeakW: null,
@@ -1431,9 +1431,9 @@
     "anker-solix-c800x": {
       name: "Anker SOLIX C800X — Portable Power Station",
       short: "C800X",
-      price: 638, priceDisplay: "$638.00",
-      rating: "4.6 stars from 14 ratings",
-      stock: "In stock", inStock: true,
+      price: 599.99, priceDisplay: "$599.99 (listed price only — out of stock at Walmart since Dec 18, 2026; was-price $708.88 on Dec 19, 2026)",
+      rating: "4.5 stars from 15 ratings",
+      stock: "Out of stock", inStock: false,
       continuousW: 1200, surgeW: 1600, batteryWh: 768,
       runtime: null,
       noiseDba: 0, weightLb: 23.1,
@@ -1445,7 +1445,7 @@
       name: "Mr. Heater MHVFBF30LPT — 30,000 BTU Blue Flame Propane Heater",
       short: "MHVFBF30LPT",
       type: "heater",
-      price: 249.99, priceDisplay: "$249.99",
+      price: 265.41, priceDisplay: "$265.41",
       rating: "4.4 stars from 1,070 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1573,9 +1573,9 @@
     "ecoflow-river-2": {
       name: "EcoFlow RIVER 2 — Portable Power Station",
       short: "RIVER 2",
-      price: 189, priceDisplay: "$189.00",
+      price: 189, priceDisplay: "$189.00 (listed price only — out of stock at Walmart as of Dec 19, 2026)",
       rating: "4.5 stars from 354 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: null, surgeW: 600, batteryWh: 240,
       runtime: null,
       noiseDba: 0, weightLb: 7.7,
@@ -1672,7 +1672,7 @@
     "champion-201223": {
       name: "Champion 201223 — Tri-Fuel Generator",
       short: "201223",
-      price: 749, priceDisplay: "$749",
+      price: 845, priceDisplay: "$845",
       rating: "4.8 stars from 217 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 4000, gasPeakW: 5000,
@@ -1726,7 +1726,7 @@
     "cummins-onan-p9500df": {
       name: "Cummins Onan P9500df — Dual-Fuel Generator",
       short: "P9500df",
-      price: 1272, priceDisplay: "$1,272.00",
+      price: 1272.00, priceDisplay: "$1,272.00",
       rating: "No ratings yet",
       stock: "In stock", inStock: true,
       gasRunningW: 7500, gasPeakW: 9500,
@@ -1822,7 +1822,7 @@
     "aivolt-8000w-dual-fuel-inverter": {
       name: "AIVOLT 8000W — Dual-Fuel Inverter Generator",
       short: "AIVOLT 8000W",
-      price: 1499.99, priceDisplay: "$1,499.99 (up $400 on Dec 17, 2026 — our verdict is now against it at this price; see the review before buying)",
+      price: 1299.99, priceDisplay: "$1,299.99 (back down from a one-day $1,499.99 spike, but still $200 above its Dec 16 price with unresolved spec conflicts; see the review before buying)",
       rating: "5.0 stars from 1 rating",
       stock: "In stock", inStock: true,
       gasRunningW: 6100, gasPeakW: 8000,
@@ -1903,9 +1903,9 @@
     "champion-201281-7500w-dual-fuel": {
       name: "Champion 201281 — 7,500W Dual-Fuel Generator",
       short: "Champion 201281",
-      price: 1099, priceDisplay: "$1,099.00",
-      rating: "4.8 stars from 97 ratings",
-      stock: "In stock", inStock: true,
+      price: 1099, priceDisplay: "Last $1,099.00 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
+      rating: "4.8 stars from 98 ratings",
+      stock: "Out of stock", inStock: false,
       gasRunningW: 7500, gasPeakW: 9375,
       propaneRunningW: null, propanePeakW: null,
       runtime: "10 h per listing specs (load basis not stated)",
@@ -1945,9 +1945,9 @@
     "champion-8000w-wireless-remote-start": {
       name: "Champion 201506 — 8,000W Wireless Remote Start Generator",
       short: "Champion 201506",
-      price: 999, priceDisplay: "$999.00",
-      rating: "4.9 stars from 82 ratings",
-      stock: "In stock", inStock: true,
+      price: 999, priceDisplay: "Last $999.00 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
+      rating: "4.9 stars from 83 ratings",
+      stock: "Out of stock", inStock: false,
       gasRunningW: 8000, gasPeakW: 10000,
       propaneRunningW: null, propanePeakW: null,
       runtime: "10 h per listing specs",
@@ -2113,9 +2113,9 @@
       name: "Reliance 510C \u2014 Pro/Tran 2 Transfer Switch",
       short: "Reliance 510C",
       type: "transfer-switch",
-      price: 529, priceDisplay: "$529.00",
+      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 19, 2026, Toolboxsupply)",
       rating: "4.86 stars from 14 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: null,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
@@ -2127,9 +2127,9 @@
     "champion-201438-tri-fuel": {
       name: "Champion 201438 — Tri-Fuel Generator",
       short: "Champion 201438",
-      price: 1399, priceDisplay: "$1,399.00",
+      price: 1399, priceDisplay: "Last $1,399.00 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
       rating: "4.9 stars from 115 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 10000, gasPeakW: 12500,
       propaneRunningW: 9000, propanePeakW: 11250,
       runtime: "8 hrs at 50% on gasoline",
@@ -2165,6 +2165,20 @@
       specs: "5,800 starting / 4,400 running watts, gasoline open-frame inverter · 223cc · 30A RV outlet · ECO mode · 70 dB at 23 ft maker figure · pull cord only · 72 lb · 1-year warranty",
       link: "https://walmrt.us/4jHDyLf",
       reviewUrl: "/reviews/efurden-5800w-inverter-generator/"
+    }    ,
+    "efurden-4200w-inverter-generator": {
+      name: "Efurden EDOG12-MM 4200W — Inverter Generator",
+      short: "Efurden 4200W",
+      price: 369.99, priceDisplay: "$369.99",
+      rating: "4.6 stars from 118 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3200, gasPeakW: 4200,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "5 hrs claimed; load unstated",
+      noiseDba: 60, weightLb: 45,
+      specs: "3,200 running / 4,200 peak watts per the title and description (spec table says 3,300/4,300 — roster uses the lower figures), gasoline inverter · 60 dB at 23 ft maker claim · pull cord only · 45 lb · 2x120V + USB + USB-C · no CO shutdown listed · no warranty field on this listing",
+      link: "https://walmrt.us/49CnaFY",
+      reviewUrl: "/reviews/efurden-4200w-inverter-generator/"
     }
   };
 
@@ -2284,7 +2298,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 17, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 19, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     // No buy button for a plain out-of-stock unit (preorders keep theirs,
     // and an in-stock eBay alternative still shows below).
@@ -2325,7 +2339,7 @@
       // portable generator (up to 7,500W) to 10 home circuits. Never run
       // the watts fit check on it: effectiveWatts is null here by design.
       fitEl.className = "fit unknown";
-      fitEl.innerHTML = "<strong>This is a transfer switch, not a generator.</strong> It does not generate power — it safely connects a portable generator (up to 7,500W) to 10 home circuits. Pair it with a generator from the roster; the switch alone runs nothing.";
+      fitEl.innerHTML = "<strong>This is a transfer switch, not a generator.</strong> It does not generate power — it safely connects a portable generator (within the switch rating in the specs above) to 10 home circuits. Pair it with a generator from the roster; the switch alone runs nothing.";
     } else if (m.type === "heater") {
       // A heater generates no electricity — it heats without power. Never run
       // the watts fit check on it: effectiveWatts is null here by design.
@@ -2354,7 +2368,7 @@
         fmt(runW) + (isStation ? "W continuous" : " running watts on gas") + " this unit delivers.";
     }
     if (m.type === "transfer-switch") {
-      $("runs-note").textContent = "A transfer switch does not generate power — pair it with a portable generator (up to 7,500W) and have it installed by a licensed electrician.";
+      $("runs-note").textContent = "A transfer switch does not generate power — pair it with a portable generator within the switch rating in the specs above, and have it installed by a licensed electrician.";
     } else if (m.type === "heater") {
       $("runs-note").textContent = "No electricity needed — it heats during an outage. It needs a 100-lb propane tank or larger with a two-stage regulator (not included).";
     } else if (isStation) {
@@ -2392,7 +2406,7 @@
       safetyEl.innerHTML =
         "<li><strong>Have it installed by a licensed electrician.</strong> A transfer switch is wired into your home's panel — this is not a DIY job.</li>" +
         "<li><strong>Never backfeed.</strong> Never plug a generator into a wall outlet to feed the house. A transfer switch is the safe way to power home circuits from a generator.</li>" +
-        "<li><strong>Stay under 7,500W.</strong> The switch is rated for 30 amps / 7,500W max — do not feed it with a larger generator.</li>";
+        "<li><strong>Stay within the switch rating.</strong> The specs above state this switch\u2019s amps and watts — do not feed it with a larger generator than it is rated for.</li>";
     } else if (m.type === "heater") {
       safetyEl.innerHTML =
         "<li><strong>Have it installed by a qualified installer, gas supplier, or service agency.</strong> This is a vent-free gas heater — installation is not a DIY job.</li>" +
@@ -2410,7 +2424,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 17, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 19, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

@@ -278,6 +278,30 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // $659.33 -> $684.26 (The Factory Depot); GP3300i $934.02; Elite 10
 // $149 still out; G12KBN seller ChiChat, GD10KBN seller Skytech (both
 // still out). Prices/stock as of Dec 17, 2026.
+// Dec 18, 2026: deal-watcher updates — Pulsar GD10KBN BACK IN STOCK $999
+// (Skytech; G12KBN and 15,000W variants still out, G12KBN seller back to
+// Skytech); Anker SOLIX C800X OUT OF STOCK, listed $599.99 (Anker Solix
+// Direct); EcoFlow DELTA 3 Plus SOLD OUT at EcoFlow direct, $719;
+// PowerSmart 3800W $365.99; Firman P03613 $688.87 (SIM Supply Inc);
+// Champion 201324 $969 -> $900 (METROGOODS USA, was-price $969 shown);
+// Cummins P9500df $1,272 -> $1,246.97 (Zohan Store); AIVOLT $1,499.99 ->
+// $1,299.99 (still $200 above its Dec 16 price — caution stands);
+// Champion 201323 $684.26 -> $736.06 (SIM Supply Inc). VEVOR 50A switch
+// went out of stock too, but it is not in this roster. iGen4500DF check
+// errored today, so its Dec 16 out-of-stock state carries over.
+// Prices/stock as of Dec 18, 2026.
+// Dec 19, 2026: deal-watcher — five Champions OUT OF STOCK with no price
+// shown (6500W RV, 7250W, 201281, 201506, 201438), plus RIVER 2 $189 and
+// the second AceUp listing $415.99; Jackery 1000 Plus listing now returns
+// nothing. Champion's own offers vanished elsewhere too: 201223 $845,
+// 201324 $969, 201319 $1,029 (all SuperGen). 201323 $684.26; P03613
+// $682.19; GP3300i $933.96; Cummins $1,272.00; G12KBN seller ChiChat;
+// C800X was-price $708.88. VEVOR 50A restocked $220.99 but the UL/ETL hold
+// stands, so it stays out of this roster. Ranking now puts buyable units
+// first outright. Prices/stock as of Dec 19, 2026.
+
+// Dec 19, 2026: +1 model (efurden-4200w-inverter-generator) at the LOWER 3,200 running / 4,200 peak figures, because the listing conflicts with itself. Gewna 3450W dual-fuel HELD OUT: its 2,450 continuous watts have no fuel split anywhere opened, so there is no honest gas_running_w to filter on and the dual-fuel filter would recommend it for propane at an invented output; no CO shutdown, manual or written warranty either. Mr. Heater F299820 also out (heater).
+// Roster now 136 models.
 
 const ROSTER = [
   {
@@ -451,9 +475,9 @@ const ROSTER = [
     short: "G12KBN",
     price: 999.99,
     price_display: "$999.99",
-    rating: "4.3 stars from 647 ratings",
+    rating: "4.3 stars from 650 ratings",
     rating_value: 4.3,
-    rating_count: 647,
+    rating_count: 650,
     stock: "out",
     stock_display: "Out of stock",
     fuel: "dual-fuel",
@@ -466,7 +490,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209, // compare table: 209–214 lb, sources disagree
     specs: "12,000 peak / 9,500 running watts on gas · 10,800 peak / 8,550 running on propane · 50-amp outlet · 74 dB · 209–214 lb",
-    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet for $999.99 (was $1,099.99), but out of stock at Walmart as of Dec 17, 2026 (seller ChiChat). Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
+    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet, listed at $999.99 but still out of stock at Walmart as of Dec 19, 2026 (seller ChiChat today — it flips daily; no was-price shown now). The 10,500W GD10KBN variant came back in stock at $999 the same day, if inverter output matters more than the last 1,500 running watts. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kpDiRS",
@@ -665,8 +689,8 @@ const ROSTER = [
     id: "champion201319",
     name: "Champion 201319 4500W Dual Fuel Inverter — Portable Inverter Generator",
     short: "Champion 201319",
-    price: 999,
-    price_display: "$999",
+    price: 1029,
+    price_display: "$1,029",
     rating: "4.8 stars from 200 ratings",
     rating_value: 4.8,
     rating_count: 200,
@@ -682,7 +706,7 @@ const ROSTER = [
     noise_dba: 61,
     weight_lb: null, // weight not published on the sources checked — never invent one
     specs: "4,500 peak / 3,500 running watts on gas · 4,500 peak / 3,150 running on propane · up to 14 hours on gas at 25% load · 61 dBA · CO Shield · TT-30R RV outlet · <3% THD",
-    fit: "A quiet dual-fuel inverter for RV and essentials backup — 61 dBA with CO Shield and electric start at $999. The 3,500 running watts cover a fridge, lights, and furnace fan.",
+    fit: "A quiet dual-fuel inverter for RV and essentials backup — 61 dBA with CO Shield and electric start at $1,029 as of Dec 19, 2026, sold by SuperGen Products, LLC — up from $999 when Champion's own offer disappeared, which puts it $130 above the quieter Westinghouse iGen5000c at $899, though this one burns propane too. The 3,500 running watts cover a fridge, lights, and furnace fan.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4fRZAIF",
@@ -1017,7 +1041,7 @@ const ROSTER = [
     name: "Jackery Explorer 1000 Plus (Restored) + 100W Mini Panel — Portable Power Station",
     short: "Explorer 1000 Plus (Restored)",
     price: 559,
-    price_display: "$559.00",
+    price_display: "Last $559.00 (Dec 8, 2026) — listing unavailable",
     rating: "5.0 stars from 5 ratings",
     rating_value: 5.0,
     rating_count: 5,
@@ -1033,7 +1057,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no fuel, no engine
     weight_lb: 40,
     specs: "1,264Wh LiFePO4 battery · 2,000W continuous / 4,000W peak · 800W solar input · 40 lb · expandable to ~5kWh · includes 100W Mini solar panel",
-    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power with a 100W Mini solar panel in the box. This is a RESTORED unit of a DISCONTINUED model (replaced Sept 2026 by the HomePower 1000 Plus v2). Out of stock at Walmart as of Dec 9, 2026 — no price shown, so check the listing before you buy. Runs a fridge for hours, not days; add solar panels for longer outages. Thin review base: 5 ratings, no written reviews.",
+    fit: "No fuel, no fumes, safe indoors — 2,000W of clean power with a 100W Mini solar panel in the box. This is a RESTORED unit of a DISCONTINUED model (replaced Sept 2026 by the HomePower 1000 Plus v2). The Walmart listing returns nothing at all as of Dec 19, 2026 — it went out of stock on Dec 9, 2026, and $559 on Dec 8, 2026 is its last price. Runs a fridge for hours, not days; add solar panels for longer outages. Thin review base: 5 ratings, no written reviews.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4eVey0a",
@@ -1341,12 +1365,12 @@ const ROSTER = [
     name: "Champion 6500W RV Ready Inverter Generator",
     short: "6500W RV Ready",
     price: 999,
-    price_display: "$999",
+    price_display: "Last $999 (Dec 18, 2026) — no price shown now",
     rating: "4.9 stars from 115 ratings",
     rating_value: 4.9,
     rating_count: 115,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "gas",
     type: "inverter",
     gas_peak_w: 6500,
@@ -1357,7 +1381,7 @@ const ROSTER = [
     noise_dba: 64,
     weight_lb: null, // weight and tank capacity NOT verified on the listing or the maker spec as read — never invent them
     specs: "6,500 peak / 5,000 running watts on gas · up to 18 hours at 25% load · 64 dBA at 23 feet · CO Shield auto-shutoff · TT-30R RV outlet · <3% THD",
-    fit: "Gasoline only — not the dual-fuel 6500W (model 201532, 5,250 running watts), a different unit; this is the gas-only model 201513. 5,000 running watts at $999 with a 4.9-star base of 115 ratings — the strongest review base in today's set — plus CO Shield and an RV-ready TT-30R. Weight and tank capacity were not verified, so neither is quoted here. No remote start listed.",
+    fit: "Gasoline only — not the dual-fuel 6500W (model 201532, 5,250 running watts), a different unit; this is the gas-only model 201513. Out of stock at Walmart as of Dec 19, 2026, with no price shown at all — it was $999 on Dec 18, 2026, and it was the roster's named RV pick until that day. On paper: 5,000 running watts with a 4.9-star base of 115 ratings, CO Shield and an RV-ready TT-30R. The buyable RV inverters today are the Westinghouse iGen5000c at $899 (3,900 running watts, 52 dBA, TT-30R) and the dual-fuel Pulsar PGX60BiSRCO at $799 (5,400 running watts). Weight and tank capacity were not verified, so neither is quoted here. No remote start listed.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/18034608937",
@@ -1438,7 +1462,7 @@ const ROSTER = [
     noise_dba: 67,
     weight_lb: 93.5,
     specs: "6,000 peak / 5,400 running watts on gas · 5,400 peak / 4,600 running on propane · up to 6.5 hours at 50% load · 67 dB · remote start · CO detection with auto shutoff · 93.5 lb",
-    fit: "$799 — $200 less than the Champion 6500W, with dual fuel and a key-fob remote start. 5,400 running watts on gas, 4,600 on propane, with CO detection and auto shutoff and a 14-50R outlet. Other sellers on the same listing start at $919.97.",
+    fit: "$799 and in stock as of Dec 19, 2026 — the Champion 6500W it used to undercut by $200 went out of stock that day with no price shown, so this is now the buyable 5,000W-plus RV inverter, with dual fuel and a key-fob remote start. 5,400 running watts on gas, 4,600 on propane, with CO detection and auto shutoff and a 14-50R outlet. Other sellers on the same listing start at $919.97.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/17033002957",
@@ -1465,7 +1489,7 @@ const ROSTER = [
     noise_dba: 58, // WEN's own 58 dBA at quarter load; one retailer table lists 63 dB — flagged on the review page
     weight_lb: 100,
     specs: "4,500 peak / 3,500 running watts on gas · 4,500 peak / 3,150 running on propane · up to 8.5 hours at 50% load · 58 dBA at quarter load · keyless electric start · 100 lb",
-    fit: "Out of stock on Walmart as of Nov 26, 2026 — no Add to cart, Notify-me only, so none is presented as buyable. At $879.99 it is the quietest dual-fuel inverter in today's set (58 dBA at quarter load, WEN's own figure — one retailer table lists 63 dB, flagged on the review page) with auto fuel selection and keyless electric start. The in-stock Pulsar PGX60BiSRCO at $799 covers the same job for less; the Champion 6500W at $999 is the gas-only step up. No CO sensor is listed in the published specifications — stated as not listed, not as a confirmed absence.",
+    fit: "Out of stock on Walmart as of Nov 26, 2026 — no Add to cart, Notify-me only, so none is presented as buyable. At $879.99 it is the quietest dual-fuel inverter in today's set (58 dBA at quarter load, WEN's own figure — one retailer table lists 63 dB, flagged on the review page) with auto fuel selection and keyless electric start. The in-stock Pulsar PGX60BiSRCO at $799 covers the same job for less; the Champion 6500W went out of stock too on Dec 19, 2026 with no price shown, so there is no gas-only Champion step up to buy today. No CO sensor is listed in the published specifications — stated as not listed, not as a confirmed absence.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/1800120129",
@@ -1476,12 +1500,12 @@ const ROSTER = [
     name: "Champion 7250W Open Frame Inverter Generator",
     short: "7250W Open Frame",
     price: 999,
-    price_display: "$999",
+    price_display: "Last $999 (Dec 18, 2026) — no price shown now",
     rating: "4.5 stars from 6 ratings",
     rating_value: 4.5,
     rating_count: 6,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "gas",
     type: "open-frame", // open-frame inverter — the open-frame chassis is what the matcher's quiet penalty keys on
     gas_peak_w: 7250,
@@ -1492,7 +1516,7 @@ const ROSTER = [
     noise_dba: 69,
     weight_lb: 111.6,
     specs: "7,250 peak / 5,500 running watts · gas-only open-frame inverter · up to 15 hours at 25% load · 69 dBA at 23 feet · CO Shield · TT-30R + L14-30R · 111.6 lb",
-    fit: "Gas-only — no propane option, and the sibling Champion 6500W page has a dual-fuel lookalike; do not confuse them. 5,500 running watts at $999 with CO Shield and a TT-30R + L14-30R outlet pair. Thin review base (4.5 stars from 6 ratings), so the rating is early, not proven.",
+    fit: "Gas-only — no propane option, and the sibling Champion 6500W page has a dual-fuel lookalike; do not confuse them. Out of stock at Walmart as of Dec 19, 2026, with no price shown — it was $999 on Dec 18, 2026, one of five Champion listings that emptied the same day. On paper: 5,500 running watts with CO Shield and a TT-30R + L14-30R outlet pair. Thin review base (4.5 stars from 6 ratings), so the rating is early, not proven.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/18037912019",
@@ -1504,11 +1528,11 @@ const ROSTER = [
     short: "GD10KBN",
     price: 999,
     price_display: "$999",
-    rating: "4.3 stars from 647 ratings",
+    rating: "4.3 stars from 650 ratings",
     rating_value: 4.3,
-    rating_count: 636,
-    stock: "out",
-    stock_display: "Out of stock",
+    rating_count: 650,
+    stock: "in",
+    stock_display: "In stock",
     fuel: "dual-fuel",
     type: "inverter",
     gas_peak_w: 10500,
@@ -1519,7 +1543,7 @@ const ROSTER = [
     noise_dba: 68, // spec-block figure; the listing copy claims 50 dB and one buyer measured ~72–75 dB — flagged on the review page
     weight_lb: 125,
     specs: "10,500 peak / 8,000 running watts on gas · 9,400 peak / 7,200 running on propane · up to 10 hours at half load · 68 dB · electric push-button start · 14-50R RV outlet · 125 lb",
-    fit: "$999 — but read the rating honestly: the PDP's 4.3 stars from 647 ratings is a FAMILY FIGURE aggregating every wattage variant on the listing; the 10,500W variant's own base is 3.97 stars from 37 Bazaarvoice reviews. Noise is contested too — the spec block says 68 dB, the listing copy claims 50 dB, and one buyer measured roughly 72–75 dB; 68 dB is the figure used here. The 12,000W variant ($999.99) is out of stock as of Dec 13, 2026; the 15,000W ($1,299) variant is also out of stock and is never presented as buyable. Out of stock at Walmart as of Dec 17, 2026; seller is Skytech.",
+    fit: "$999 and back in stock at Walmart as of Dec 18, 2026 (seller Skytech) — but read the rating honestly: the PDP's 4.3 stars from 650 ratings is a FAMILY FIGURE aggregating every wattage variant on the listing; the 10,500W variant's own base is 3.97 stars from 37 Bazaarvoice reviews. Noise is contested too — the spec block says 68 dB, the listing copy claims 50 dB, and one buyer measured roughly 72–75 dB; 68 dB is the figure used here. This 10,500W variant is the only buyable one today: the 12,000W variant ($999.99) and the 15,000W ($1,299) variant are both out of stock as of Dec 18, 2026 and are never presented as buyable. At the same $999, the Westinghouse WGen9500DF gives you 1,500 more running watts and a far deeper owner base; this Pulsar is the inverter with cleaner output. That is the honest trade.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/12533757646",
@@ -1885,8 +1909,8 @@ const ROSTER = [
     rating: "4.4 stars from 21 ratings",
     rating_value: 4.4,
     rating_count: 21,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel",
     type: "inverter",
     gas_peak_w: 4000,
@@ -1897,7 +1921,7 @@ const ROSTER = [
     noise_dba: 62,
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "4,000 peak / 3,200 running watts · dual fuel (gasoline/propane) · 62 dB · 149cc · RV-ready · EPA compliant",
-    fit: "Dual-fuel 4,000 peak / 3,200 running watts at $415.99 (was $699.99), 62 dB, RV-ready — sold by Aceup Energy and Fulfilled by Walmart. This is the dual-fuel listing (item 17964252048), distinct from the single-fuel AI4000S.",
+    fit: "Dual-fuel 4,000 peak / 3,200 running watts, listed at $415.99 (was $699.99) but out of stock at Walmart as of Dec 19, 2026, so it carries no buy button. This is the second AceUp listing (item 17964252048); the primary AI4000S listing is still in stock at $378.88. 62 dB, RV-ready, sold by Aceup Energy.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Aceup-Energy-4000W-Dual-Fuel-Inverter-Generator-3200W-Running-149Cc-Rv-Ready-Pull-Cord-Start-Epa-Compliant-Charger-Gas-Home/17964252048",
@@ -2150,11 +2174,11 @@ const ROSTER = [
     id: "powersmart-3800w",
     name: "PowerSmart 3800W Inverter Generator",
     short: "3800W",
-    price: 369.99,
-    price_display: "$369.99",
-    rating: "4.3 stars from 249 ratings",
+    price: 365.99,
+    price_display: "$365.99",
+    rating: "4.3 stars from 319 ratings",
     rating_value: 4.3,
-    rating_count: 249,
+    rating_count: 319,
     stock: "in",
     stock_display: "In stock",
     fuel: "gas",
@@ -2167,7 +2191,7 @@ const ROSTER = [
     noise_dba: 59,
     weight_lb: 52,
     specs: "3,800 peak / 3,200 running watts · 143cc gas-only (model DB5068 — not the dual-fuel twin) · 59 dB · 52 lb",
-    fit: "Gas-only — model DB5068, not the dual-fuel PowerSmart 3800W twin. 3,200 running watts at $369.99 (was $559.99), in stock as of Dec 12, 2026, sold by DOBEST and fulfilled by Walmart. Tank, runtime and outlet count are unverified on the listing — check before you buy.",
+    fit: "Gas-only — model DB5068, not the dual-fuel PowerSmart 3800W twin. 3,200 running watts at $365.99 (was $559.99), in stock as of Dec 18, 2026, sold by DOBEST. Tank, runtime and outlet count are unverified on the listing — check before you buy.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/PowerSmart-3800-Watt-Portable-Inverter-Generator-Super-Quiet-59dB-Gas-Powered-Engine-143cc/19692204617",
@@ -2221,7 +2245,7 @@ const ROSTER = [
     noise_dba: 68, // listing figure — third-party sources cite 67 dBA
     weight_lb: 70,
     specs: "4,000 surge / 3,500 running watts · 212cc · 7 hours at 50% load · 68 dB per the listing (third-party sources cite 67 dBA) · 70 lb · CO Watchdog · TT-30R RV outlet",
-    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $934.09.",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $933.96 (Dec 19, 2026).",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/WEN-RV-Ready-4000-Watt-Open-Frame-Inverter-Generator-with-CO-Watchdog-GN400iX/506908692",
@@ -2231,8 +2255,8 @@ const ROSTER = [
     id: "generac-gp3300i",
     name: "Generac GP3300i — Portable Inverter Generator",
     short: "GP3300i",
-    price: 934.02,
-    price_display: "$934.02",
+    price: 933.96,
+    price_display: "$933.96",
     rating: "4.3 stars from 396 ratings",
     rating_value: 4.3,
     rating_count: 396,
@@ -2248,7 +2272,7 @@ const ROSTER = [
     noise_dba: null, // no published noise figure on the listing — never invent one
     weight_lb: 59.5,
     specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
-    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $934.02, in stock as of Dec 17, 2026, sold by Supply the Home. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
+    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $933.96, in stock as of Dec 19, 2026, sold by Supply the Home. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
@@ -2317,8 +2341,8 @@ const ROSTER = [
     rating: "No ratings yet",
     rating_value: 0,
     rating_count: 0,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Sold out at EcoFlow",
     fuel: "solar",
     type: "power-station",
     battery_wh: 1024,
@@ -2329,7 +2353,7 @@ const ROSTER = [
     noise_dba: 0, // no engine — EcoFlow rates it under 30 dB below 600W
     weight_lb: 27.6,
     specs: "1,024Wh LiFePO4 expandable to 5kWh · 1,800W continuous / 3,600W surge (2,200W X-Boost) · 1,000W solar input · under-10ms UPS · 27.6 lb · indoor-safe",
-    fit: "The mid-size EcoFlow at $719 (was $799), in stock at EcoFlow US — 1,024Wh and 1,800W continuous with under-10ms UPS switchover. No buyer ratings published yet on the EcoFlow listing, so the score is unproven. Buy link is the EcoFlow US affiliate link (Awin).",
+    fit: "The mid-size EcoFlow, listed at $719 (was $799) but SOLD OUT at EcoFlow US as of Dec 18, 2026 — not buyable right now, so it carries no buy button here. On paper: 1,024Wh and 1,800W continuous with under-10ms UPS switchover. No buyer ratings published yet on the EcoFlow listing, so the score is unproven either way. If you need a station today, pick an in-stock one from the roster rather than waiting on a restock EcoFlow has not dated.",
     status: "coming",
     video: null,
     link: "https://www.awin1.com/cread.php?awinmid=59181&awinaffid=3162280&ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fdelta-3-plus-portable-power-station",
@@ -2580,9 +2604,9 @@ const ROSTER = [
     short: "P03613",
     price: 682.19,
     price_display: "$682.19",
-    rating: "4.8 stars from 97 ratings",
+    rating: "4.8 stars from 102 ratings",
     rating_value: 4.8,
-    rating_count: 97,
+    rating_count: 102,
     stock: "in",
     stock_display: "In stock",
     fuel: "gas",
@@ -2593,7 +2617,7 @@ const ROSTER = [
     noise_dba: null, // noise NOT published on the listing
     weight_lb: null, // weight NOT published on the listing
     specs: "4,550 peak / 3,650 running watts · gasoline only · recoil start · CO Alert · 120V · runtime, tank size, weight, noise and outlets not published",
-    fit: "Sub-$700 gas generator at $682.19, in stock as of Dec 16, 2026 — 3,650 running watts with CO Alert and recoil start. Sold by FIRMAN Power Equipment, Inc. Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
+    fit: "Sub-$700 gas generator at $682.19, in stock as of Dec 19, 2026 — 3,650 running watts with CO Alert and recoil start. Sold by FIRMAN Power Equipment, Inc. today; the price keeps bouncing between $682.19 and $688.87 as the seller rotates. Honest catches: gasoline only with no propane option, recoil-only start, and the listing publishes no runtime, tank size, weight or noise figures.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4fjoDo1",
@@ -2672,7 +2696,7 @@ const ROSTER = [
     noise_dba: 61,
     weight_lb: 100.6,
     specs: "4,500 peak / 3,500 running watts · gasoline only · wireless remote start · 61 dBA · CO Shield · RV-ready · 100.6 lb",
-    fit: "Quiet 61 dBA inverter at $969, in stock as of Dec 17, 2026 — 3,500 running watts with wireless remote start and CO Shield for RV and home backup. Sold by SuperGen Products, LLC (marketplace); the price rose from $900 and no was-price is shown now. Honest catches: gasoline only with no propane option, and a third-party seller.",
+    fit: "Quiet 61 dBA inverter at $969, in stock as of Dec 19, 2026 — 3,500 running watts with wireless remote start and CO Shield for RV and home backup. Sold by SuperGen Products, LLC; the $900 price lasted one day (Dec 18, 2026) and no was-price is shown now. At $969 the Westinghouse iGen5000c at $899 is quieter and makes 400 more running watts. Honest catches: gasoline only with no propane option, and a third-party seller.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tUh64X",
@@ -2709,13 +2733,13 @@ const ROSTER = [
     id: "anker-solix-c800x",
     name: "Anker SOLIX C800X — Portable Power Station",
     short: "C800X",
-    price: 638,
-    price_display: "$638.00",
-    rating: "4.6 stars from 14 ratings",
-    rating_value: 4.6,
-    rating_count: 14,
-    stock: "in",
-    stock_display: "In stock",
+    price: 599.99,
+    price_display: "$599.99",
+    rating: "4.5 stars from 15 ratings",
+    rating_value: 4.5,
+    rating_count: 15,
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 768,
@@ -2726,7 +2750,7 @@ const ROSTER = [
     noise_dba: 0, // no engine — silent in operation; no dB figure published
     weight_lb: 23.1,
     specs: "768 Wh LiFePO4 battery · 1,200W continuous / 1,600W surge · 300W solar input · 23.1 lb · 10 outlets · retractable camping light · 58-minute recharge",
-    fit: "No fuel, no fumes, safe indoors — 1,200W in a 23.1 lb box at $638.00 (was $710.00), in stock, with a retractable camping light. Sold by Martin and Co US (marketplace, not Anker). Honest catches: $638.00 is now below Anker direct's larger C1000 Gen 2 at $699.99, but that station is bigger, and the listing's own copy names the C800 Plus inside C800X copy — see the review.",
+    fit: "No fuel, no fumes, safe indoors — 1,200W in a 23.1 lb box with a retractable camping light, listed at $599.99 (was-price now $708.88, still out of stock Dec 19, 2026) but OUT OF STOCK at Walmart as of Dec 18, 2026 (seller now Anker Solix Direct; it was $638.00 in stock from Martin and Co US). A lower price you cannot buy is not a deal, so it carries no buy button here. Honest catches if it returns: Anker direct's larger C1000 Gen 2 is $699.99, and the listing's own copy names the C800 Plus inside C800X copy — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4tIxSnD",
@@ -2849,8 +2873,8 @@ const ROSTER = [
     rating: "4.5 stars from 354 ratings",
     rating_value: 4.5,
     rating_count: 354,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 240, // listing says 240Wh (model "RIVER 2 240"); EcoFlow lists 256Wh
@@ -2861,7 +2885,7 @@ const ROSTER = [
     noise_dba: 0, // no engine — silent in operation; no dB figure published
     weight_lb: 7.7,
     specs: "240Wh LiFePO4 battery (listing; EcoFlow lists 256Wh) · 600W surge output · 1-hour fast recharge · 3,000 cycles · 7.7 lb",
-    fit: "No fuel, no fumes, safe indoors — a 240Wh LiFePO4 station at $189 with 600W of surge output and a 1-hour fast recharge. Small-load size — phones, a laptop, and lights; the listing does not state a continuous-watts figure, so the matcher does not rank it on continuous watts.",
+    fit: "No fuel, no fumes, safe indoors — a 240Wh LiFePO4 station listed at $189 but out of stock at Walmart as of Dec 19, 2026 (EcoFlow Technology Inc.), so it carries no buy button — EcoFlow now has no small station you can buy here, and its cheapest buyable model in the roster is the DELTA 3 Classical 1000 at $529.00. On paper: 600W of surge output and a 1-hour fast recharge. Small-load size — phones, a laptop, and lights; the listing does not state a continuous-watts figure, so the matcher does not rank it on continuous watts.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4jJkET2",
@@ -2979,8 +3003,8 @@ const ROSTER = [
     id: "champion-201223",
     name: "Champion 201223 — Tri-Fuel Generator",
     short: "201223",
-    price: 749,
-    price_display: "$749",
+    price: 845,
+    price_display: "$845",
     rating: "4.8 stars from 217 ratings",
     rating_value: 4.8,
     rating_count: 217,
@@ -2996,7 +3020,7 @@ const ROSTER = [
     noise_dba: null, // no operating-noise figure published on the listing,
     weight_lb: 135,
     specs: "5,000 peak / 4,000 running watts on gas · 4,500 / 3,600 on propane · 4,050 / 3,240 on natural gas · 25-ft NG hose included · CO Shield · electric + recoil start · 135 lb · 14 hr runtime",
-    fit: "The tri-fuel pick at $749, in stock as of Dec 17, 2026, sold by Champion Power Equipment, Inc. itself — back down from $845 a day earlier: 4,000 running watts on gas with propane and a 25-ft natural-gas hose as backups, CO Shield and electric start. The trade is weight and type: 135 lb and a conventional (non-inverter) unit.",
+    fit: "The tri-fuel pick at $845, in stock as of Dec 19, 2026, sold by SuperGen Products, LLC — Champion's own $749 offer is gone, the same pattern that emptied five other Champion listings that day, so judge it at $845 and not at the price the review was written around: 4,000 running watts on gas with propane and a 25-ft natural-gas hose as backups, CO Shield and electric start. The trade is weight and type: 135 lb and a conventional (non-inverter) unit.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4jMgf1z",
@@ -3087,7 +3111,7 @@ const ROSTER = [
     id: "cummins-onan-p9500df",
     name: "Cummins Onan P9500df — Dual-Fuel Generator",
     short: "P9500df",
-    price: 1272,
+    price: 1272.00,
     price_display: "$1,272.00",
     rating: "No ratings yet",
     rating_value: 0,
@@ -3104,7 +3128,7 @@ const ROSTER = [
     noise_dba: null,
     weight_lb: 202,
     specs: "9,500 peak / 7,500 running watts on gas · dual fuel (gas/propane) · 420cc · 6.6 gal tank · 16 hr runtime at 25% load on gas · remote start to 99 ft · 202 lb · 49-state (not CA)",
-    fit: "Cummins Onan dual-fuel at $1,272, in stock — 7,500 running watts on gas, remote start, 16-hour listed runtime. No buyer reviews yet, and it is open-frame despite the listing title saying inverter — see the review.",
+    fit: "Cummins Onan dual-fuel at $1,272.00, in stock as of Dec 19, 2026 (sold by Parts Via, back to its Dec 17, 2026 price after one day at $1,246.97) — 7,500 running watts on gas, remote start, 16-hour listed runtime. Still no buyer ratings at Walmart, which is the real risk at this price, and it is open-frame despite the listing title saying inverter — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49b9u4H",
@@ -3276,8 +3300,8 @@ const ROSTER = [
     id: "aivolt-8000w-dual-fuel-inverter",
     name: "AIVOLT 8000W — Dual-Fuel Inverter Generator",
     short: "AIVOLT 8000W",
-    price: 1499.99,
-    price_display: "$1,499.99",
+    price: 1299.99,
+    price_display: "$1,299.99",
     rating: "5.0 stars from 1 rating",
     rating_value: 5.0,
     rating_count: 1,
@@ -3293,7 +3317,7 @@ const ROSTER = [
     noise_dba: 62,
     weight_lb: 129,
     specs: "8,000 peak / 6,100 running watts on gas · 7,200 / 5,500 on propane · 322cc · 62 dBA claimed · Eco Mode · 129 lb",
-    fit: "Our verdict is now against this one at $1,499.99 (in stock as of Dec 17, 2026, up $400 from $1,099.99, was $1,599.99): 6,100 running watts on gas and 5,500 on propane no longer come at a discount, the spec conflicts on the listing are unresolved, and there is effectively no Walmart owner base (5.0 stars from 1 rating). It stays listed so you can see the comparison — see the review before considering it.",
+    fit: "The price came back down to $1,299.99 (in stock as of Dec 18, 2026, was $1,599.99; it spiked to $1,499.99 for a day), but our caution stands: that is still $200 above the $1,099.99 it carried on Dec 16, the spec conflicts on the listing are unresolved, and there is effectively no Walmart owner base (5.0 stars from 1 rating). 6,100 running watts on gas and 5,500 on propane are real numbers on paper; whether they are worth $1,299.99 from an unproven listing is the question the review walks through.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4AoVSOn",
@@ -3437,12 +3461,12 @@ const ROSTER = [
     name: "Champion 201281 — 7,500W Dual-Fuel Generator",
     short: "Champion 201281",
     price: 1099,
-    price_display: "$1,099.00",
-    rating: "4.8 stars from 97 ratings",
+    price_display: "Last $1,099.00 (Dec 18, 2026) — no price shown now",
+    rating: "4.8 stars from 98 ratings",
     rating_value: 4.8,
-    rating_count: 97,
-    stock: "in",
-    stock_display: "In stock",
+    rating_count: 98,
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel",
     type: "open-frame",
     gas_peak_w: 9375,
@@ -3453,7 +3477,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 205,
     specs: "9,375 peak / 7,500 running watts on gas · dual fuel (propane watts not in verified specs) · CO Shield · electric start · 74 dB · 205 lb · not CARB",
-    fit: "Dual-fuel home backup at $1,099, in stock — 7,500 running watts on gas, CO Shield and electric start, 4.8 stars from 97 ratings. Propane output watts were not in the verified specs — see the review.",
+    fit: "Dual-fuel home backup, out of stock at Walmart as of Dec 19, 2026 with no price shown (last $1,099 on Dec 18, 2026) — 7,500 running watts on gas, CO Shield and electric start, 4.8 stars from 98 ratings. The buyable whole-home picks today are the WGen9500DF and the Pulsar GD10KBN, both $999. Propane output watts were not in the verified specs — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4gq3FnF",
@@ -3518,12 +3542,12 @@ const ROSTER = [
     name: "Champion 201506 — 8,000W Wireless Remote Start Generator",
     short: "Champion 201506",
     price: 999,
-    price_display: "$999.00",
-    rating: "4.9 stars from 82 ratings",
+    price_display: "Last $999.00 (Dec 18, 2026) — no price shown now",
+    rating: "4.9 stars from 83 ratings",
     rating_value: 4.9,
-    rating_count: 82,
-    stock: "in",
-    stock_display: "In stock",
+    rating_count: 83,
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "gas",
     type: "open-frame",
     gas_peak_w: 10000,
@@ -3534,7 +3558,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 203.9,
     specs: "10,000 peak / 8,000 running watts, gasoline-only · wireless remote start to 80 ft · CO Shield · 74 dB · 203.9 lb · not CARB",
-    fit: "Wireless remote start at $999, in stock — start it from up to 80 feet away, 8,000 running watts, 4.9 stars from 82 ratings. Gasoline-only and not CARB — see the review.",
+    fit: "Wireless remote start, out of stock at Walmart as of Dec 19, 2026 with no price shown (last $999 on Dec 18, 2026) — on paper you start it from up to 80 feet away, 8,000 running watts, 4.9 stars from 83 ratings. Gasoline-only and not CARB — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4CVcq2Z",
@@ -3668,7 +3692,7 @@ const ROSTER = [
     noise_dba: 53,
     weight_lb: null,
     specs: "2,500 starting / 1,850 running watts on gas \u00b7 1,665 running watts on propane \u00b7 53 dBA at 23 ft \u00b7 CO Shield \u00b7 recoil EZ Start \u00b7 parallel-ready",
-    fit: "Quiet dual-fuel inverter at $684.26, in stock as of Dec 17, 2026, sold by The Factory Depot (shipping not verified) \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
+    fit: "Quiet dual-fuel inverter at $684.26, in stock as of Dec 19, 2026, sold by The Factory Depot (shipping not verified). The seller and price rotate almost daily on this listing — it was $736.06 on Dec 18, 2026 and $684.26 on Dec 17, 2026 — so re-check before you buy \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3XBagW8",
@@ -3841,12 +3865,12 @@ const ROSTER = [
     name: "Champion 201438 — Tri-Fuel Generator",
     short: "Champion 201438",
     price: 1399,
-    price_display: "$1,399.00",
+    price_display: "Last $1,399.00 (Dec 18, 2026) — no price shown now",
     rating: "4.9 stars from 115 ratings",
     rating_value: 4.9,
     rating_count: 115,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel", // verified TRI-FUEL (gas/propane/natural gas) — matcher has no tri-fuel bucket; specs + fit carry the third fuel
     type: "open-frame",
     gas_peak_w: 12500,
@@ -3857,7 +3881,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 231,
     specs: "Maker-rated 10,000 running / 12,500 starting watts on gasoline, 9,000 / 11,250 on propane, 8,000 / 10,000 on natural gas, tri-fuel open frame · 500cc · electric start · CO Shield · 74 dBA at 23 ft · 231 lb · not an inverter · natural gas needs a dedicated line sized by a certified plumber",
-    fit: "Tri-fuel home backup at $1,399, in stock — 10,000 running watts on gasoline, 9,000 on propane, 8,000 on natural gas, 4.9 stars from 115 ratings. Open frame and loud at 74 dBA, and natural gas needs a plumber-sized dedicated line that is not in the price — see the review.",
+    fit: "Tri-fuel home backup, out of stock at Walmart as of Dec 19, 2026 with no price shown (last $1,399 on Dec 18, 2026, two days after we published it) — on paper 10,000 running watts on gasoline, 9,000 on propane, 8,000 on natural gas, 4.9 stars from 115 ratings. Nobody can buy it today, so it carries no buy button; the gasoline-only Champion 201494 at $1,130 and the dual-fuel WGen9500DF at $999 are the buyable big units. Open frame and loud at 74 dBA, and natural gas needs a plumber-sized dedicated line that is not in the price — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4gBGmr6",
@@ -3884,7 +3908,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 203,
     specs: "11,500 starting / 9,200 running watts, gasoline only, open frame · 459cc · electric start with Cold Start · CO Shield · 74 dB · 203 lb · 3-year limited warranty · outlet panel not manual-confirmed",
-    fit: "Proven gasoline-only home backup at $1,130, in stock — 9,200 running watts and 4.8 stars from 341 ratings. The honest catch: $269 more buys the tri-fuel Champion 201438, and stored gasoline needs treatment and rotation — see the review.",
+    fit: "Proven gasoline-only home backup at $1,130, in stock — 9,200 running watts and 4.8 stars from 341 ratings. The honest catch used to be that $269 more bought the tri-fuel Champion 201438, but that listing went out of stock on Dec 19, 2026 with no price shown, so this is the buyable big Champion today. Stored gasoline still needs treatment and rotation — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4ATJHdx",
@@ -3916,6 +3940,32 @@ const ROSTER = [
     video: null,
     link: "https://walmrt.us/4jHDyLf",
     review_url: "/reviews/efurden-5800w-inverter-generator/",
+  },  {
+    id: "efurden-4200w-inverter-generator",
+    name: "Efurden EDOG12-MM 4200W — Inverter Generator",
+    short: "Efurden 4200W",
+    price: 369.99,
+    price_display: "$369.99",
+    rating: "4.6 stars from 118 ratings",
+    rating_value: 4.6,
+    rating_count: 118,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 4200,
+    gas_running_w: 3200,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "5 hrs claimed; load unstated",
+    noise_dba: 60,
+    weight_lb: 45,
+    specs: "3,200 running / 4,200 peak watts per the title and description (spec table says 3,300/4,300 — roster uses the lower figures), gasoline inverter · 60 dB at 23 ft maker claim · pull cord only · 45 lb · 2x120V + USB + USB-C · no CO shutdown listed · no warranty field on this listing",
+    fit: "Cheap in-stock inverter at $369.99 while the Champion shelf is empty — plan on 3,200 running watts, because the listing conflicts with itself (title 4,200/3,200, spec table 4,300/3,300) and we roster the lower pair. 4.6 stars from 118 ratings, 45 lb, pull start, 5-hour runtime claim with the load unstated, and no CO shutdown listed, so run it well away from the house — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/49CnaFY",
+    review_url: "/reviews/efurden-4200w-inverter-generator/",
   },
 ];
 
@@ -4075,7 +4125,8 @@ function matchNeeds(needs) {
     } else {
       // Nothing in the (fuel-filtered) pool can run it. Say so plainly and
       // show the strongest option as the honest "closest" pick.
-      const strongest = pool.slice().sort((a, b) => effectiveWatts(b) - effectiveWatts(a))[0] || null;
+      const buyablePool = pool.filter((m) => m.stock === "in" || m.alt_link);
+      const strongest = (buyablePool.length ? buyablePool : pool).slice().sort((a, b) => effectiveWatts(b) - effectiveWatts(a))[0] || null;
       return {
         picks: strongest ? [buildPick(strongest, needs, 0, true)] : [],
         no_exact_fit: true,
@@ -4120,7 +4171,12 @@ function matchNeeds(needs) {
     score += Math.min(m.rating_value, 5); // tiny tiebreak on rating
     return { m, score };
   });
-  scored.sort((a, b) => b.score - a.score);
+  // Dec 19, 2026: buyable first, always. Five Champion listings emptied in
+  // one day, and a score bonus alone could still crown an out-of-stock
+  // unit "best match" in a narrow pool. Out-of-stock units can still appear
+  // below the pick for comparison, with no buy button.
+  const buyable = (m) => (m.stock === "in" || m.alt_link ? 1 : 0);
+  scored.sort((a, b) => buyable(b.m) - buyable(a.m) || b.score - a.score);
 
   const picks = scored.slice(0, 3).map((s, i) => buildPick(s.m, needs, i, false));
 
@@ -4186,8 +4242,8 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 17, 2026)" : "In stock on Walmart (checked Dec 17, 2026)");
-  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 17, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 19, 2026)" : "In stock on Walmart (checked Dec 19, 2026)");
+  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 19, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -4262,7 +4318,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 5, 2026",
+      checked: "Dec 19, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );
