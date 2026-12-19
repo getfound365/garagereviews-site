@@ -30,8 +30,8 @@
       + "<p>" + badge + "</p>"
       + "<p><strong>" + esc(p.price) + "</strong> &middot; " + esc(p.rating) + "</p>"
       + '<p class="meta">' + (p.in_stock
-          ? esc(p.stock) + " — checked Dec 17, 2026"
-          : '<span class="oos">Out of stock</span> — checked Dec 17, 2026') + "</p>"
+          ? esc(p.stock) + " — checked Dec 19, 2026"
+          : '<span class="oos">Out of stock</span> — checked Dec 19, 2026') + "</p>"
       + "<p>" + esc(p.specs) + ".</p>"
       + "<p>" + esc(p.fit) + "</p>"
       + '<ul class="matcher-reasons">'
@@ -40,7 +40,7 @@
     if (!p.in_stock && !p.alt_link) {
       html += '<p class="meta">No buy button — out of stock right now. Check the review for the latest stock check.</p>';
     } else if (p.link && p.in_stock) {
-      html += '<p><a class="btn" href="' + esc(p.link) + '">Shop the ' + esc(p.short) + ' — <span class="price">' + esc(p.price) + '</span><small>Prices checked Dec 17, 2026 and can change</small></a></p>';
+      html += '<p><a class="btn" href="' + esc(p.link) + '">Shop the ' + esc(p.short) + ' — <span class="price">' + esc(p.price) + '</span><small>Prices checked Dec 19, 2026 and can change</small></a></p>';
     }
     if (p.alt_link) {
       html += '<p><a class="btn secondary" href="' + esc(p.alt_link) + '">Same ' + esc(p.short) + ' on eBay — <span class="price">' + esc(p.alt_price) + '</span><small>' + esc(p.alt_stock) + ' — eBay price checked live on the review page</small></a></p>';
