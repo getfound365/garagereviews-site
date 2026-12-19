@@ -1,6 +1,8 @@
 // Site search for garagereviews.us — shared by the homepage and all review pages.
 // Client-side product index built from the review pages' own JSON-LD
-// (names, categories, verified prices as of Nov 19–28, 2026). No prices are
+// (names, categories, verified prices; the index itself is from Nov 19–28,
+// 2026 and changed prices are patched in place by the deal watcher, most
+// recently Dec 19, 2026 — an out-of-stock unit shows no price at all). No prices are
 // invented: a product with no verified price shows no price at all.
 // As you type, a dropdown lists matching products — name (brand + model
 // first), category, and price. Click a row (or arrow keys + Enter) to open
@@ -14,7 +16,7 @@
     { name: "Westinghouse iGen4000DFc", url: "/reviews/westinghouse-igen4000dfc/", cat: "Generators", price: "$799" },
     { name: "Westinghouse WGen3600c", url: "/reviews/westinghouse-wgen3600c/", cat: "Generators", price: "$399" },
     { name: "Westinghouse iGen2500", url: "/reviews/westinghouse-igen2500/", cat: "Generators", price: "$450" },
-    { name: "Pulsar G12KBN", url: "/reviews/pulsar-g12kbn/", cat: "Generators", price: "$999.99" },
+    { name: "Pulsar G12KBN", url: "/reviews/pulsar-g12kbn/", cat: "Generators", price: "Out of stock" },
     { name: "Pulsar G1200SG", url: "/reviews/pulsar-g1200sg/", cat: "Generators", price: "$179" },
     { name: "EcoFlow DELTA 3 Classical 1000", url: "/reviews/ecoflow-delta-3-classical-1000/", cat: "Generators", price: "$529.00" },
     { name: "Jackery Explorer 1000 v2", url: "/reviews/jackery-explorer-1000-v2/", cat: "Generators", price: "$589" },
@@ -22,7 +24,7 @@
     { name: "Aceup Energy AI4000S", url: "/reviews/aceup-energy-ai4000s/", cat: "Generators", price: "$378.88" },
     { name: "WEN 4750W Generator 56475", url: "/reviews/wen-4750w-56475/", cat: "Generators", price: "$525" },
     { name: "WEN DF472", url: "/reviews/wen-df472/", cat: "Generators", price: "$499.52" },
-    { name: "Reliance Controls 310CRK", url: "/reviews/reliance-controls-310crk/", cat: "Tools", price: "$491.71" },
+    { name: "Reliance Controls 310CRK", url: "/reviews/reliance-controls-310crk/", cat: "Tools", price: "$479.00" },
     { name: "HART 52-Inch 6-Drawer Tool Chest", url: "/reviews/hart-52-tool-chest/", cat: "Tools", price: "$448.81" },
     { name: "HART 72-Inch 15-Drawer Mobile Workbench", url: "/reviews/hart-72-tool-chest/", cat: "Tools", price: "$1,498" },
     { name: "WORKPRO 48\" x 20\" Garage Workbench", url: "/reviews/workpro-48-workbench/", cat: "Workbenches", price: "$112.99" },
@@ -50,7 +52,7 @@
     { name: "Efurden 4400W Inverter Generator", url: "/reviews/efurden-4400w-inverter-generator/", cat: "Generators", price: "$269.99" },
     { name: "PowerSmart 4300W Inverter Generator DB5041", url: "/reviews/powersmart-4300w-inverter-generator/", cat: "Generators", price: "$279.99" },
     { name: "Efurden 2500W Inverter Generator", url: "/reviews/efurden-2500w-inverter-generator/", cat: "Generators", price: "$299.59" },
-    { name: "Aceup Energy 4000W Dual Fuel Inverter Generator", url: "/reviews/aceup-energy-4000w-dual-fuel-inverter/", cat: "Generators", price: "$415.99" },
+    { name: "Aceup Energy 4000W Dual Fuel Inverter Generator", url: "/reviews/aceup-energy-4000w-dual-fuel-inverter/", cat: "Generators", price: "Out of stock" },
     { name: "Milwaukee M18 FUEL 2-Tool Combo Kit 3697-22", url: "/reviews/milwaukee-m18-3697-22/", cat: "Tools", price: "$329.70" },
     { name: "EASYHAWK 3-Person Infrared Sauna", url: "/reviews/easyhawk-3-person-sauna/", cat: "Saunas", price: "$1,584" },
     { name: "Stealth Cam Fusion Max 2.0", url: "/reviews/stealth-cam-fusion-max-2-0/", cat: "Hunting", price: "$71.99" },
@@ -58,7 +60,7 @@
     { name: "Konner & Sohnen KS 6000iES CO", url: "/reviews/konner-sohnen-ks-6000ies-co/", cat: "Generators", price: "$849" },
     { name: "Westinghouse iGen5000c", url: "/reviews/westinghouse-igen5000c/", cat: "Generators", price: "$899" },
     { name: "Pulsar PGX5250BiXCO", url: "/reviews/pulsar-pgx5250bixco/", cat: "Generators", price: "$469" },
-    { name: "Champion 5500W Dual Fuel RV Ready (201254)", url: "/reviews/champion-5500w-dual-fuel-rv-ready-201254/", cat: "Generators", price: "$799" },
+    { name: "Champion 5500W Dual Fuel RV Ready (201254)", url: "/reviews/champion-5500w-dual-fuel-rv-ready-201254/", cat: "Generators", price: "Out of stock" },
     { name: "DuroMax XP12000EH", url: "/reviews/duromax-xp12000eh/", cat: "Generators", price: "$1,298.90" },
     { name: "VTOMAN FlashSpeed 2400", url: "/reviews/vtoman-flashspeed-2400/", cat: "Power Stations", price: "$699.99" },
     { name: "Efurden 5000W Inverter Generator", url: "/reviews/efurden-5000w-inverter-generator/", cat: "Generators", price: "$469.99" },
