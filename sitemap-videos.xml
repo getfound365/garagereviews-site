@@ -956,4 +956,24 @@
       <video:publication_date>2026-12-17T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://garagereviews.us/videos/plunge-chill-xxl-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VQq02IBishM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Plunge Chill XXL Chiller with Tub — 39°F Claimed, One Catch?</video:title>
+      <video:description>Full video review of the Plunge Chill XXL chiller with tub: 600W compressor chiller claimed to reach 39°F, a 120-gallon label against roughly 74 gallons at a realistic fill, the maker&#x27;s own cooling caveats, and who should skip it.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/VQq02IBishM</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/plunge-chill-xxl-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/2dCsEhMZlBQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Plunge Chill XXL — 39°F Claimed, One Catch?</video:title>
+      <video:description>Short: the Plunge Chill XXL chiller with tub — ice-free cold plunging without the premium-tub price, and the one catch in the fine print.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/2dCsEhMZlBQ</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>

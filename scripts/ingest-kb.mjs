@@ -296,6 +296,7 @@ const PAGES = [
   { file: 'best-cold-plunge-tub/index.html', url: 'https://garagereviews.us/best-cold-plunge-tub/', title: 'Best Cold Plunge Tub' },
   { file: 'compare/cold-plunges/index.html', url: 'https://garagereviews.us/compare/cold-plunges/', title: 'Compare Cold Plunges' },
   { file: 'videos/champion-201438-review/index.html', url: 'https://garagereviews.us/videos/champion-201438-review/', title: 'Champion 201438 Video Review' },
+  { file: 'videos/plunge-chill-xxl-review/index.html', url: 'https://garagereviews.us/videos/plunge-chill-xxl-review/', title: 'Plunge Chill XXL Video Review' },
   { file: 'reviews/as-coldplunge-148-gallon-external-pump-kit/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-148-gallon-external-pump-kit/', title: 'AS ColdPlunge 148-Gallon External-Pump Kit Review' },
   { file: 'reviews/sharper-image-1017908-cold-plunge/index.html', url: 'https://garagereviews.us/reviews/sharper-image-1017908-cold-plunge/', title: 'Sharper Image Ice Bath 1017908 Review' },
   { file: 'reviews/as-coldplunge-216-gallon-tub/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-216-gallon-tub/', title: 'AS ColdPlunge 216-Gallon Tub Review' },
