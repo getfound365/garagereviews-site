@@ -976,4 +976,24 @@
       <video:publication_date>2026-12-19T00:00:00-06:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://garagereviews.us/videos/westinghouse-wgen10500tfc-review/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kIEUG6a3518/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Westinghouse WGen10500TFc — 13,500W? Not on Natural Gas</video:title>
+      <video:description>Full video review of the Westinghouse WGen10500TFc tri-fuel generator: why 8,500 running watts on natural gas is the sizing number, THD at or under 23%, the 50A transfer-switch hookup and its hidden costs, and who should buy the dual-fuel sibling instead.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/kIEUG6a3518</video:player_loc>
+      <video:publication_date>2026-12-20T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://garagereviews.us/videos/westinghouse-wgen10500tfc-short/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/LlPw8-sUT-Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Westinghouse WGen10500TFc — 13,500W? Not on Natural Gas</video:title>
+      <video:description>Short: the Westinghouse WGen10500TFc — 13,500 surge watts on gasoline, but 8,500 running watts on natural gas, and that&#x27;s the number to size against.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/LlPw8-sUT-Q</video:player_loc>
+      <video:publication_date>2026-12-20T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
