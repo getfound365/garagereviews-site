@@ -300,8 +300,47 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // stands, so it stays out of this roster. Ranking now puts buyable units
 // first outright. Prices/stock as of Dec 19, 2026.
 
+// Dec 20, 2026: deal-watcher — Jackery Explorer 2000 v2 + 12V Cable
+// Bundle OUT OF STOCK at $999.00 (was $1,199.00, JACKERY); stock "out" AND
+// its tracked buy link removed (link: null), so nothing here can present
+// it as buyable even if a renderer changes. GP3300i $933.90; Champion
+// 201323 $684.92 (The Factory Depot); G12KBN seller Skytech, still out at
+// $999.99 (the $999 GD10KBN is its own tracked product, unchanged).
+// Jackery Explorer 1000 v2 stays PREORDER — the connector says in stock,
+// the baseline says it releases Jan 4, 2027, and we do not flip it from
+// connector stock alone. Prices/stock as of Dec 20, 2026.
+// Dec 20, 2026: deal-watcher — Jackery Explorer 2000 v2 + 12V Cable
+// Bundle OUT OF STOCK at $999.00 (was $1,199.00, JACKERY); stock "out" AND
+// its tracked buy link removed (link: null), so nothing here can present
+// it as buyable even if a renderer changes. GP3300i $933.90; Champion
+// 201323 $684.92 (The Factory Depot); G12KBN seller Skytech, still out at
+// $999.99 (the $999 GD10KBN is its own tracked product, unchanged).
+// Jackery Explorer 1000 v2 stays PREORDER — the connector says in stock,
+// the baseline says it releases Jan 4, 2027, and we do not flip it from
+// connector stock alone. Prices/stock as of Dec 20, 2026.
+// Dec 20, 2026: deal-watcher — Jackery Explorer 2000 v2 + 12V Cable
+// Bundle OUT OF STOCK at $999.00 (was $1,199.00, JACKERY); stock "out" AND
+// its tracked buy link removed (link: null), so nothing here can present
+// it as buyable even if a renderer changes. GP3300i $933.90; Champion
+// 201323 $684.92 (The Factory Depot); G12KBN seller Skytech, still out at
+// $999.99 (the $999 GD10KBN is its own tracked product, unchanged).
+// Jackery Explorer 1000 v2 stays PREORDER — the connector says in stock,
+// the baseline says it releases Jan 4, 2027, and we do not flip it from
+// connector stock alone. Prices/stock as of Dec 20, 2026.
 // Dec 19, 2026: +1 model (efurden-4200w-inverter-generator) at the LOWER 3,200 running / 4,200 peak figures, because the listing conflicts with itself. Gewna 3450W dual-fuel HELD OUT: its 2,450 continuous watts have no fuel split anywhere opened, so there is no honest gas_running_w to filter on and the dual-fuel filter would recommend it for propane at an invented output; no CO shutdown, manual or written warranty either. Mr. Heater F299820 also out (heater).
 // Roster now 136 models.
+// Dec 20, 2026 (Batch 33): +4 models (wgen10500tfc, wgen10500dfc,
+// sportsman-gen4000tri, pulsar-gx230n). Tri-fuels sit in dual-fuel (no
+// tri-fuel bucket; precedent) with the natural-gas figure leading the fit
+// copy — TFc is 8,500W on NG, so a 9,500W job only fits it on gasoline.
+// Sportsman propane/NG watts are derating arithmetic, not printed, so its
+// propane fields are null; noise null (0%-load figure), 120V-only stated.
+// GX230N rostered as a caution at the lower runtime figure — watts are
+// consistent across listings, but no maker page exists, so warranty, CO
+// sensor and start type are unverified in the copy, never invented.
+// Champion 201193 is a transfer switch, not a generator (outage plan
+// only); snow, heaters and the trail cam are KB + deal watcher only.
+// Roster now 140 models.
 
 const ROSTER = [
   {
@@ -490,7 +529,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209, // compare table: 209–214 lb, sources disagree
     specs: "12,000 peak / 9,500 running watts on gas · 10,800 peak / 8,550 running on propane · 50-amp outlet · 74 dB · 209–214 lb",
-    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet, listed at $999.99 but still out of stock at Walmart as of Dec 19, 2026 (seller ChiChat today — it flips daily; no was-price shown now). The 10,500W GD10KBN variant came back in stock at $999 the same day, if inverter output matters more than the last 1,500 running watts. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
+    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet, listed at $999.99 but still out of stock at Walmart as of Dec 20, 2026 (seller Skytech today — it flips daily; no was-price shown now). Its 10,500W GD10KBN sibling is in stock at $999, if inverter output matters more than the last 1,500 running watts. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kpDiRS",
@@ -1465,7 +1504,7 @@ const ROSTER = [
     fit: "$799 and in stock as of Dec 19, 2026 — the Champion 6500W it used to undercut by $200 went out of stock that day with no price shown, so this is now the buyable 5,000W-plus RV inverter, with dual fuel and a key-fob remote start. 5,400 running watts on gas, 4,600 on propane, with CO detection and auto shutoff and a 14-50R outlet. Other sellers on the same listing start at $919.97.",
     status: "coming",
     video: null,
-    link: "https://www.walmart.com/ip/17033002957",
+    link: "https://walmrt.us/4fJT0UJ",
     review_url: "/reviews/pulsar-pgx60bisrco/",
   },
   {
@@ -2245,7 +2284,7 @@ const ROSTER = [
     noise_dba: 68, // listing figure — third-party sources cite 67 dBA
     weight_lb: 70,
     specs: "4,000 surge / 3,500 running watts · 212cc · 7 hours at 50% load · 68 dB per the listing (third-party sources cite 67 dBA) · 70 lb · CO Watchdog · TT-30R RV outlet",
-    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $933.96 (Dec 19, 2026).",
+    fit: "OUT OF STOCK at Walmart as of Dec 1, 2026 — and a thin base at 4.5 stars from 2 ratings. The in-stock Generac GP3300i is the closest buyable pick at $933.90 (Dec 20, 2026).",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/WEN-RV-Ready-4000-Watt-Open-Frame-Inverter-Generator-with-CO-Watchdog-GN400iX/506908692",
@@ -2255,8 +2294,8 @@ const ROSTER = [
     id: "generac-gp3300i",
     name: "Generac GP3300i — Portable Inverter Generator",
     short: "GP3300i",
-    price: 933.96,
-    price_display: "$933.96",
+    price: 933.90,
+    price_display: "$933.90",
     rating: "4.3 stars from 396 ratings",
     rating_value: 4.3,
     rating_count: 396,
@@ -2272,7 +2311,7 @@ const ROSTER = [
     noise_dba: null, // no published noise figure on the listing — never invent one
     weight_lb: 59.5,
     specs: "3,300 surge / 2,500 running watts with PowerRush · 149cc · 4.5 hours at 50% load / 7 hours at 25% load · 59.5 lb · COsense · TruePower under 3% THD",
-    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $933.96, in stock as of Dec 19, 2026, sold by Supply the Home. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
+    fit: "PowerRush gives 2,500 running watts from a 3,300W surge at $933.90, in stock as of Dec 20, 2026, sold by Supply the Home — six cents cheaper than yesterday, which changes nothing about the pick. No published noise figure — the one gap on an otherwise deep review base of 396 ratings.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/Generac-7153-GP3300i-3-300-Watt-Gas-Powered-Portable-Inverter-Generator/11372569832",
@@ -2391,12 +2430,12 @@ const ROSTER = [
     name: "Jackery Explorer 2000 v2 + 12V Cable Bundle — Portable Power Station",
     short: "Explorer 2000 v2 12V Bundle",
     price: 999,
-    price_display: "$999.00",
+    price_display: "$999.00 (listed price only — out of stock at Walmart as of Dec 20, 2026)",
     rating: "4.8 stars from 225 ratings",
     rating_value: 4.8,
     rating_count: 225,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042, // Jackery maker figure; bundle title lists 2,036Wh — rounding difference
@@ -2407,10 +2446,10 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-    fit: "The $999 bundle — the same 2,042Wh / 2,200W station as the $879 solar-bundle page, with a 12V car-charging cable instead of a panel. In stock at Walmart as of Dec 8, 2026 — released Dec 5, sold out Dec 6, back in stock Dec 8. 4.8 stars from 225 ratings.",
+    fit: "Out of stock at Walmart as of Dec 20, 2026 at a listed $999.00 (was $1,199.00, JACKERY), so it carries no buy button here and the matcher will not rank it as buyable. On paper it is the same 2,042Wh / 2,200W station as the $879 solar-bundle page, with a 12V car-charging cable instead of a panel, at 4.8 stars from 225 ratings. It sold out once before — released Dec 5, gone Dec 6, back Dec 8 — so this listing does return. Until it does, Jackery has no 2,000 Wh-class station you can buy in this roster.",
     status: "coming",
     video: null,
-    link: "https://walmrt.us/4jixJUp",
+    link: null, // Dec 20, 2026: out of stock — tracked buy link removed, not merely hidden
     review_url: "/reviews/jackery-explorer-2000-v2-12v-cable-bundle/",
   },
   {
@@ -3675,8 +3714,8 @@ const ROSTER = [
     id: "champion-2500w-dual-fuel-inverter",
     name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
     short: "Champion 201323",
-    price: 684.26,
-    price_display: "$684.26",
+    price: 684.92,
+    price_display: "$684.92",
     rating: "4.7 stars from 173 ratings",
     rating_value: 4.7,
     rating_count: 173,
@@ -3692,7 +3731,7 @@ const ROSTER = [
     noise_dba: 53,
     weight_lb: null,
     specs: "2,500 starting / 1,850 running watts on gas \u00b7 1,665 running watts on propane \u00b7 53 dBA at 23 ft \u00b7 CO Shield \u00b7 recoil EZ Start \u00b7 parallel-ready",
-    fit: "Quiet dual-fuel inverter at $684.26, in stock as of Dec 19, 2026, sold by The Factory Depot (shipping not verified). The seller and price rotate almost daily on this listing — it was $736.06 on Dec 18, 2026 and $684.26 on Dec 17, 2026 — so re-check before you buy \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
+    fit: "Quiet dual-fuel inverter at $684.92, in stock as of Dec 20, 2026, sold by The Factory Depot (shipping not verified). The seller and price rotate almost daily on this listing — it was $736.06 on Dec 18, 2026 and $684.26 on Dec 17 and Dec 19 — so re-check before you buy \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3XBagW8",
@@ -3967,7 +4006,116 @@ const ROSTER = [
     link: "https://walmrt.us/49CnaFY",
     review_url: "/reviews/efurden-4200w-inverter-generator/",
   },
+  {
+    id: "westinghouse-wgen10500tfc",
+    name: "Westinghouse WGen10500TFc — Tri-Fuel Generator",
+    short: "WGen10500TFc",
+    price: 1249,
+    price_display: "$1,249.00",
+    rating: "4.8 stars from 49,102 ratings (variant-family pool)",
+    rating_value: 4.8,
+    rating_count: 49102,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 13500,
+    gas_running_w: 10500,
+    propane_peak_w: 12500,
+    propane_running_w: 9500,
+    runtime_h: "9.5 hrs at 50% on gasoline (19 hrs at 25%); 7 hrs at 50% on propane",
+    noise_dba: 74,
+    weight_lb: 230,
+    specs: "Maker-rated 10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, 8,500 / 10,000 on natural gas, tri-fuel open frame · 500cc · 9.5 gal · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB",
+    fit: "In-stock tri-fuel whole-home at $1,249 — but size it to the fuel you'll actually burn: 8,500 running watts on natural gas, not the 13,500 headline, so a job that needs 9,500W only fits on gasoline. THD at or under 23% means open-frame power, not inverter-clean, and the 49,102 ratings are the variant-family pool, not this model alone. Sold by Westinghouse Outdoor Power — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/3WbpTmH",
+    review_url: "/reviews/westinghouse-wgen10500tfc/",
+  },
+  {
+    id: "westinghouse-wgen10500dfc",
+    name: "Westinghouse WGen10500DFc — Dual Fuel Generator",
+    short: "WGen10500DFc",
+    price: 1099,
+    price_display: "$1,099.00",
+    rating: "4.9 stars from 7,725 ratings",
+    rating_value: 4.9,
+    rating_count: 7725,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 13500,
+    gas_running_w: 10500,
+    propane_peak_w: 12500,
+    propane_running_w: 9500,
+    runtime_h: null,
+    noise_dba: 74,
+    weight_lb: 230,
+    specs: "10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, dual fuel open frame · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB · no natural gas mode",
+    fit: "$150 under the tri-fuel TFc for the same gasoline watts, in stock at $1,099. Gasoline or propane, full stop — Walmart's copy claims natural gas and Westinghouse's own page says otherwise, so don't buy this one for a gas meter. Open-frame THD at or under 23%, 4.9 stars from 7,725 ratings — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4kqWnm8",
+    review_url: "/reviews/westinghouse-wgen10500dfc/",
+  },
+  {
+    id: "sportsman-gen4000tri",
+    name: "Sportsman GEN4000TRI — Tri-Fuel Generator",
+    short: "Sportsman GEN4000TRI",
+    price: 482.82,
+    price_display: "$482.82 + $38.99 shipping shown",
+    rating: "4.05 stars from 19 ratings",
+    rating_value: 4.05,
+    rating_count: 19,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 4000,
+    gas_running_w: 3500,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "10 hrs gasoline / 12 hrs propane at 50%, claimed",
+    noise_dba: null,
+    weight_lb: null,
+    specs: "3,500 running / 4,000 surge watts on gasoline (Buffalo Tools); propane ~3,150W and natural gas ~2,800W by the maker's derating — arithmetic, not printed, so no propane field here · 212cc · 3.6 gal · recoil · 120V only, no 240V · noise under 69 dB at 0% load only · not CARB · 1-year warranty",
+    fit: "The cheapest tri-fuel we track, and the 120V-only output matters more than the fuel badge: extension cords to individual loads, never a transfer switch, well pump or anything 240V. Walmart's $482.82 plus $38.99 shipping shown also isn't the best price — Tractor Supply had it at $429.99 on Dec 20, 2026, so check there first. Recoil start, 1-year warranty — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4li3Epl",
+    review_url: "/reviews/sportsman-gen4000tri/",
+  },
+  {
+    id: "pulsar-gx230n",
+    name: "Pulsar GX230N — Inverter Generator",
+    short: "Pulsar GX230N",
+    price: 319,
+    price_display: "$319.00",
+    rating: "4.4 stars from 322 ratings (pools disagree)",
+    rating_value: 4.4,
+    rating_count: 322,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "inverter",
+    gas_peak_w: 2300,
+    gas_running_w: 1800,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "6.5 hrs on 0.95 gal (lower of two listing figures)",
+    noise_dba: 63,
+    weight_lb: 40,
+    specs: "1,800 running / 2,300 peak watts, gasoline inverter · 80cc · 63 dB claimed · parallel capable · 40 lb · no manufacturer spec page — warranty, CO sensor and start type unverified",
+    fit: "Cheap quiet-ish inverter at $319, rostered as a caution: the watts are consistent across listings (1,800 running) and we use the lower runtime figure, but Pulsar publishes no spec page, so the warranty (retailers claim 1, 2 and 3 years), any CO sensor and the start type stay unverified. Assume no CO shutdown and run it well away from the house — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4lnRlYy",
+    review_url: "/reviews/pulsar-gx230n/",
+  },
 ];
+
 
 // Effective running watts for a needs check: gas running watts for fuel
 // generators, continuous watts for the power station.
@@ -4242,8 +4390,8 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 19, 2026)" : "In stock on Walmart (checked Dec 19, 2026)");
-  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 19, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 20, 2026)" : "In stock on Walmart (checked Dec 20, 2026)");
+  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 20, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -4318,7 +4466,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 19, 2026",
+      checked: "Dec 20, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );

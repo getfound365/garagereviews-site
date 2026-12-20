@@ -195,6 +195,14 @@
   // misstate a 50A switch as safely connecting. Heat Hog 9K and ProCom
   // 18K also held out (Dec 16 precedent; heater renderer hardcodes
   // 30,000 BTU / 1,000 sq ft). All three are KB + deal watcher only.
+  // Dec 20, 2026 (Batch 33): +5 models (wgen10500tfc, wgen10500dfc,
+  // sportsman-gen4000tri, pulsar-gx230n, champion-201193-transfer-switch).
+  // Champion is type transfer-switch (10 circuits, matching the generic
+  // renderer; Reliance precedent) and lives here only. TFc specs lead with
+  // 8,500W on natural gas; Sportsman propane fields null (derating
+  // arithmetic only); GX230N caution copy in specs. Heaters held out
+  // (heater renderer hardcodes 30,000 BTU blue flame — Sengoku is kerosene,
+  // Pleasant Hearth is a stove).
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
@@ -224,6 +232,30 @@
   // Supply Inc, shipping not verified); G12KBN/GD10KBN sellers flipped
   // back to ChiChat/Skytech (both still out of stock; no seller field
   // in this roster). Prices/stock as of Dec 15, 2026.
+  // Dec 20, 2026: deal-watcher — Jackery Explorer 2000 v2 + 12V Cable
+  // Bundle OUT OF STOCK $999.00 (was $1,199.00); inStock false AND
+  // link: null (the renderer already hides the button for a plain
+  // out-of-stock unit, and now also falls back to the review URL rather
+  // than writing a null href). GP3300i $933.90, Champion 201323 $684.92,
+  // Reliance 510C seller DuroMax Power (still out at $529), G12KBN seller
+  // Skytech (no seller field here; still out, GD10KBN unchanged at $999).
+  // Jackery Explorer 1000 v2 stays preorder. Prices/stock as of Dec 20, 2026.
+  // Dec 20, 2026: deal-watcher — Jackery Explorer 2000 v2 + 12V Cable
+  // Bundle OUT OF STOCK $999.00 (was $1,199.00); inStock false AND
+  // link: null (the renderer already hides the button for a plain
+  // out-of-stock unit, and now also falls back to the review URL rather
+  // than writing a null href). GP3300i $933.90, Champion 201323 $684.92,
+  // Reliance 510C seller DuroMax Power (still out at $529), G12KBN seller
+  // Skytech (no seller field here; still out, GD10KBN unchanged at $999).
+  // Jackery Explorer 1000 v2 stays preorder. Prices/stock as of Dec 20, 2026.
+  // Dec 20, 2026: deal-watcher — Jackery Explorer 2000 v2 + 12V Cable
+  // Bundle OUT OF STOCK $999.00 (was $1,199.00); inStock false AND
+  // link: null (the renderer already hides the button for a plain
+  // out-of-stock unit, and now also falls back to the review URL rather
+  // than writing a null href). GP3300i $933.90, Champion 201323 $684.92,
+  // Reliance 510C seller DuroMax Power (still out at $529), G12KBN seller
+  // Skytech (no seller field here; still out, GD10KBN unchanged at $999).
+  // Jackery Explorer 1000 v2 stays preorder. Prices/stock as of Dec 20, 2026.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -826,7 +858,7 @@
       runtime: "up to 6.5 hours at 50% load on gas",
       noiseDba: 67, weightLb: 93.5,
       specs: "6,000 peak / 5,400 running watts on gas · 5,400 peak / 4,600 running on propane · up to 6.5 hours at 50% load · 67 dB · remote start · CO detection with auto shutoff · 93.5 lb",
-      link: "https://www.walmart.com/ip/17033002957",
+      link: "https://walmrt.us/4fJT0UJ",
       reviewUrl: "/reviews/pulsar-pgx60bisrco/"
     },
     "wen-df451i": {
@@ -1124,7 +1156,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 933.96, priceDisplay: "$933.96",
+      price: 933.90, priceDisplay: "$933.90",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1191,14 +1223,14 @@
     "jackery-explorer-2000-v2-12v-bundle": {
       name: "Jackery Explorer 2000 v2 + 12V Cable Bundle — Portable Power Station",
       short: "Explorer 2000 v2 12V Bundle",
-      price: 999, priceDisplay: "$999.00",
+      price: 999, priceDisplay: "$999.00 (listed price only — out of stock at Walmart as of Dec 20, 2026; it sold out on Dec 6 too and came back Dec 8)",
       rating: "4.8 stars from 225 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle title says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
       specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-      link: "https://walmrt.us/4jixJUp",
+      link: null, // Dec 20, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/jackery-explorer-2000-v2-12v-cable-bundle/"
     },
     "pulsar-pg5250bco": {
@@ -2014,7 +2046,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 684.26, priceDisplay: "$684.26",
+      price: 684.92, priceDisplay: "$684.92",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
@@ -2113,7 +2145,7 @@
       name: "Reliance 510C \u2014 Pro/Tran 2 Transfer Switch",
       short: "Reliance 510C",
       type: "transfer-switch",
-      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 19, 2026, Toolboxsupply)",
+      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 20, 2026, DuroMax Power; Toolboxsupply held it before)",
       rating: "4.86 stars from 14 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: null,
@@ -2179,6 +2211,77 @@
       specs: "3,200 running / 4,200 peak watts per the title and description (spec table says 3,300/4,300 — roster uses the lower figures), gasoline inverter · 60 dB at 23 ft maker claim · pull cord only · 45 lb · 2x120V + USB + USB-C · no CO shutdown listed · no warranty field on this listing",
       link: "https://walmrt.us/49CnaFY",
       reviewUrl: "/reviews/efurden-4200w-inverter-generator/"
+    }    ,
+    "westinghouse-wgen10500tfc": {
+      name: "Westinghouse WGen10500TFc — Tri-Fuel Generator",
+      short: "WGen10500TFc",
+      price: 1249, priceDisplay: "$1,249.00",
+      rating: "4.8 stars from 49,102 ratings (variant-family pool)",
+      stock: "In stock", inStock: true,
+      gasRunningW: 10500, gasPeakW: 13500,
+      propaneRunningW: 9500, propanePeakW: 12500,
+      runtime: "9.5 hrs at 50% on gasoline (19 hrs at 25%); 7 hrs at 50% on propane",
+      noiseDba: 74, weightLb: 230,
+      specs: "Maker-rated 10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, 8,500 / 10,000 on natural gas, tri-fuel open frame · 500cc · 9.5 gal · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB",
+      link: "https://walmrt.us/3WbpTmH",
+      reviewUrl: "/reviews/westinghouse-wgen10500tfc/"
+    }    ,
+    "westinghouse-wgen10500dfc": {
+      name: "Westinghouse WGen10500DFc — Dual Fuel Generator",
+      short: "WGen10500DFc",
+      price: 1099, priceDisplay: "$1,099.00",
+      rating: "4.9 stars from 7,725 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 10500, gasPeakW: 13500,
+      propaneRunningW: 9500, propanePeakW: 12500,
+      runtime: null,
+      noiseDba: 74, weightLb: 230,
+      specs: "10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, dual fuel open frame · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB · no natural gas mode",
+      link: "https://walmrt.us/4kqWnm8",
+      reviewUrl: "/reviews/westinghouse-wgen10500dfc/"
+    }    ,
+    "sportsman-gen4000tri": {
+      name: "Sportsman GEN4000TRI — Tri-Fuel Generator",
+      short: "Sportsman GEN4000TRI",
+      price: 482.82, priceDisplay: "$482.82 + $38.99 shipping shown",
+      rating: "4.05 stars from 19 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3500, gasPeakW: 4000,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "10 hrs gasoline / 12 hrs propane at 50%, claimed",
+      noiseDba: null, weightLb: null,
+      specs: "3,500 running / 4,000 surge watts on gasoline (Buffalo Tools); propane ~3,150W and natural gas ~2,800W by the maker's derating — arithmetic, not printed, so no propane field here · 212cc · 3.6 gal · recoil · 120V only, no 240V · noise under 69 dB at 0% load only · not CARB · 1-year warranty",
+      link: "https://walmrt.us/4li3Epl",
+      reviewUrl: "/reviews/sportsman-gen4000tri/"
+    }    ,
+    "pulsar-gx230n": {
+      name: "Pulsar GX230N — Inverter Generator",
+      short: "Pulsar GX230N",
+      price: 319, priceDisplay: "$319.00",
+      rating: "4.4 stars from 322 ratings (pools disagree)",
+      stock: "In stock", inStock: true,
+      gasRunningW: 1800, gasPeakW: 2300,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "6.5 hrs on 0.95 gal (lower of two listing figures)",
+      noiseDba: 63, weightLb: 40,
+      specs: "1,800 running / 2,300 peak watts, gasoline inverter · 80cc · 63 dB claimed · parallel capable · 40 lb · no manufacturer spec page — warranty, CO sensor and start type unverified",
+      link: "https://walmrt.us/4lnRlYy",
+      reviewUrl: "/reviews/pulsar-gx230n/"
+    }    ,
+    "champion-201193-transfer-switch": {
+      name: "Champion 201193 — 50A Manual Transfer Switch Kit",
+      short: "Champion 201193",
+      type: "transfer-switch",
+      price: 735.51, priceDisplay: "$735.51 (Omnihop; other sellers from $757.31)",
+      rating: "4.8 stars from 72 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: null, gasPeakW: null,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: null,
+      noiseDba: null, weightLb: null,
+      specs: "50A 240V manual transfer switch kit · 10 circuits · UL 1008 · prewired 59-inch cable + 12-inch conduit · weather-resistant inlet · 30-foot 14-50P cord · kit is not complete — you still need a 50A two-pole breaker matched to your panel plus NM-B wire · needs a 240V generator with a 14-50R outlet (120V-only machines can't feed it)",
+      link: "https://walmrt.us/4Dax0wf",
+      reviewUrl: "/reviews/champion-201193-transfer-switch/"
     }
   };
 
@@ -2298,12 +2401,12 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 19, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 20, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     // No buy button for a plain out-of-stock unit (preorders keep theirs,
     // and an in-stock eBay alternative still shows below).
     $("buy-link").hidden = !m.inStock && m.stock.indexOf("Preorder") !== 0;
-    $("buy-link").href = m.link;
+    $("buy-link").href = m.link || m.reviewUrl; // out-of-stock units may carry link: null (Dec 20, 2026)
     $("buy-link").textContent = "Shop the " + m.short + " — " + m.priceDisplay;
     var alt = $("buy-alt");
     if (m.altLink) {
@@ -2424,7 +2527,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 19, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 20, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");
