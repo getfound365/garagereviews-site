@@ -297,6 +297,7 @@ const PAGES = [
   { file: 'compare/cold-plunges/index.html', url: 'https://garagereviews.us/compare/cold-plunges/', title: 'Compare Cold Plunges' },
   { file: 'videos/champion-201438-review/index.html', url: 'https://garagereviews.us/videos/champion-201438-review/', title: 'Champion 201438 Video Review' },
   { file: 'videos/plunge-chill-xxl-review/index.html', url: 'https://garagereviews.us/videos/plunge-chill-xxl-review/', title: 'Plunge Chill XXL Video Review' },
+  { file: 'videos/westinghouse-wgen10500tfc-review/index.html', url: 'https://garagereviews.us/videos/westinghouse-wgen10500tfc-review/', title: 'Westinghouse WGen10500TFc Video Review' },
   { file: 'reviews/as-coldplunge-148-gallon-external-pump-kit/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-148-gallon-external-pump-kit/', title: 'AS ColdPlunge 148-Gallon External-Pump Kit Review' },
   { file: 'reviews/sharper-image-1017908-cold-plunge/index.html', url: 'https://garagereviews.us/reviews/sharper-image-1017908-cold-plunge/', title: 'Sharper Image Ice Bath 1017908 Review' },
   { file: 'reviews/as-coldplunge-216-gallon-tub/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-216-gallon-tub/', title: 'AS ColdPlunge 216-Gallon Tub Review' },
@@ -307,6 +308,16 @@ const PAGES = [
   { file: 'reviews/efurden-4200w-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/efurden-4200w-inverter-generator/', title: 'Efurden EDOG12-MM 4200W Inverter Generator Review' },
   { file: 'reviews/ariens-platinum-24-sho-snow-blower/index.html', url: 'https://garagereviews.us/reviews/ariens-platinum-24-sho-snow-blower/', title: 'Ariens Platinum 24 SHO 921074 Snow Blower Review' },
   { file: 'reviews/gewna-3450w-dual-fuel-inverter-generator/index.html', url: 'https://garagereviews.us/reviews/gewna-3450w-dual-fuel-inverter-generator/', title: 'Gewna 3450W Dual-Fuel Inverter Generator Review' },
+  { file: 'reviews/westinghouse-wgen10500tfc/index.html', url: 'https://garagereviews.us/reviews/westinghouse-wgen10500tfc/', title: 'Westinghouse WGen10500TFc Tri-Fuel Generator Review' },
+  { file: 'reviews/westinghouse-wgen10500dfc/index.html', url: 'https://garagereviews.us/reviews/westinghouse-wgen10500dfc/', title: 'Westinghouse WGen10500DFc Dual Fuel Generator Review' },
+  { file: 'reviews/champion-201193-transfer-switch/index.html', url: 'https://garagereviews.us/reviews/champion-201193-transfer-switch/', title: 'Champion 201193 50A Manual Transfer Switch Kit Review' },
+  { file: 'reviews/sportsman-gen4000tri/index.html', url: 'https://garagereviews.us/reviews/sportsman-gen4000tri/', title: 'Sportsman GEN4000TRI Tri-Fuel Generator Review' },
+  { file: 'reviews/pulsar-gx230n/index.html', url: 'https://garagereviews.us/reviews/pulsar-gx230n/', title: 'Pulsar GX230N Inverter Generator Review' },
+  { file: 'reviews/greenworks-80v-22-maximus-snow-thrower/index.html', url: 'https://garagereviews.us/reviews/greenworks-80v-22-maximus-snow-thrower/', title: 'Greenworks 80V 22 MAXIMUS MSN220SA2 Snow Thrower Review' },
+  { file: 'reviews/ariens-deluxe-30-snow-blower/index.html', url: 'https://garagereviews.us/reviews/ariens-deluxe-30-snow-blower/', title: 'Ariens Deluxe 30 921071 Snow Blower Review' },
+  { file: 'reviews/sengoku-keroheat-cv-23k/index.html', url: 'https://garagereviews.us/reviews/sengoku-keroheat-cv-23k/', title: 'Sengoku KeroHeat CV-23K Kerosene Heater Review' },
+  { file: 'reviews/pleasant-hearth-vfs2-ph30dt/index.html', url: 'https://garagereviews.us/reviews/pleasant-hearth-vfs2-ph30dt/', title: 'Pleasant Hearth VFS2-PH30DT Vent-Free Gas Stove Review' },
+  { file: 'reviews/muddy-method-2-pack/index.html', url: 'https://garagereviews.us/reviews/muddy-method-2-pack/', title: 'Muddy Method Cellular Trail Camera 2-Pack Review' },
 ];
 
 
