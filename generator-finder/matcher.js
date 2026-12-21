@@ -224,3 +224,52 @@ function fitDetails(p,d) {
     if(info && retailer) record({...info,kind:'click',retailer});
   },true);
 })();
+function fitDetails(p,d) {
+  const load=Number(d.needs?.running_watts_needed);
+  if(!Number.isFinite(load)||load<=0)return '';
+  const fuel=String(d.needs?.fuel||'any').toLowerCase();
+  const ratings=[...String(p.specs||'').matchAll(/([\d,]+)\s+peak\s*\/\s*([\d,]+)\s+running(?:\s+watts)?\s+on\s+(gasoline|gas|propane)/gi)].map(m=>({fuel:m[3].startsWith('gas')?'gasoline':'propane',watts:Number(m[2].replaceAll(',',''))}));
+  const wanted=fuel==='gas'?'gasoline':fuel;
+  const applicable=ratings.filter(r=>['any','dual','dual fuel','dual-fuel'].includes(wanted)||wanted===r.fuel);
+  return '<p><strong>Estimated running load: '+load.toLocaleString('en-US')+' W</strong></p>'+applicable.map(r=>'<p>'+r.watts.toLocaleString('en-US')+' W running on '+r.fuel+' · '+Math.abs(r.watts-load).toLocaleString('en-US')+' W '+(r.watts>=load?'above':'below')+' the estimated load.</p>').join('')+(applicable.length?'':'<p>Confirm running capacity for your fuel in the model specifications.</p>');
+}
+(() => {
+  const endpoint='/api/finder-insights';
+  const cards=new WeakMap();
+  function record(event) {
+    const body=new Blob([JSON.stringify(event)],{type:'application/json'});
+    if(!navigator.sendBeacon(endpoint,body)) fetch(endpoint,{method:'POST',body,keepalive:true}).catch(()=>{});
+  }
+  function modelId(card) {
+    const review=card.querySelector('a[href*="/reviews/"]');
+    if(review) return new URL(review.href).pathname.split('/')[2];
+    const title=card.querySelector('h3,h4')?.textContent.replace(/^(Best match: |In-stock alternative: )/i,'').split(/ — | · /)[0];
+    return title?.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
+  }
+  for(const id of ['result','matcher-result','power-plan-result']) {
+    const root=document.getElementById(id);
+    if(!root) continue;
+    let run;
+    ({result:document.querySelector('#quiz') || root.previousElementSibling?.closest('form'), 'matcher-result':document.querySelector('#matcher-form'),'power-plan-result':document.querySelector('#power-plan-form')})[id]?.addEventListener('submit',()=>{run=undefined},true);
+    new MutationObserver(()=>{
+      const visible=[...root.querySelectorAll('.option-card,.power-card')];
+      if(root.hidden || !visible.length) {run=undefined; return;}
+      run ||= crypto.randomUUID();
+      visible.forEach((card,i)=>{
+        if(cards.has(card)) return;
+        const model=modelId(card);
+        if(!model) return;
+        const info={run,model,position:i+1};
+        cards.set(card,info); record({...info,kind:'shown'});
+      });
+    }).observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
+  }
+  document.addEventListener('click',e=>{
+    const a=e.target.closest?.('a[href]');
+    if(!a) return;
+    const info=cards.get(a.closest('.option-card,.power-card'));
+    const host=new URL(a.href).hostname;
+    const retailer=/^(?:.+\.)?(?:walmart\.com|walmrt\.us)$/.test(host)?'Walmart':/^(?:.+\.)?(?:amazon\.com|amzn\.to)$/.test(host)?'Amazon':/^(?:.+\.)?(?:ebay\.com|ebay\.us)$/.test(host)?'eBay':null;
+    if(info && retailer) record({...info,kind:'click',retailer});
+  },true);
+})();

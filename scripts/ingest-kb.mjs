@@ -318,6 +318,16 @@ const PAGES = [
   { file: 'reviews/sengoku-keroheat-cv-23k/index.html', url: 'https://garagereviews.us/reviews/sengoku-keroheat-cv-23k/', title: 'Sengoku KeroHeat CV-23K Kerosene Heater Review' },
   { file: 'reviews/pleasant-hearth-vfs2-ph30dt/index.html', url: 'https://garagereviews.us/reviews/pleasant-hearth-vfs2-ph30dt/', title: 'Pleasant Hearth VFS2-PH30DT Vent-Free Gas Stove Review' },
   { file: 'reviews/muddy-method-2-pack/index.html', url: 'https://garagereviews.us/reviews/muddy-method-2-pack/', title: 'Muddy Method Cellular Trail Camera 2-Pack Review' },
+  { file: 'reviews/champion-201509/index.html', url: 'https://garagereviews.us/reviews/champion-201509/', title: 'Champion 201509 Enclosed Inverter Generator Review' },
+  { file: 'reviews/champion-201299/index.html', url: 'https://garagereviews.us/reviews/champion-201299/', title: 'Champion 201299 Portable Generator Review' },
+  { file: 'reviews/powerhorse-6075716/index.html', url: 'https://garagereviews.us/reviews/powerhorse-6075716/', title: 'Powerhorse 6075716 Dual Fuel Generator Review' },
+  { file: 'reviews/oupes-mega-1-lite/index.html', url: 'https://garagereviews.us/reviews/oupes-mega-1-lite/', title: 'OUPES Mega 1 Lite Portable Power Station Review' },
+  { file: 'reviews/liberty-sj10-sumpjet/index.html', url: 'https://garagereviews.us/reviews/liberty-sj10-sumpjet/', title: 'Liberty SJ10 SumpJet Water-Powered Backup Review' },
+  { file: 'reviews/sengoku-keroheat-ctn-110/index.html', url: 'https://garagereviews.us/reviews/sengoku-keroheat-ctn-110/', title: 'Sengoku KeroHeat CTN-110 Kerosene Heater Review' },
+  { file: 'reviews/greenworks-40v-16-snow-blower/index.html', url: 'https://garagereviews.us/reviews/greenworks-40v-16-snow-blower/', title: 'Greenworks 40V 16-Inch Gen 2 Snow Blower 2620402 Review' },
+  { file: 'reviews/backyard-discovery-paxton-sauna/index.html', url: 'https://garagereviews.us/reviews/backyard-discovery-paxton-sauna/', title: 'Backyard Discovery Paxton Barrel Sauna Review' },
+  { file: 'reviews/backyard-discovery-henley-sauna/index.html', url: 'https://garagereviews.us/reviews/backyard-discovery-henley-sauna/', title: 'Backyard Discovery Henley Cabin Sauna Review' },
+  { file: 'reviews/newage-bold-7-piece-54871/index.html', url: 'https://garagereviews.us/reviews/newage-bold-7-piece-54871/', title: 'NewAge Bold 7-Piece Garage Cabinet Set 54871 Review' },
 ];
 
 

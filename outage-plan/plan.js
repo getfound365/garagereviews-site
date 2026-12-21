@@ -203,6 +203,13 @@
   // arithmetic only); GX230N caution copy in specs. Heaters held out
   // (heater renderer hardcodes 30,000 BTU blue flame — Sengoku is kerosene,
   // Pleasant Hearth is a stove).
+  // Dec 21, 2026 (Batch 34): +4 models (champion-201509, champion-201299,
+  // powerhorse-6075716, oupes-mega-1-lite), same honest fields as the
+  // matcher — 201509 specs carry the unverified neutral/240V GFCI and 30A
+  // ceiling (cord backup, not a hookup recommendation), Powerhorse
+  // propane/weight null and 95 dB published, OUPES at the listing 1,800W.
+  // Heater held out (renderer hardcodes 30,000 BTU; CTN-110 is 10,000 BTU
+  // kerosene), sump/snow/saunas/cabinets KB + deal watcher only.
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
@@ -2283,6 +2290,61 @@
       specs: "50A 240V manual transfer switch kit · 10 circuits · UL 1008 · prewired 59-inch cable + 12-inch conduit · weather-resistant inlet · 30-foot 14-50P cord · kit is not complete — you still need a 50A two-pole breaker matched to your panel plus NM-B wire · needs a 240V generator with a 14-50R outlet (120V-only machines can't feed it)",
       link: "https://walmrt.us/4Dax0wf",
       reviewUrl: "/reviews/champion-201193-transfer-switch/"
+    }    ,
+    "champion-201509": {
+      name: "Champion 201509 — Enclosed Inverter Generator",
+      short: "Champion 201509",
+      price: 1865, priceDisplay: "$1,865.00",
+      rating: "4.7 stars from 66 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 7000, gasPeakW: 8500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "14 hrs at 25% load; about 7 hrs at 50% (Northern Tool)",
+      noiseDba: 64, weightLb: 215,
+      specs: "7,000 running / 8,500 starting watts, gasoline enclosed inverter · under 3% THD · 420cc · 5.33 gal · L14-30R 120/240V 30A + GFCI duplexes · no 50A outlet, no parallel, no remote start · neutral bonding and 240V GFCI UNVERIFIED · CO Shield · 64 dBA at 23 ft · 215 lb · not CARB per Northern",
+      link: "https://walmrt.us/4DbCSp9",
+      reviewUrl: "/reviews/champion-201509/"
+    }    ,
+    "champion-201299": {
+      name: "Champion 201299 — Portable Generator",
+      short: "Champion 201299",
+      price: 829, priceDisplay: "$829.00",
+      rating: "4.9 stars from 64 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 5500, gasPeakW: 6875,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "10 hrs at 50% load",
+      noiseDba: 74, weightLb: 155.5,
+      specs: "5,500 running / 6,875 starting watts, gasoline open frame · 389cc · 7.7 gal · recoil only · L14-30R 120/240V (23A) + GFCI duplexes · bonded neutral (manual), GFCI on 120V only · CO Shield · 74 dBA at 23 ft · 155.5 lb · CARB not verified",
+      link: "https://walmrt.us/4Ddq1mm",
+      reviewUrl: "/reviews/champion-201299/"
+    }    ,
+    "powerhorse-6075716": {
+      name: "Powerhorse 6075716 — Dual Fuel Generator",
+      short: "Powerhorse 6075716",
+      price: 549.99, priceDisplay: "$549.99",
+      rating: "4.8 stars from 144 ratings (syndicated pool)",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3600, gasPeakW: 4500,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "about 10.6 hrs at 50% on gasoline (secondary)",
+      noiseDba: 95, weightLb: null,
+      specs: "3,600 running / 4,500 surge watts on gasoline; propane about 3,240W by secondary specs only, so no propane field here · 212cc · 3.9 gal · electric + recoil (battery inclusion unclear) · 120V only, 30A max · CO shutdown · published 95 dB, test distance unverified · weight 110-121 lb depending on source · not CARB",
+      link: "https://walmrt.us/4m1xC12",
+      reviewUrl: "/reviews/powerhorse-6075716/"
+    }    ,
+    "oupes-mega-1-lite": {
+      name: "OUPES Mega 1 Lite — Portable Power Station",
+      short: "OUPES Mega 1 Lite",
+      price: 394.87, priceDisplay: "$394.87 (was $489)",
+      rating: "4.3 stars from 180 ratings",
+      stock: "In stock", inStock: true,
+      continuousW: 1800, surgeW: 4500, batteryWh: 1024,
+      runtime: null,
+      noiseDba: 0, weightLb: 26.8,
+      specs: "1,024Wh LiFePO4 · 1,800W continuous on the listing (spec pages say 2,000W — conflict named) / 4,500W surge · 1,400W AC, about 46 minutes to full · 800W solar · under 20ms UPS · not expandable · 26.8 lb",
+      link: "https://walmrt.us/4BQDoaJ",
+      reviewUrl: "/reviews/oupes-mega-1-lite/"
     }
   };
 
