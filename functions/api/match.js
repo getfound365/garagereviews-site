@@ -342,6 +342,7 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // only); snow, heaters and the trail cam are KB + deal watcher only.
 // Roster now 140 models.
 
+// Dec 21, 2026: deal-watcher — A-iPower 2300W and EcoFlow Smart Generator 3000 OUT OF STOCK (links removed, link: null; the A-iPower's $389.99 listing price is dead, last buyable $575); Jackery 2000 v2 12V bundle back IN STOCK at $999.00 with its own tracked link restored (it flips: out Dec 6, back Dec 8, out Dec 20, back today). GXS7600iRD $1,499.99, GX230N $299.99, Champion 201323 $684.80, BLUETTI dead-listing figures moved (Elite 30 V2 $299.99, Elite 200 mini $849, Elite 10 $149.99, Elite 100 Mini $399; AC70 itself still $549 OOS), DELTA 3 Max was-price gone, G12KBN seller ChiChat. VEVOR 50A out of stock again; UL/ETL hold stands, still held out. Jackery 1000 v2 stays PREORDER.
 const ROSTER = [
   {
     id: "igen4500df",
@@ -529,7 +530,7 @@ const ROSTER = [
     noise_dba: 74,
     weight_lb: 209, // compare table: 209–214 lb, sources disagree
     specs: "12,000 peak / 9,500 running watts on gas · 10,800 peak / 8,550 running on propane · 50-amp outlet · 74 dB · 209–214 lb",
-    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet, listed at $999.99 but still out of stock at Walmart as of Dec 20, 2026 (seller Skytech today — it flips daily; no was-price shown now). Its 10,500W GD10KBN sibling is in stock at $999, if inverter output matters more than the last 1,500 running watts. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
+    fit: "Whole-home watts on a dual-fuel budget — 9,500 running watts and a 50-amp outlet, listed at $999.99 but still out of stock at Walmart as of Dec 21, 2026 (seller ChiChat today — it flips daily; no was-price shown now). Its 10,500W GD10KBN sibling is in stock at $999, if inverter output matters more than the last 1,500 running watts. Open-frame and loud (74 dB), very heavy, and no CO shutoff — run it well away from the house. The eBay listing at $929.99 has also sold out, so there is no buyable route right now — check the listing before you buy.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4kpDiRS",
@@ -1150,7 +1151,7 @@ const ROSTER = [
     noise_dba: null, // 45 dB on the review page is the Silent charging mode only (per BLUETTI) — no verified operating-noise figure; never guess
     weight_lb: 22.5,
     specs: "768Wh LiFePO4 battery · 1,000W continuous / 2,000W surge · 500W solar input · 22.5 lb · 850W AC input, 0–100% in about 1.5 hours (Turbo) · Silent charging mode 45 dB",
-    fit: "No fuel, no fumes, safe indoors — 1,000W of clean power in a 22.5 lb box at $549.00. Shared listing with the BLUETTI Elite 100 Mini — the AC70 is the 7,680 mAh option; the $429.00 option is the Elite 100 Mini (1,004.8Wh), a different station — and its main 314.01Ah variant went out of stock Dec 13, 2026 (the 314Ah variant on the same listing is still $429.00 in stock). Runs a fridge for hours, not days; add solar panels for longer outages.",
+    fit: "No fuel, no fumes, safe indoors — 1,000W of clean power in a 22.5 lb box at $549.00. Shared listing with the BLUETTI Elite 100 Mini — the AC70 is the 7,680 mAh option; the Mini option is the Elite 100 Mini (1,004.8Wh), a different station — its main variant went out of stock Dec 13, 2026 and the dead listing showed $399.00 (was $429.00) on Dec 21, 2026; sibling variants also show $399.00, but their identity was not re-verified, so none is presented as buyable. The AC70 itself is still $549.00 and out of stock. Runs a fridge for hours, not days; add solar panels for longer outages.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4lcIJnn",
@@ -1241,8 +1242,8 @@ const ROSTER = [
     id: "bluetti-elite-30-v2",
     name: "BLUETTI Elite 30 V2 — Portable Power Station",
     short: "Elite 30 V2",
-    price: 259,
-    price_display: "$259",
+    price: 299.99,
+    price_display: "$299.99 listed — out of stock",
     rating: "4.2 stars from 67 ratings",
     rating_value: 4.2,
     rating_count: 67,
@@ -1258,7 +1259,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: 9.48,
     specs: "288Wh LiFePO4 battery · 600W continuous (1,500W Power Lifting, resistive loads only) · 200W solar input · ≤10ms UPS · 9.48 lb · 3,000+ cycles",
-    fit: "Out of stock on Walmart as of Nov 25, 2026 — $259 (was $289.99) is the Light Sand Grey variant; the other $259 variants were not confirmed in stock, so none is presented as buyable. A 288Wh LiFePO4 station at 9.48 lb for phones, laptops and lights; the in-stock BLUETTI Elite 10 at $139.99 covers the same small-load job for less, and the Pecron F1000LFP at $369 is the in-stock step up to 1,500W.",
+    fit: "Out of stock on Walmart — the Light Sand Grey variant was $259 (was $289.99), and on Dec 21, 2026 the dead listing rose to $299.99 flat. Two unlabeled sibling variants show $299.99 in stock, but their identity is unverified, so none is presented as buyable. A 288Wh LiFePO4 station at 9.48 lb for phones, laptops and lights; the Elite 10 is out of stock too, and the Pecron F1000LFP at $369 is the in-stock step up to 1,500W.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4zNnXP9",
@@ -1322,8 +1323,8 @@ const ROSTER = [
     id: "bluetti-elite-10",
     name: "BLUETTI Elite 10 — Portable Power Station",
     short: "Elite 10",
-    price: 149,
-    price_display: "$149",
+    price: 149.99,
+    price_display: "$149.99 listed — out of stock",
     rating: "4.7 stars from 3 ratings",
     rating_value: 4.7,
     rating_count: 3,
@@ -1339,7 +1340,7 @@ const ROSTER = [
     noise_dba: null, // no verified operating-noise figure
     weight_lb: 3.97,
     specs: "128Wh LiFePO4 battery · 200W continuous / 300W surge (400W Power Lifting, resistive loads only) · 100W solar input · 10ms UPS · 3.97 lb · 3,000+ cycles",
-    fit: "No fuel, no fumes, safe indoors — the lightest station in the roster at 3.97 lb, listed at $149. Not a Walmart deal: Amazon lists it at $119, stated on the review page. 128Wh runs phones, laptops and lights for hours, not a fridge for a day. Thin review base (4.7 stars from 3 ratings), so the rating is early, not proven. Still out of stock at Walmart as of Dec 17, 2026, and the listed price rose to $149 — not buyable right now.",
+    fit: "No fuel, no fumes, safe indoors — the lightest station in the roster at 3.97 lb, listed at $149.99. Not a Walmart deal: Amazon lists it at $119, stated on the review page. 128Wh runs phones, laptops and lights for hours, not a fridge for a day. Thin review base (4.7 stars from 3 ratings), so the rating is early, not proven. Still out of stock at Walmart as of Dec 21, 2026, when the dead listing ticked up to $149.99 — not buyable right now.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/49eDNqV",
@@ -1987,7 +1988,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no engine
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "2,048 Wh LiFePO4 battery · 2,400W continuous / 3,400W X-Boost · solar-generator panel optional · indoor-safe",
-    fit: "The biggest EcoFlow in the set — 2,048 Wh and 2,400W continuous at $949 (was $1,199, save $250), in stock as of Dec 16, 2026. Indoor-safe, no fuel, no fumes; the $879 Cyber Monday price ended Nov 30, 2026.",
+    fit: "The biggest EcoFlow in the set — 2,048 Wh and 2,400W continuous at $949, in stock as of Dec 21, 2026, with no was-price shown now (the $1,199 was-price is gone, so there is no $250 saving to claim). Indoor-safe, no fuel, no fumes; the $879 Cyber Monday price ended Nov 30, 2026.",
     status: "coming",
     video: null,
     link: "https://www.walmart.com/ip/EF-EcoFlow-DELTA-3-Max-Black-Portable-Power-Station-2048Wh-LiFePO4-3400W-X-Boost-Solar-Generator-Panel-Optional-Ultra-Fast-Charge-Home-Backup-RV/18147058645",
@@ -1997,8 +1998,8 @@ const ROSTER = [
     id: "elite-100-mini",
     name: "BLUETTI Elite 100 Mini — Portable Power Station",
     short: "Elite 100 Mini",
-    price: 429,
-    price_display: "$429.00",
+    price: 399,
+    price_display: "$399.00 listed — out of stock",
     rating: "4.5 stars from 116 ratings",
     rating_value: 4.5,
     rating_count: 116,
@@ -2014,7 +2015,7 @@ const ROSTER = [
     noise_dba: 0, // silent — no engine
     weight_lb: null, // weight not stated on the listing — never invent one
     specs: "1,004.8 Wh LiFePO4 battery · 700W continuous · indoor-safe · camping / home backup",
-    fit: "The small-station pick — 1,004.8 Wh at $429, but the main 314.01Ah variant is OUT OF STOCK as of Dec 13, 2026 (the 314Ah variant on the same listing is still $429.00 in stock; never presented as buyable here). The honest limit is the 700W output: fine for phones, lights, and small electronics, not for 1,800W rivals' loads.",
+    fit: "The small-station pick on paper — 1,004.8 Wh — but the main variant is OUT OF STOCK, out since Dec 13, 2026, and the dead listing showed $399.00 (was $429.00) on Dec 21, 2026. Sibling variants also show $399.00; their identity was not re-verified, so none is presented as buyable here. The honest limit is the 700W output: fine for phones, lights, and small electronics, not for 1,800W rivals' loads.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4lcIJnn",
@@ -2430,12 +2431,12 @@ const ROSTER = [
     name: "Jackery Explorer 2000 v2 + 12V Cable Bundle — Portable Power Station",
     short: "Explorer 2000 v2 12V Bundle",
     price: 999,
-    price_display: "$999.00 (listed price only — out of stock at Walmart as of Dec 20, 2026)",
+    price_display: "$999.00 (was $1,199.00)",
     rating: "4.8 stars from 225 ratings",
     rating_value: 4.8,
     rating_count: 225,
-    stock: "out",
-    stock_display: "Out of stock",
+    stock: "in",
+    stock_display: "In stock",
     fuel: "solar",
     type: "power-station",
     battery_wh: 2042, // Jackery maker figure; bundle title lists 2,036Wh — rounding difference
@@ -2446,10 +2447,10 @@ const ROSTER = [
     noise_dba: null, // "<30 dB" per the maker — no single operating figure verified
     weight_lb: 39.5,
     specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-    fit: "Out of stock at Walmart as of Dec 20, 2026 at a listed $999.00 (was $1,199.00, JACKERY), so it carries no buy button here and the matcher will not rank it as buyable. On paper it is the same 2,042Wh / 2,200W station as the $879 solar-bundle page, with a 12V car-charging cable instead of a panel, at 4.8 stars from 225 ratings. It sold out once before — released Dec 5, gone Dec 6, back Dec 8 — so this listing does return. Until it does, Jackery has no 2,000 Wh-class station you can buy in this roster.",
+    fit: "Back in stock at Walmart as of Dec 21, 2026 at $999.00 (was $1,199.00, JACKERY), a day after it sold out — this listing flips (gone Dec 6, back Dec 8, out Dec 20, back today), so confirm stock before you count on it. It is the same 2,042Wh / 2,200W station as the $879 solar-bundle page, with a 12V car-charging cable instead of a panel, at 4.8 stars from 225 ratings, and right now it is Jackery's only buyable 2,000 Wh-class station in this roster.",
     status: "coming",
     video: null,
-    link: null, // Dec 20, 2026: out of stock — tracked buy link removed, not merely hidden
+    link: "https://walmrt.us/4jixJUp", // Dec 21, 2026: restocked — its own tracked link restored
     review_url: "/reviews/jackery-explorer-2000-v2-12v-cable-bundle/",
   },
   {
@@ -2616,13 +2617,13 @@ const ROSTER = [
     id: "a-ipower-2300w-inverter-generator",
     name: "A-iPower 2300W — Portable Inverter Generator",
     short: "2300W",
-    price: 575,
-    price_display: "$575",
+    price: 575, // last buyable; the $389.99 listing price is dead
+    price_display: "Out of stock — last buyable $575",
     rating: "4.5 stars from 270 ratings",
     rating_value: 4.5,
     rating_count: 270,
-    stock: "in",
-    stock_display: "In stock",
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "gas",
     type: "inverter",
     gas_peak_w: 2300,
@@ -2631,10 +2632,10 @@ const ROSTER = [
     noise_dba: 61,
     weight_lb: 40.8,
     specs: "2,300 peak / 1,800 running watts · 80cc · 61 dBA · 40.8 lb · up to 9 hours at 25% load · pure sine wave under 3% THD · CO Sensor Shutdown · parallel-ready, cables included · wheel kit",
-    fit: "Lightweight gas-only inverter, back in stock at Walmart as of Dec 17, 2026 at $575 from SALESNOW — but that is above its old $500 list and well above the $389.99 it carried while out of stock, so it is not a budget pick at this price; the roster has cheaper small inverters. The hardware is still good: 1,800 running watts in a 40.8 lb package with a wheel kit and parallel cables in the box. 61 dBA and under 3% THD, safe for sensitive electronics, with the strongest owner base in this batch (270 ratings).",
+    fit: "Out of stock at Walmart as of Dec 21, 2026, so the matcher will not rank it as buyable. It came back on Dec 17 at $575 from SALESNOW — above its old $500 list — and $575 is the last figure anyone could pay; the listing's $389.99 (STL PRO, Inc.) is the same dead price it carried while out of stock on Dec 16, not a deal. The roster has cheaper small inverters that are actually in stock. The hardware is still good on paper: 1,800 running watts, 40.8 lb, wheel kit and parallel cables included, 61 dBA, 270 ratings.",
     status: "coming",
     video: null,
-    link: "https://walmrt.us/4AsNdLD",
+    link: null, // Dec 21, 2026: out of stock — tracked buy link removed
     review_url: "/reviews/a-ipower-2300w-inverter-generator/",
   },
   {
@@ -2799,8 +2800,8 @@ const ROSTER = [
     id: "a-ipower-gxs7600ird",
     name: "A-iPower GXS7600iRD — Dual-Fuel Inverter Generator",
     short: "GXS7600iRD",
-    price: 1329.99,
-    price_display: "$1,329.99",
+    price: 1499.99,
+    price_display: "$1,499.99",
     rating: "3.9 stars from 8 ratings",
     rating_value: 3.9,
     rating_count: 8,
@@ -2816,7 +2817,7 @@ const ROSTER = [
     noise_dba: 68,
     weight_lb: 131,
     specs: "7,600 peak / 6,100 running watts on gas · 6,900 peak / 5,500 running on propane · remote start · CO sensor · 68 dB · 131 lb · 10 hr runtime",
-    fit: "Dual-fuel inverter with remote start at $1,329.99 — but Consumer Reports gave it a 'Don't Buy' safety alert: the CO shutoff failed to activate in testing on two units. Read the safety alert on the review before buying; do not buy on watts alone.",
+    fit: "Dual-fuel inverter with remote start at $1,499.99 as of Dec 21, 2026 (Walmart.com), up $170.00 from $1,329.99 — and Consumer Reports gave it a 'Don't Buy' safety alert: the CO shutoff failed to activate in testing on two units. The rise removes whatever value case the old price made; read the safety alert on the review before buying, and do not buy on watts alone.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4A7UZtd",
@@ -3205,12 +3206,12 @@ const ROSTER = [
     name: "EcoFlow Smart Generator 3000 — Dual-Fuel Smart Generator",
     short: "Smart Generator 3000",
     price: 689,
-    price_display: "$689.00",
-    rating: "4.4 stars from 20 ratings",
+    price_display: "$689.00 listed — out of stock",
+    rating: "4.4 stars from 30 ratings",
     rating_value: 4.4,
-    rating_count: 20,
-    stock: "in",
-    stock_display: "In stock",
+    rating_count: 30,
+    stock: "out",
+    stock_display: "Out of stock",
     fuel: "dual-fuel",
     type: "inverter",
     gas_peak_w: 3000,
@@ -3221,10 +3222,10 @@ const ROSTER = [
     noise_dba: 69,
     weight_lb: 48,
     specs: "2,000W rated on gas / 1,800W on LPG (3,000W is the X-Boost peak, not continuous) · 4L tank · up to 9 hr at 25% load · auto start/stop syncs with DELTA 3 Plus · app monitoring · 69 dB at 23 ft · 120V/25A · 48 lb",
-    fit: "Smart dual-fuel generator at $689 (was $799), in stock — auto start/stop syncing with a DELTA 3 Plus, app monitoring, 48 lb. Rated output is 2,000W on gas (3,000W is peak only); shipping may be restricted by state. 4.4 stars from 20 ratings.",
+    fit: "Out of stock at Walmart as of Dec 21, 2026 at a listed $689.00 (was $799.00, EcoFlow Technology Inc.), so the matcher will not rank it as buyable. On paper: auto start/stop syncing with a DELTA 3 Plus, app monitoring, 48 lb, 2,000W rated on gas (3,000W is peak only); shipping may be restricted by state. 4.4 stars from 30 ratings.",
     status: "coming",
     video: null,
-    link: "https://walmrt.us/4AieRKs",
+    link: null, // Dec 21, 2026: out of stock — tracked buy link removed
     review_url: "/reviews/ecoflow-smart-generator-3000/",
   },
   {
@@ -3258,8 +3259,8 @@ const ROSTER = [
     id: "bluetti-elite-200-mini",
     name: "BLUETTI Elite 200 mini — Portable Power Station",
     short: "Elite 200 mini",
-    price: 899,
-    price_display: "$899.00",
+    price: 849,
+    price_display: "$849.00 listed — out of stock",
     rating: "No ratings yet",
     rating_value: 0,
     rating_count: 0,
@@ -3275,7 +3276,7 @@ const ROSTER = [
     noise_dba: 0, // no engine — silent in operation; no dB figure published
     weight_lb: 41.45,
     specs: "2,009.6Wh LiFePO4 battery · 1,500W continuous / 3,000W peak · 1,000W solar input · 6,000+ cycles · 41.45 lb",
-    fit: "New 2kWh-class station at $899 — OUT OF STOCK at Walmart as of Dec 13, 2026 (sold by Bluetti Official); $899.00 is the last live price. 2,009.6Wh LiFePO4, 1,500W AC output, 1,000W solar input at 41.45 lb. Launch week with no buyer reviews yet.",
+    fit: "New 2kWh-class station, OUT OF STOCK at Walmart since Dec 13, 2026 (sold by Bluetti Official). $899.00 was the last live price; the dead listing showed $849.00 on Dec 21, 2026, which nobody can pay. 2,009.6Wh LiFePO4, 1,500W AC output, 1,000W solar input at 41.45 lb. Launch week with no buyer reviews yet.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4BlVvou",
@@ -3714,8 +3715,8 @@ const ROSTER = [
     id: "champion-2500w-dual-fuel-inverter",
     name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
     short: "Champion 201323",
-    price: 684.92,
-    price_display: "$684.92",
+    price: 684.80,
+    price_display: "$684.80",
     rating: "4.7 stars from 173 ratings",
     rating_value: 4.7,
     rating_count: 173,
@@ -3731,7 +3732,7 @@ const ROSTER = [
     noise_dba: 53,
     weight_lb: null,
     specs: "2,500 starting / 1,850 running watts on gas \u00b7 1,665 running watts on propane \u00b7 53 dBA at 23 ft \u00b7 CO Shield \u00b7 recoil EZ Start \u00b7 parallel-ready",
-    fit: "Quiet dual-fuel inverter at $684.92, in stock as of Dec 20, 2026, sold by The Factory Depot (shipping not verified). The seller and price rotate almost daily on this listing — it was $736.06 on Dec 18, 2026 and $684.26 on Dec 17 and Dec 19 — so re-check before you buy \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
+    fit: "Quiet dual-fuel inverter at $684.80, in stock as of Dec 21, 2026, sold by The Factory Depot (shipping not verified) — down twelve cents on the day. The seller and price rotate almost daily on this listing — it was $684.92 on Dec 20, $736.06 on Dec 18, 2026 and $684.26 on Dec 17 and Dec 19 — so re-check before you buy \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/3XBagW8",
@@ -4091,8 +4092,8 @@ const ROSTER = [
     id: "pulsar-gx230n",
     name: "Pulsar GX230N — Inverter Generator",
     short: "Pulsar GX230N",
-    price: 319,
-    price_display: "$319.00",
+    price: 299.99,
+    price_display: "$299.99 (was $379.00)",
     rating: "4.4 stars from 322 ratings (pools disagree)",
     rating_value: 4.4,
     rating_count: 322,
@@ -4108,7 +4109,7 @@ const ROSTER = [
     noise_dba: 63,
     weight_lb: 40,
     specs: "1,800 running / 2,300 peak watts, gasoline inverter · 80cc · 63 dB claimed · parallel capable · 40 lb · no manufacturer spec page — warranty, CO sensor and start type unverified",
-    fit: "Cheap quiet-ish inverter at $319, rostered as a caution: the watts are consistent across listings (1,800 running) and we use the lower runtime figure, but Pulsar publishes no spec page, so the warranty (retailers claim 1, 2 and 3 years), any CO sensor and the start type stay unverified. Assume no CO shutdown and run it well away from the house — see the review.",
+    fit: "Cheap quiet-ish inverter at $299.99 (was $379.00, Explorer Bear) as of Dec 21, 2026, down from $319.00 — rostered as a caution all the same, because the drop answers none of the open questions: the watts are consistent across listings (1,800 running) and we use the lower runtime figure, but Pulsar publishes no spec page, so the warranty (retailers claim 1, 2 and 3 years), any CO sensor and the start type stay unverified. Assume no CO shutdown and run it well away from the house — see the review.",
     status: "coming",
     video: null,
     link: "https://walmrt.us/4lnRlYy",
@@ -4390,8 +4391,8 @@ function buildPick(m, needs, rank, isClosest) {
   }
   if (needs.indoor || needs.fuel === "solar") reasons.push("No fuel, no fumes — safe to run indoors");
   if (needs.portable && m.weight_lb !== null) reasons.push(m.weight_lb + " lb — light enough to carry");
-  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 20, 2026)" : "In stock on Walmart (checked Dec 20, 2026)");
-  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 20, 2026)");
+  if (m.stock === "in") reasons.push(m.link && m.link.indexOf("awin1.com") !== -1 ? "In stock at EcoFlow US (checked Dec 21, 2026)" : "In stock on Walmart (checked Dec 21, 2026)");
+  else if (m.stock_display && m.stock_display.indexOf("Preorder") === 0) reasons.push(m.stock_display + " on Walmart (checked Dec 21, 2026)");
   else if (m.alt_link) reasons.push("Out of stock on Walmart — but in stock on eBay at " + m.alt_price_display);
   else reasons.push("Out of stock on Walmart right now — check the listing before you buy");
   if (m.status === "reviewed") reasons.push("Reviewed on video by Garage Reviews");
@@ -4466,7 +4467,7 @@ export async function onRequest(context) {
       picks,
       no_exact_fit,
       note,
-      checked: "Dec 20, 2026",
+      checked: "Dec 21, 2026",
     },
     { headers: { "Cache-Control": "no-store" } }
   );

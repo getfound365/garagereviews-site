@@ -256,6 +256,7 @@
   // Reliance 510C seller DuroMax Power (still out at $529), G12KBN seller
   // Skytech (no seller field here; still out, GD10KBN unchanged at $999).
   // Jackery Explorer 1000 v2 stays preorder. Prices/stock as of Dec 20, 2026.
+  // Dec 21, 2026: deal-watcher — A-iPower 2300W and EcoFlow Smart Generator 3000 OUT OF STOCK (links removed, link: null; the A-iPower's $389.99 listing price is dead, last buyable $575); Jackery 2000 v2 12V bundle back IN STOCK at $999.00 with its own tracked link restored (it flips: out Dec 6, back Dec 8, out Dec 20, back today). GXS7600iRD $1,499.99, GX230N $299.99, Champion 201323 $684.80, BLUETTI dead-listing figures moved (Elite 30 V2 $299.99, Elite 200 mini $849, Elite 10 $149.99, Elite 100 Mini $399; AC70 itself still $549 OOS), DELTA 3 Max was-price gone, G12KBN seller ChiChat. VEVOR 50A out of stock again; UL/ETL hold stands, still held out. Jackery 1000 v2 stays PREORDER.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -416,7 +417,7 @@
       name: "Reliance Controls 310CRK — Manual Transfer Switch Kit",
       short: "310CRK",
       type: "transfer-switch",
-      price: 479.00, priceDisplay: "$479.00",
+      price: 491.71, priceDisplay: "$491.71 (Dec 21, 2026, Champion Values — back to the Dec 18 price)",
       rating: "4.8 stars from 132 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -681,7 +682,7 @@
       price: 549, priceDisplay: "$549.00",
       rating: "4.6 stars from 116 ratings",
       stock: "Out of stock", inStock: false,
-      continuousW: 1000, surgeW: 2000, batteryWh: 768, // shared Elite 100 Mini / AC70 listing — AC70 is the 7,680 mAh $549.00 option, out of stock; $429.00 option is the Elite 100 Mini, whose main variant is out of stock as of Dec 13, 2026
+      continuousW: 1000, surgeW: 2000, batteryWh: 768, // shared Elite 100 Mini / AC70 listing — AC70 is the 7,680 mAh $549.00 option, still out of stock Dec 21, 2026; the Mini option's dead listing showed $399.00 (was $429.00) that day, sibling identity unverified
       runtime: null,
       noiseDba: null, weightLb: 22.5, // 45 dB is the Silent charging mode only — no verified operating-noise figure
       specs: "768Wh LiFePO4 battery · 1,000W continuous / 2,000W surge · 500W solar input · 22.5 lb · 850W AC input, 0–100% in about 1.5 hours (Turbo) · Silent charging mode 45 dB",
@@ -731,7 +732,7 @@
     "bluetti-elite-30-v2": {
       name: "BLUETTI Elite 30 V2 — Portable Power Station",
       short: "Elite 30 V2",
-      price: 259, priceDisplay: "$259",
+      price: 299.99, priceDisplay: "$299.99 listed — out of stock (Dec 21, 2026; unlabeled siblings not verified, not buyable here)",
       rating: "4.2 stars from 67 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 600, surgeW: null, batteryWh: 288, // 1,500W Power Lifting is a resistive-load mode, not a surge rating
@@ -770,7 +771,7 @@
     "bluetti-elite-10": {
       name: "BLUETTI Elite 10 — Portable Power Station",
       short: "Elite 10",
-      price: 149, priceDisplay: "$149",
+      price: 149.99, priceDisplay: "$149.99 listed — out of stock (Dec 21, 2026)",
       rating: "4.7 stars from 3 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 200, surgeW: 300, batteryWh: 128, // 400W Power Lifting is resistive-only, not surge
@@ -1003,7 +1004,7 @@
     "elite-100-mini": {
       name: "BLUETTI Elite 100 Mini — Portable Power Station",
       short: "Elite 100 Mini",
-      price: 429, priceDisplay: "$429.00",
+      price: 399, priceDisplay: "$399.00 listed (was $429.00) — out of stock (Dec 21, 2026; sibling identity unverified)",
       rating: "4.5 stars from 116 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 700, surgeW: null, batteryWh: 1004.8,
@@ -1223,14 +1224,14 @@
     "jackery-explorer-2000-v2-12v-bundle": {
       name: "Jackery Explorer 2000 v2 + 12V Cable Bundle — Portable Power Station",
       short: "Explorer 2000 v2 12V Bundle",
-      price: 999, priceDisplay: "$999.00 (listed price only — out of stock at Walmart as of Dec 20, 2026; it sold out on Dec 6 too and came back Dec 8)",
+      price: 999, priceDisplay: "$999.00 (was $1,199.00 — back in stock Dec 21, 2026; this listing flips, so confirm stock)",
       rating: "4.8 stars from 225 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle title says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
       specs: "2,042Wh LiFePO4 battery (maker figure; bundle title says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 12V car-charging cable included, no solar panel · not expandable",
-      link: null, // Dec 20, 2026: out of stock — tracked buy link removed
+      link: "https://walmrt.us/4jixJUp", // Dec 21, 2026: restocked — its own tracked link restored
       reviewUrl: "/reviews/jackery-explorer-2000-v2-12v-cable-bundle/"
     },
     "pulsar-pg5250bco": {
@@ -1334,15 +1335,15 @@
     "a-ipower-2300w": {
       name: "A-iPower 2300W — Portable Inverter Generator",
       short: "2300W",
-      price: 575, priceDisplay: "$575 (back in stock Dec 17, 2026 from SALESNOW — above its old $500 list, so not a budget pick at this price)",
+      price: 575, priceDisplay: "Out of stock Dec 21, 2026 — last buyable $575 (Dec 17, SALESNOW); the listing's $389.99 is a dead price, not a deal",
       rating: "4.5 stars from 270 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 1800, gasPeakW: 2300,
       propaneRunningW: null, propanePeakW: null,
       runtime: "Up to 9 hours at 25% load",
       noiseDba: 61, weightLb: 40.8,
       specs: "2,300 peak / 1,800 running watts · 80cc · 61 dBA · 40.8 lb · up to 9 hours at 25% load · pure sine wave under 3% THD · CO Sensor Shutdown · parallel-ready, cables included · wheel kit",
-      link: "https://walmrt.us/4AsNdLD",
+      link: null, // Dec 21, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/a-ipower-2300w-inverter-generator/"
     },
     "mr-heater-mhvfrd30ngt": {
@@ -1550,7 +1551,7 @@
     "a-ipower-gxs7600ird": {
       name: "A-iPower GXS7600iRD — Dual-Fuel Inverter Generator",
       short: "GXS7600iRD",
-      price: 1329.99, priceDisplay: "$1,329.99",
+      price: 1499.99, priceDisplay: "$1,499.99 (Dec 21, 2026, up $170.00 — CR 'Don't Buy' alert still stands)",
       rating: "3.9 stars from 8 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 6100, gasPeakW: 7600,
@@ -1786,15 +1787,15 @@
     "ecoflow-smart-generator-3000": {
       name: "EcoFlow Smart Generator 3000 — Dual-Fuel Smart Generator",
       short: "Smart Generator 3000",
-      price: 689, priceDisplay: "$689.00",
-      rating: "4.4 stars from 20 ratings",
-      stock: "In stock", inStock: true,
+      price: 689, priceDisplay: "$689.00 listed (was $799.00) — out of stock Dec 21, 2026",
+      rating: "4.4 stars from 30 ratings",
+      stock: "Out of stock", inStock: false,
       gasRunningW: 2000, gasPeakW: 3000,
       propaneRunningW: 1800, propanePeakW: null,
       runtime: "9 hours at 25% load",
       noiseDba: 69, weightLb: 48,
       specs: "2,000W rated on gas / 1,800W on LPG (3,000W is the X-Boost peak, not continuous) · 4L tank · up to 9 hr at 25% load · auto start/stop syncs with DELTA 3 Plus · app monitoring · 69 dB at 23 ft · 120V/25A · 48 lb",
-      link: "https://walmrt.us/4AieRKs",
+      link: null, // Dec 21, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/ecoflow-smart-generator-3000/"
     },
     "pulsar-pg7750bco": {
@@ -1814,7 +1815,7 @@
     "bluetti-elite-200-mini": {
       name: "BLUETTI Elite 200 mini — Portable Power Station",
       short: "Elite 200 mini",
-      price: 899, priceDisplay: "$899.00",
+      price: 849, priceDisplay: "$849.00 listed — out of stock (Dec 21, 2026; $899.00 was the last live price)",
       rating: "No ratings yet",
       stock: "Out of stock", inStock: false,
       continuousW: 1500, surgeW: 3000, batteryWh: 2009.6,
@@ -2046,7 +2047,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 684.92, priceDisplay: "$684.92",
+      price: 684.80, priceDisplay: "$684.80",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
@@ -2145,7 +2146,7 @@
       name: "Reliance 510C \u2014 Pro/Tran 2 Transfer Switch",
       short: "Reliance 510C",
       type: "transfer-switch",
-      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 20, 2026, DuroMax Power; Toolboxsupply held it before)",
+      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 21, 2026, Toolboxsupply again; DuroMax Power held it the day before)",
       rating: "4.86 stars from 14 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: null,
@@ -2257,7 +2258,7 @@
     "pulsar-gx230n": {
       name: "Pulsar GX230N — Inverter Generator",
       short: "Pulsar GX230N",
-      price: 319, priceDisplay: "$319.00",
+      price: 299.99, priceDisplay: "$299.99 (was $379.00, Dec 21, 2026 — caution pick)",
       rating: "4.4 stars from 322 ratings (pools disagree)",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2300,
@@ -2401,7 +2402,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 20, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 21, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     // No buy button for a plain out-of-stock unit (preorders keep theirs,
     // and an in-stock eBay alternative still shows below).
@@ -2527,7 +2528,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 20, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 21, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");

@@ -152,7 +152,7 @@ const ALLOWLIST = {
   },
   "900045823592": {
     name: "Moultrie Edge 3 2-Pack",
-    price_display: "$119.99",
+    price_display: "$107.99", // Dec 21, 2026: $107.99 + $10.00 shipping = $117.99 delivered, 1 left, no returns (10%-off sale); Walmart $99.00 is still $18.99 cheaper delivered
     in_stock: true,
     buy_url:
       "https://www.ebay.com/itm/900045823592?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338434176&customid=&toolid=10001&mkevt=1",
