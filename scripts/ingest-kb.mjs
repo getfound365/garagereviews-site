@@ -328,6 +328,8 @@ const PAGES = [
   { file: 'reviews/backyard-discovery-paxton-sauna/index.html', url: 'https://garagereviews.us/reviews/backyard-discovery-paxton-sauna/', title: 'Backyard Discovery Paxton Barrel Sauna Review' },
   { file: 'reviews/backyard-discovery-henley-sauna/index.html', url: 'https://garagereviews.us/reviews/backyard-discovery-henley-sauna/', title: 'Backyard Discovery Henley Cabin Sauna Review' },
   { file: 'reviews/newage-bold-7-piece-54871/index.html', url: 'https://garagereviews.us/reviews/newage-bold-7-piece-54871/', title: 'NewAge Bold 7-Piece Garage Cabinet Set 54871 Review' },
+  { file: 'reviews/champion-201286/index.html', url: 'https://garagereviews.us/reviews/champion-201286/', title: 'Champion 201286 Portable Generator Review' },
+  { file: 'reviews/a-ipower-gxs11300r/index.html', url: 'https://garagereviews.us/reviews/a-ipower-gxs11300r/', title: 'A-iPower GXS11300R Portable Generator Review' },
 ];
 
 

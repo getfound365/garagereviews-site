@@ -210,6 +210,12 @@
   // propane/weight null and 95 dB published, OUPES at the listing 1,800W.
   // Heater held out (renderer hardcodes 30,000 BTU; CTN-110 is 10,000 BTU
   // kerosene), sump/snow/saunas/cabinets KB + deal watcher only.
+  // Dec 22, 2026: +2 models (champion-201286, a-ipower-gxs11300r), same
+  // honest fields as the matcher — Champion 120V only, recoil only, not
+  // CARB, weight null (not stated on Champion's page); A-iPower maker-PDF
+  // gasoline-only / brushed-AVR / bonded-neutral configuration, Northern
+  // Tool's conflicting dual-fuel/inverter copy not used, $49.97 freight
+  // on top of $992.74, thin 18-rating base stated.
   // Dec 12, 2026: deal-watcher updates — 310CRK $491.71 -> $503.79
   // (Champion Values; eBay second option still sold out — no alt fields
   // on this entry); Jackery Explorer 2000 v2 solar bundle OUT OF STOCK
@@ -2345,6 +2351,34 @@
       specs: "1,024Wh LiFePO4 · 1,800W continuous on the listing (spec pages say 2,000W — conflict named) / 4,500W surge · 1,400W AC, about 46 minutes to full · 800W solar · under 20ms UPS · not expandable · 26.8 lb",
       link: "https://walmrt.us/4BQDoaJ",
       reviewUrl: "/reviews/oupes-mega-1-lite/"
+    }    ,
+    "champion-201286": {
+      name: "Champion 201286 — Portable Generator",
+      short: "Champion 201286",
+      price: 569, priceDisplay: "$569.00",
+      rating: "4.8 stars from 325 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3500, gasPeakW: 4375,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "up to 12 hours at 50% load",
+      noiseDba: 68, weightLb: null,
+      specs: "3,500 running / 4,375 starting watts, gasoline open frame · 212cc · 4.7 gal · recoil only · 120V ONLY — TT-30R RV + L5-30R locking + 5-20R duplex, no 240V · CO Shield · 68 dBA at 23 ft · weight not stated on Champion's page · EPA certified, NOT CARB compliant · 3-year limited warranty",
+      link: "https://walmrt.us/4BKUO8i",
+      reviewUrl: "/reviews/champion-201286/"
+    }    ,
+    "a-ipower-gxs11300r": {
+      name: "A-iPower GXS11300R — Portable Generator",
+      short: "GXS11300R",
+      price: 992.74, priceDisplay: "$992.74 (+ $49.97 freight)",
+      rating: "4.78 stars from 18 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 9000, gasPeakW: 11300,
+      propaneRunningW: null, propanePeakW: null,
+      runtime: "18 hours at 25% load",
+      noiseDba: 78, weightLb: 216,
+      specs: "9,000 running / 11,300 starting watts, gasoline ONLY per maker PDF · brushed AVR alternator, THD listed only as \"Standard\" — not an inverter · 459cc · 9.5 gal · recoil + electric + remote fob · 14-50R 50A 120/240V + L14-30R, L5-30R, GFCI duplex · bonded neutral — electrician must resolve before house hookup · CO sensor · 78 dB · 216 lb · EPA/CARB/PGMA per maker PDF · 3-year residential warranty per maker PDF (Northern Tool says 2 years — conflict flagged)",
+      link: "https://walmrt.us/4BMx4Ri",
+      reviewUrl: "/reviews/a-ipower-gxs11300r/"
     }
   };
 

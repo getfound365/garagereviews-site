@@ -353,6 +353,15 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // unverified. OUPES rosters the listing's 1,800W, not the 2,000W spec
 // pages. Sump, heater, snow, saunas and cabinets are KB + deal watcher
 // only. Roster now 144 models.
+// Dec 22, 2026: +2 models (champion-201286, a-ipower-gxs11300r).
+// Champion is 120V only (no 240V field to filter on), recoil only, not
+// CARB, and its weight is null — Champion's page sections opened do not
+// state one. Champion's 4,375 starting watts are used, not Walmart's
+// 4,500W surge claim. A-iPower rosters the maker PDF's gasoline-only,
+// brushed-AVR, bonded-neutral configuration; Northern Tool's dual-fuel /
+// inverter description of the same model contradicts it and is not used.
+// Its price is $992.74 plus a confirmed $49.97 freight charge. Roster
+// now 146 models.
 const ROSTER = [
   {
     id: "igen4500df",
@@ -4233,7 +4242,62 @@ const ROSTER = [
     link: "https://walmrt.us/4BQDoaJ",
     review_url: "/reviews/oupes-mega-1-lite/",
   },
+  {
+    id: "champion-201286",
+    name: "Champion 201286 — Portable Generator",
+    short: "Champion 201286",
+    price: 569,
+    price_display: "$569.00",
+    rating: "4.8 stars from 325 ratings",
+    rating_value: 4.8,
+    rating_count: 325,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "open-frame",
+    gas_peak_w: 4375,
+    gas_running_w: 3500,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "up to 12 hours at 50% load",
+    noise_dba: 68,
+    weight_lb: null, // weight not stated on the Champion page sections opened — never invent one
+    specs: "3,500 running / 4,375 starting watts, gasoline open frame · 212cc · 4.7 gal · recoil only · 120V ONLY — TT-30R RV + L5-30R locking + 5-20R duplex, no 240V · CO Shield · 68 dBA at 23 ft · weight not stated on Champion's page · EPA certified, NOT CARB compliant · 3-year limited warranty",
+    fit: "RV and cord-and-essentials backup at $569.00 — Champion rates it for a 15,000 BTU RV air conditioner and the TT-30R is a real RV outlet. It is 120V only (no well pump, no transfer switch, no house wiring) and recoil start only, and Champion's 4,375 starting watts are the figure used here, not Walmart's 4,500W surge claim. Northern Tool had the same model at $499.99 on Dec 22, 2026, $69.01 under Walmart — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4BKUO8i",
+    review_url: "/reviews/champion-201286/",
+  },
+  {
+    id: "a-ipower-gxs11300r",
+    name: "A-iPower GXS11300R — Portable Generator",
+    short: "GXS11300R",
+    price: 992.74,
+    price_display: "$992.74 (+ $49.97 freight)",
+    rating: "4.78 stars from 18 ratings",
+    rating_value: 4.78,
+    rating_count: 18,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "gas",
+    type: "open-frame",
+    gas_peak_w: 11300,
+    gas_running_w: 9000,
+    propane_peak_w: null,
+    propane_running_w: null,
+    runtime_h: "18 hours at 25% load",
+    noise_dba: 78,
+    weight_lb: 216,
+    specs: "9,000 running / 11,300 starting watts, gasoline ONLY per maker PDF · brushed AVR alternator, THD listed only as \"Standard\" — not an inverter · 459cc · 9.5 gal · recoil + electric + remote fob · 14-50R 50A 120/240V + L14-30R, L5-30R, GFCI duplex · bonded neutral — electrician must resolve before house hookup · CO sensor · 78 dB · 216 lb · EPA/CARB/PGMA per maker PDF · 3-year residential warranty per maker PDF (Northern Tool says 2 years — conflict flagged)",
+    fit: "50A home-backup headroom at $992.74 plus $49.97 freight ($1,042.71 delivered) — under Northern Tool's $1,169.99 even after freight. Buy it as the machine A-iPower documents: gasoline only, brushed AVR, and a bonded neutral a licensed electrician resolves before any interlock or transfer-switch hookup. Northern Tool's dual-fuel and inverter description of this model contradicts the maker PDF and is not used here. The rating base is thin — 4.78 stars from just 18 ratings — see the review.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4BMx4Ri",
+    review_url: "/reviews/a-ipower-gxs11300r/",
+  },
 ];
+
 
 
 // Effective running watts for a needs check: gas running watts for fuel
