@@ -59,7 +59,7 @@
     { name: "A-iPower GXS11300RT", url: "/reviews/a-ipower-gxs11300rt/", cat: "Generators", price: "$1,099.99" },
     { name: "Konner & Sohnen KS 6000iES CO", url: "/reviews/konner-sohnen-ks-6000ies-co/", cat: "Generators", price: "$849" },
     { name: "Westinghouse iGen5000c", url: "/reviews/westinghouse-igen5000c/", cat: "Generators", price: "$899" },
-    { name: "Pulsar PGX5250BiXCO", url: "/reviews/pulsar-pgx5250bixco/", cat: "Generators", price: "$469" },
+    { name: "Pulsar PGX5250BiXCO", url: "/reviews/pulsar-pgx5250bixco/", cat: "Generators", price: "$669" },
     { name: "Champion 5500W Dual Fuel RV Ready (201254)", url: "/reviews/champion-5500w-dual-fuel-rv-ready-201254/", cat: "Generators", price: "Out of stock" },
     { name: "DuroMax XP12000EH", url: "/reviews/duromax-xp12000eh/", cat: "Generators", price: "$1,298.90" },
     { name: "VTOMAN FlashSpeed 2400", url: "/reviews/vtoman-flashspeed-2400/", cat: "Power Stations", price: "$699.99" },

@@ -726,8 +726,8 @@
     "pecron-f1000lfp": {
       name: "PECRON F1000LFP — Portable Power Station",
       short: "F1000LFP",
-      price: 369, priceDisplay: "$369",
-      rating: "4.3 stars from 14 ratings",
+      price: 329, priceDisplay: "$329.00 (was $369.00)",
+      rating: "4.5 stars from 23 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1500, surgeW: 3000, batteryWh: 960,
       runtime: null,
@@ -1164,7 +1164,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 933.90, priceDisplay: "$933.90",
+      price: 933.84, priceDisplay: "$933.84",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1178,7 +1178,7 @@
     "vtoman-jump-600x": {
       name: "VTOMAN Jump 600X — Portable Power Station",
       short: "Jump 600X",
-      price: 229.99, priceDisplay: "$229.99",
+      price: 249.99, priceDisplay: "$249.99",
       rating: "4.1 stars from 76 ratings",
       stock: "In stock", inStock: true,
       continuousW: 600, surgeW: 1200, batteryWh: 299, // pattern label — title says 268.8Wh; contested
@@ -1342,30 +1342,30 @@
     "a-ipower-2300w": {
       name: "A-iPower 2300W — Portable Inverter Generator",
       short: "2300W",
-      price: 575, priceDisplay: "Out of stock Dec 21, 2026 — last buyable $575 (Dec 17, SALESNOW); the listing's $389.99 is a dead price, not a deal",
+      price: 573.65, priceDisplay: "$573.65",
       rating: "4.5 stars from 270 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2300,
       propaneRunningW: null, propanePeakW: null,
       runtime: "Up to 9 hours at 25% load",
       noiseDba: 61, weightLb: 40.8,
       specs: "2,300 peak / 1,800 running watts · 80cc · 61 dBA · 40.8 lb · up to 9 hours at 25% load · pure sine wave under 3% THD · CO Sensor Shutdown · parallel-ready, cables included · wheel kit",
-      link: null, // Dec 21, 2026: out of stock — tracked buy link removed
+      link: "https://walmrt.us/4AsNdLD", // Dec 22, 2026: restocked — tracked buy link restored
       reviewUrl: "/reviews/a-ipower-2300w-inverter-generator/"
     },
     "mr-heater-mhvfrd30ngt": {
       name: "Mr. Heater MHVFRD30NGT — 30,000 BTU Radiant Natural Gas Heater",
       short: "MHVFRD30NGT",
       type: "heater",
-      price: 229.99, priceDisplay: "$229.99",
+      price: 229.99, priceDisplay: "$229.99 last buyable — out of stock Dec 22, 2026 (the listing shows $212.00, a dead price)",
       rating: "4.44 stars from 86 reviews",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: null,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
       noiseDba: null, weightLb: null,
       specs: "30,000 BTU radiant natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · 99.9% efficiency · ODS shutoff · battery ignition · not approved for California or Canada",
-      link: "https://walmrt.us/4CyuzDo",
+      link: null, // Dec 22, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/mr-heater-30000-btu-radiant-natural-gas-heater/"
     },
     "firman-p03613": {
@@ -1891,8 +1891,8 @@
       name: "Jackery HomePower 3600 Plus — Portable Power Station",
       short: "HomePower 3600 Plus",
       price: 1899, priceDisplay: "$1,899.00",
-      rating: "5.0 stars from 3 ratings",
-      stock: "Out of stock", inStock: false,
+      rating: "5.0 stars from 4 ratings",
+      stock: "In stock", inStock: true,
       continuousW: 3600, surgeW: null, batteryWh: 3574,
       runtime: null,
       noiseDba: 0, weightLb: null,
@@ -2054,7 +2054,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 684.80, priceDisplay: "$684.80",
+      price: 684.92, priceDisplay: "$684.92",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
@@ -2153,7 +2153,7 @@
       name: "Reliance 510C \u2014 Pro/Tran 2 Transfer Switch",
       short: "Reliance 510C",
       type: "transfer-switch",
-      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 21, 2026, Toolboxsupply again; DuroMax Power held it the day before)",
+      price: 529, priceDisplay: "$529.00 (listed price only — out of stock at Walmart as of Dec 22, 2026, DuroMax Power again; Toolboxsupply held it the day before)",
       rating: "4.86 stars from 14 ratings",
       stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: null,
@@ -2223,29 +2223,29 @@
     "westinghouse-wgen10500tfc": {
       name: "Westinghouse WGen10500TFc — Tri-Fuel Generator",
       short: "WGen10500TFc",
-      price: 1249, priceDisplay: "$1,249.00",
+      price: 1249, priceDisplay: "$1,249.00 last buyable — out of stock Dec 22, 2026",
       rating: "4.8 stars from 49,102 ratings (variant-family pool)",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 10500, gasPeakW: 13500,
       propaneRunningW: 9500, propanePeakW: 12500,
       runtime: "9.5 hrs at 50% on gasoline (19 hrs at 25%); 7 hrs at 50% on propane",
       noiseDba: 74, weightLb: 230,
       specs: "Maker-rated 10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, 8,500 / 10,000 on natural gas, tri-fuel open frame · 500cc · 9.5 gal · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB",
-      link: "https://walmrt.us/3WbpTmH",
+      link: null, // Dec 22, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/westinghouse-wgen10500tfc/"
     }    ,
     "westinghouse-wgen10500dfc": {
       name: "Westinghouse WGen10500DFc — Dual Fuel Generator",
       short: "WGen10500DFc",
-      price: 1099, priceDisplay: "$1,099.00",
+      price: 1099, priceDisplay: "$1,099.00 last buyable — out of stock Dec 22, 2026",
       rating: "4.9 stars from 7,725 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 10500, gasPeakW: 13500,
       propaneRunningW: 9500, propanePeakW: 12500,
       runtime: null,
       noiseDba: 74, weightLb: 230,
       specs: "10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, dual fuel open frame · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB · no natural gas mode",
-      link: "https://walmrt.us/4kqWnm8",
+      link: null, // Dec 22, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/westinghouse-wgen10500dfc/"
     }    ,
     "sportsman-gen4000tri": {
@@ -2265,7 +2265,7 @@
     "pulsar-gx230n": {
       name: "Pulsar GX230N — Inverter Generator",
       short: "Pulsar GX230N",
-      price: 299.99, priceDisplay: "$299.99 (was $379.00, Dec 21, 2026 — caution pick)",
+      price: 299.00, priceDisplay: "$299.00 (was $379.00, Dec 22, 2026 — caution pick; seller Skytech)",
       rating: "4.4 stars from 322 ratings (pools disagree)",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2300,
@@ -2464,7 +2464,7 @@
     $("buy-rating").textContent = m.rating;
     $("buy-specs").textContent = m.specs + ".";
     var stockEl = $("buy-stock");
-    stockEl.textContent = m.stock + " — checked Dec 21, 2026";
+    stockEl.textContent = m.stock + " — checked Dec 22, 2026";
     stockEl.className = m.inStock ? "stock in" : "stock out";
     // No buy button for a plain out-of-stock unit (preorders keep theirs,
     // and an in-stock eBay alternative still shows below).
@@ -2590,7 +2590,7 @@
         "<li><strong>Let it cool before refueling.</strong> Never refuel a hot generator — shut it down, wait for it to cool, then fill the tank.</li>";
     }
 
-    $("plan-date").textContent = "Prices and stock checked Dec 21, 2026 — re-check the listing before you buy; prices can change.";
+    $("plan-date").textContent = "Prices and stock checked Dec 22, 2026 — re-check the listing before you buy; prices can change.";
   }
 
   var printBtn = $("print-btn");
