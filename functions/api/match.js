@@ -362,6 +362,13 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // inverter description of the same model contradicts it and is not used.
 // Its price is $992.74 plus a confirmed $49.97 freight charge. Roster
 // now 146 models.
+// Dec 23, 2026: +2 models (duromax-xp15000hx, champion-201297).
+// Champion 201297 is 120V only (no 240V), wireless remote start, CO Shield,
+// and its rating is the Walmart PDP display figure 4.69/13 (thin base; the
+// BV subset is 5.0/12 and is NOT used). DuroMax XP15000HX THD is a CONFLICT
+// (<5% per Outbound/GFO spec tables vs 12-20% per Northern Tool) — no single
+// THD figure is rostered anywhere; it is a conventional non-inverter unit,
+// EPA certified, NOT CARB. Roster now 148 models.
 const ROSTER = [
   {
     id: "igen4500df",
@@ -4296,7 +4303,62 @@ const ROSTER = [
     link: "https://walmrt.us/4BMx4Ri",
     review_url: "/reviews/a-ipower-gxs11300r/",
   },
+  {
+    id: "duromax-xp15000hx",
+    name: "DuroMax XP15000HX — Dual Fuel Portable Generator",
+    short: "XP15000HX",
+    price: 1899,
+    price_display: "$1,899.00",
+    rating: "4.78 stars from 223 ratings",
+    rating_value: 4.78,
+    rating_count: 223,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 15000,
+    gas_running_w: 12000,
+    propane_peak_w: 14250,
+    propane_running_w: 11400,
+    runtime_h: "12 hours at 50% load on gas, 8.5 hours at 50% load on propane (60 lb tank minimum suggested); 17.9 hours at 25% load on gas",
+    noise_dba: 78,
+    weight_lb: 345,
+    specs: "15,000 peak / 12,000 running watts on gas · 14,250 peak / 11,400 running on propane · 670cc · 13.2 gal · push-button electric + remote + recoil start · 14-50R 50A 120/240V transfer-switch-ready + L14-30R, L5-30R, 10x 5-20R GFCI · CO Alert · conventional non-inverter alternator — THD figures conflict between sources (<5% vs 12-20%), so no single THD figure is claimed and sensitive electronics need a caveat · 78 dB at 50% load · 345 lb · EPA certified, NOT CARB compliant",
+    fit: "Whole-house headroom at $1,899.00 — 12,000 running watts and a 50A 14-50R outlet for a transfer switch or interlock fitted by an electrician. Walmart is $600 under Northern Tool's $2,499.00, but not the cheapest ever seen ($1,709.10 at Fueled Outdoors on Nov 26, 2026). Conventional non-inverter power, 78 dB and 345 lb — plan for noise, weight, and a sensitive-electronics caveat. Owner reviews syndicated via Bazaarvoice praise outage and whole-house use most.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4k3yS1b",
+    review_url: "/reviews/duromax-xp15000hx/",
+  },
+  {
+    id: "champion-201297",
+    name: "Champion 201297 — Dual Fuel Portable Generator",
+    short: "Champion 201297",
+    price: 649,
+    price_display: "$649.00",
+    rating: "4.69 stars from 13 ratings",
+    rating_value: 4.69,
+    rating_count: 13,
+    stock: "in",
+    stock_display: "In stock",
+    fuel: "dual-fuel",
+    type: "open-frame",
+    gas_peak_w: 4375,
+    gas_running_w: 3500,
+    propane_peak_w: 3950,
+    propane_running_w: 3150,
+    runtime_h: "up to 14 hours at 50% load on gas, 10.5 hours at 50% load on propane (20 lb tank)",
+    noise_dba: 68,
+    weight_lb: 126, // per secondary spec records citing Champion's model page — not in the Champion page text fetched Dec 23, 2026
+    specs: "4,375 peak / 3,500 running watts on gas · 3,950 peak / 3,150 running on propane · 224cc · 4.7 gal · wireless remote start (up to 80 ft) + push-button electric start · 120V ONLY — TT-30R RV + L5-30R locking + 5-20R duplex, no 240V · CO Shield · 68 dBA at 23 ft · 126 lb per secondary spec records · EPA certified · 3-year limited warranty",
+    fit: "The wireless-remote sibling of the Champion 201286 at $649.00 — same 3,500 running watts, but dual fuel and a key-fob remote start up to 80 ft instead of recoil only, which is the reason to pick this one over the 201286. Still 120V only (no well pump, no transfer switch). Walmart dropped it $50 since Dec 22, 2026 and is $40.99 under Northern Tool's $689.99. Thin rating base — 4.69 stars from just 13 ratings on the Walmart PDP (the display figure used here) — so the average is early, not proven.",
+    status: "coming",
+    video: null,
+    link: "https://walmrt.us/4kuxbep",
+    review_url: "/reviews/champion-201297/",
+  },
 ];
+
 
 
 

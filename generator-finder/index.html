@@ -90,6 +90,20 @@
 .power-card{border-top:1px solid #627688;padding:.6rem 0}.power-card h4{margin:.3rem 0}.power-card p{margin:.35rem 0}
 .power-offer{display:inline-block;margin:.25rem .5rem .25rem 0;padding:.5rem .7rem;background:#ffdb82;color:#172331!important;border-radius:7px;font-weight:700}
 .power-battery li{margin:.45rem 0}.power-planner details{margin-top:1rem}
+</style>
+<style>
+.power-planner{border:1px solid #536474;border-radius:18px;padding:clamp(16px,4vw,30px);margin:1.3rem 0 2rem;background:#14202c;color:#f5f8fb}
+.power-planner-heading{display:flex;align-items:center;gap:14px}
+.power-planner-heading h2,.power-planner-heading p{margin:.15rem 0}
+.power-icon{display:grid;place-items:center;flex:0 0 56px;height:56px;background:#f9cf62;color:#192431;border-radius:14px;font:bold 42px/1 system-ui}
+.power-planner a{color:#ffdb82}.power-planner fieldset{margin:1rem 0;padding:12px;border:1px solid #627688;border-radius:10px}
+.power-fields,.power-loads,.power-custom-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:12px 0}
+.power-planner select,.power-planner input:not([type=checkbox]){display:block;width:100%;margin-top:5px;padding:8px;background:#0e1822;color:#fff;border:1px solid #72869a;border-radius:7px;box-sizing:border-box}
+.power-planner button{cursor:pointer}.power-planner button[type=button]{padding:.5rem .65rem;background:#263c4f;color:#fff;border:1px solid #72869a;border-radius:7px}
+.power-muted{color:#d1deeb;font-size:.92rem}.power-custom-row{align-items:end}
+.power-card{border-top:1px solid #627688;padding:.6rem 0}.power-card h4{margin:.3rem 0}.power-card p{margin:.35rem 0}
+.power-offer{display:inline-block;margin:.25rem .5rem .25rem 0;padding:.5rem .7rem;background:#ffdb82;color:#172331!important;border-radius:7px;font-weight:700}
+.power-battery li{margin:.45rem 0}.power-planner details{margin-top:1rem}
 </style></head>
 <body class="garage">
 <header class="site"><a class="brand" href="/">Garage <span>Reviews</span></a><p class="tagline">Honest gear reviews. No hype.</p><nav><a href="/">Home</a><a href="/compare/">Compare All</a><a href="/videos/">Videos</a><a href="/ask/">Ask Garage Reviews</a><a href="https://www.youtube.com/@garagereviews22">YouTube</a><a href="https://www.instagram.com/garagereviews22/">Instagram</a><a href="https://www.pinterest.com/garagereviews22/">Pinterest</a></nav></header>
@@ -99,6 +113,48 @@
 <p class="disclosure-top">Links on this page are paid links. If you buy through them, Garage Reviews may earn a commission at no extra cost to you.</p>
 <p class="quiz-note">116 models in the roster so far — specs verified from the listing. This finder grows as we review more, one video a day.</p>
 
+
+<section class="power-planner" aria-labelledby="power-planner-title">
+  <div class="power-planner-heading">
+    <span class="power-icon" aria-hidden="true">ϟ</span>
+    <div><h2 id="power-planner-title">Will it run what you need?</h2>
+    <p>Size your outage essentials, check a generator you already own, or compare two models on the fuel you plan to use.</p></div>
+  </div>
+  <p>Start with typical loads or enter the watts from your equipment. We show our assumptions and link the manufacturer ratings behind each match. No account required.</p>
+  <form id="power-plan-form">
+    <fieldset>
+      <legend>What do you want to keep running?</legend>
+      <div class="power-loads">
+        <label><input type="checkbox" name="appliance" value="fridge"> Refrigerator</label>
+        <label><input type="checkbox" name="appliance" value="freezer"> Freezer</label>
+        <label><input type="checkbox" name="appliance" value="sump"> Sump pump (⅓ HP)</label>
+      </div>
+      <p class="power-muted">Each preset counts one appliance. For different equipment or multiple units, add the actual loads below.</p>
+      <div id="power-custom"></div>
+      <button type="button" id="power-add">+ Add a load by wattage</button>
+    </fieldset>
+    <div class="power-fields">
+      <label>Fuel <select name="fuel"><option value="gasoline">Gasoline</option><option value="propane">Propane</option></select></label>
+      <label>Connection <select name="connection"><option value="direct">Plug directly into generator</option><option value="circuits">Home circuits or unsure</option></select></label>
+      <label>Generator you own or want to check <select name="owned"><option value="">Select a model (optional)</option></select></label>
+      <label>Compare with another generator <select name="compare"><option value="">Select a model (optional)</option></select></label>
+    </div>
+    <button type="submit" class="quiz-submit">Check my backup plan</button>
+  </form>
+  <div id="power-plan-result" aria-live="polite" hidden></div>
+  <p class="power-muted"><a href="https://www.championpowerequipment.com/generator-wattage-chart/">Appliance estimate source</a> · <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center">Generator safety</a></p>
+  <details>
+    <summary>Shopping for battery backup instead?</summary>
+    <p>Compare these EcoFlow power stations separately. Battery runtime depends on usable capacity and your appliance load over time.</p>
+    <ul class="power-battery">
+      <li><strong>EcoFlow DELTA 3 Max</strong> <a href="/reviews/ecoflow-delta-3-max/">Read review</a> · <a rel="sponsored noopener" href="https://www.awin1.com/cread.php?awinmid=59181&amp;awinaffid=3162280&amp;ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fecoflow-delta-3-max-portable-power-station-2048wh">Check price at EcoFlow</a></li>
+      <li><strong>EcoFlow DELTA 3 Classic</strong> <a href="/reviews/ecoflow-delta-3-classical-1000/">Read review</a> · <a rel="sponsored noopener" href="https://www.awin1.com/cread.php?awinmid=59181&amp;awinaffid=3162280&amp;ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fdelta-3-classic-portable-power-station">Check price at EcoFlow</a></li>
+      <li><strong>EcoFlow RIVER 2 Pro</strong> <a href="/reviews/ecoflow-river-2-pro/">Read review</a> · <a rel="sponsored noopener" href="https://www.awin1.com/cread.php?awinmid=59181&amp;awinaffid=3162280&amp;ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Friver-2-pro-portable-power-station">Check preorder availability at EcoFlow</a></li>
+    </ul>
+    <p class="power-muted">Garage Reviews may earn a commission through these links. Check current price and availability at EcoFlow.</p>
+  </details>
+</section>
+<h2>Browse by budget and use</h2>
 
 <section class="power-planner" aria-labelledby="power-planner-title">
   <div class="power-planner-heading">
@@ -518,6 +574,12 @@
   // base stated. (The ChatGPT power-planner module scripts in this file
   // carry their own separate 5-model list and were not rostered into,
   // following the Dec 21 precedent.)
+  // Dec 23, 2026: +2 models (duromax-xp15000hx, champion-201297), same
+  // honest fields as the matcher — Champion 120V only, wireless remote,
+  // PDP rating 4.69/13 thin base (BV 5.0/12 not used); DuroMax THD conflict
+  // (<5% vs 12-20%) — no single THD figure rostered, conventional
+  // non-inverter, EPA only / NOT CARB. MODELS only — the separate
+  // power-planner 5-model list is not rostered into (Dec 21/22 precedent).
   var MODELS = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -2124,6 +2186,28 @@
       stock: "In stock",
       video: null,
       link: "https://walmrt.us/4BMx4Ri"
+    }    ,
+    "duromax-xp15000hx": {
+      name: "DuroMax XP15000HX — Dual Fuel Portable Generator",
+      price: "$1,899.00",
+      rating: "4.78 stars from 223 ratings",
+      specs: "15,000 peak / 12,000 running watts on gas · 14,250 peak / 11,400 running on propane · 670cc · 13.2 gal · push-button electric + remote + recoil start · 14-50R 50A 120/240V transfer-switch-ready + L14-30R, L5-30R, 10x 5-20R GFCI · CO Alert · conventional non-inverter alternator — THD figures conflict between sources (<5% vs 12-20%), so no single THD figure is claimed and sensitive electronics need a caveat · 78 dB at 50% load · 345 lb · EPA certified, NOT CARB compliant",
+      fit: "Whole-house headroom at $1,899.00 — 12,000 running watts and a 50A 14-50R outlet for a transfer switch or interlock fitted by an electrician. Walmart is $600 under Northern Tool's $2,499.00, but not the cheapest ever seen ($1,709.10 at Fueled Outdoors on Nov 26, 2026). Conventional non-inverter power, 78 dB and 345 lb — plan for noise, weight, and a sensitive-electronics caveat. Owner reviews syndicated via Bazaarvoice praise outage and whole-house use most.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://walmrt.us/4k3yS1b"
+    }    ,
+    "champion-201297": {
+      name: "Champion 201297 — Dual Fuel Portable Generator",
+      price: "$649.00",
+      rating: "4.69 stars from 13 ratings",
+      specs: "4,375 peak / 3,500 running watts on gas · 3,950 peak / 3,150 running on propane · 224cc · 4.7 gal · wireless remote start (up to 80 ft) + push-button electric start · 120V ONLY — TT-30R RV + L5-30R locking + 5-20R duplex, no 240V · CO Shield · 68 dBA at 23 ft · 126 lb per secondary spec records · EPA certified · 3-year limited warranty",
+      fit: "The wireless-remote sibling of the Champion 201286 at $649.00 — same 3,500 running watts, but dual fuel and a key-fob remote start up to 80 ft instead of recoil only, which is the reason to pick this one over the 201286. Still 120V only (no well pump, no transfer switch). Walmart dropped it $50 since Dec 22, 2026 and is $40.99 under Northern Tool's $689.99. Thin rating base — 4.69 stars from just 13 ratings on the Walmart PDP (the display figure used here) — so the average is early, not proven.",
+      status: "coming",
+      stock: "In stock",
+      video: null,
+      link: "https://walmrt.us/4kuxbep"
     }
   };
 
@@ -2207,6 +2291,141 @@
 <script src="/generator-finder/matcher.js"></script>
 <script src="/click-track.js" defer></script>
 <script type="module">
+const models=[{"id":"champion-4000w-dual-fuel-inverter-201050","gasoline":[3000,4000],"propane":[2700,4000],"source":"https://www.championpowerequipment.com/product/201050-4000w-dual-fuel-inverter/","model":"champion-4000w-dual-fuel-inverter-201050","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-4000w-dual-fuel-inverter-201050/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201050"},{"id":"champion-201319-4500w-dual-fuel-inverter","gasoline":[3500,4500],"propane":[3150,4500],"source":"https://www.championpowerequipment.com/product/201319-4500w-electric-start-dual-fuel-inverter/","model":"champion-201319-4500w-dual-fuel-inverter","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B0CPT83MTV?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-201319-4500w-dual-fuel-inverter/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201319"},{"id":"westinghouse-igen4500df","gasoline":[3700,4500],"propane":[3330,4050],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen4500DF_manual_web.pdf","model":"westinghouse-igen4500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B09LR9WLLP?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen4500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse iGen4500DF"},{"model":"westinghouse-igen5000c","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen5000c/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","id":"westinghouse-igen5000c","gasoline":[3900,5000],"propane":null,"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen5000c_manual_web.pdf","title":"Westinghouse iGen5000c"},{"id":"westinghouse-wgen9500df","gasoline":[9500,12500],"propane":[8500,11200],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/WGen9500DF_manual_web.pdf","model":"westinghouse-wgen9500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B07Q1DLKBG?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-wgen9500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse WGen9500DF"}];
+const presets={
+  fridge:{name:"Refrigerator",running:[150,400],peak:[800,1200]},
+  freezer:{name:"Freezer",running:[100,500],peak:[500,1000]},
+  sump:{name:"Sump pump (⅓ HP)",running:[500,800],peak:[1000,1600]}
+};
+function planTotals(loads){
+  const sum=(field,index)=>loads.reduce((total,load)=>total+load[field][index],0);
+  return {running:[sum("running",0),sum("running",1)],peak:[sum("peak",0),sum("peak",1)]};
+}
+function capacityStatus(model,fuel,totals){
+  const rating=model[fuel];
+  if(!rating)return "Fuel unsupported";
+  if(rating[0]>=totals.running[1] && rating[1]>=totals.peak[1])return "Meets the wattage estimate";
+  if(rating[0]<totals.running[0] || rating[1]<totals.peak[0])return "Falls short on wattage";
+  return "Confirm exact appliance watts";
+}
+const form=document.querySelector("#power-plan-form");
+const custom=document.querySelector("#power-custom");
+const result=document.querySelector("#power-plan-result");
+const numberFormat=new Intl.NumberFormat("en-US");
+const watts=n=>numberFormat.format(n)+" W";
+const range=values=>values[0]===values[1]?watts(values[0]):numberFormat.format(values[0])+"–"+watts(values[1]);
+function element(tag,value,className){
+  const node=document.createElement(tag);
+  if(value)node.textContent=value;
+  if(className)node.className=className;
+  return node;
+}
+function link(label,url,affiliate=false){
+  const node=element("a",label,affiliate?"power-offer":"");
+  node.href=url;
+  if(affiliate)node.rel="sponsored noopener";
+  return node;
+}
+for(const field of [form.elements.owned,form.elements.compare]){
+  for(const model of models)field.add(new Option(model.title,model.id));
+}
+document.querySelector("#power-add").addEventListener("click",()=>{
+  if(custom.children.length>=12)return;
+  const row=element("div","","power-custom-row");
+  for(const [name,label,type] of [["name","Appliance","text"],["running","Running watts","number"],["peak","Total startup watts","number"]]){
+    const wrapper=element("label",label);
+    const input=element("input");
+    input.dataset.field=name;
+    input.type=type;
+    input.required=true;
+    if(type==="number"){input.min="1";input.max="100000";input.step="1";}
+    else input.maxLength=60;
+    wrapper.append(input);
+    row.append(wrapper);
+  }
+  const remove=element("button","Remove load");
+  remove.type="button";
+  remove.addEventListener("click",()=>{row.remove();document.querySelector("#power-add").focus();});
+  row.append(remove);
+  custom.append(row);
+  row.querySelector("input").focus();
+});
+function modelCard(model,fuel,totals,allowBuy){
+  const card=element("div","","power-card");
+  const status=capacityStatus(model,fuel,totals);
+  const rating=model[fuel];
+  card.append(element("h4",model.title+" · "+status));
+  if(rating){
+    card.append(element("p",watts(rating[0])+" running · "+watts(rating[1])+" peak on "+fuel+". Margin against the high estimate: "+watts(rating[0]-totals.running[1])+" running and "+watts(rating[1]-totals.peak[1])+" peak."));
+  }
+  if(allowBuy && status==="Meets the wattage estimate"){
+    for(const offer of model.buy_options)card.append(link(offer.label,offer.url,true));
+  }
+  const details=element("p");
+  details.append(link("Garage Reviews review",model.review.url)," · ",link("Manufacturer ratings",model.source));
+  card.append(details);
+  return card;
+}
+form.addEventListener("submit",event=>{
+  event.preventDefault();
+  result.hidden=false;
+  result.replaceChildren();
+  const data=new FormData(form);
+  const loads=data.getAll("appliance").map(key=>presets[key]);
+  for(const row of custom.children){
+    const name=row.querySelector('[data-field="name"]').value.trim();
+    const running=Number(row.querySelector('[data-field="running"]').value);
+    const peak=Number(row.querySelector('[data-field="peak"]').value);
+    if(!name || peak<running){
+      result.append(element("p","Enter a load name and total startup watts at least as high as running watts. For a load without a startup surge, enter the same value twice."));
+      return;
+    }
+    loads.push({name,running:[running,running],peak:[peak,peak]});
+  }
+  if(!loads.length){result.append(element("p","Select an appliance or add a load to get started."));return;}
+  const totals=planTotals(loads);
+  const fuel=data.get("fuel");
+  const direct=data.get("connection")==="direct";
+  result.append(element("h3","Your outage plan"),element("p",range(totals.running)+" running · "+range(totals.peak)+" if starts overlap"));
+  result.append(element("p",loads.map(load=>load.name).join(", ")));
+  if(data.getAll("appliance").length)result.append(element("p","Preset ranges are estimates. Use your appliance manual or label to confirm the actual running and startup demand."));
+  const owned=models.find(model=>model.id===data.get("owned"));
+  const compare=models.find(model=>model.id===data.get("compare"));
+  if(!direct){
+    result.append(element("p","For home circuits, have an electrician verify load voltage, outlet and transfer equipment compatibility. Confirm exact specs for well pumps or central AC."));
+  }else{
+    result.append(element("p","Check equipment voltage and the individual generator outlet limits before buying. Run portable generators outdoors only, at least 20 feet from homes with exhaust facing away."));
+    const selected=[owned,compare].filter((model,index,items)=>model && items.indexOf(model)===index);
+    if(selected.length){
+      result.append(element("h3",selected.length===2?"Compare your selections":"Check your selected generator"));
+      for(const model of selected)result.append(modelCard(model,fuel,totals,model!==owned));
+    }
+    const covered=owned && capacityStatus(owned,fuel,totals)==="Meets the wattage estimate";
+    const uncertain=owned && capacityStatus(owned,fuel,totals)==="Confirm exact appliance watts";
+    if(covered)result.append(element("p","Your existing model meets the estimated wattage. Check its outlet limits before putting the plan into use."));
+    else if(uncertain)result.append(element("p","Confirm the actual appliance ratings before deciding whether you need a replacement."));
+    else if(!compare){
+      const picks=models.filter(model=>capacityStatus(model,fuel,totals)==="Meets the wattage estimate").slice(0,2);
+      result.append(element("h3","Generators to consider"));
+      if(!picks.length)result.append(element("p","The verified shortlist has no match for this estimate."));
+      for(const model of picks)result.append(modelCard(model,fuel,totals,true));
+    }
+    if(result.querySelector(".power-offer"))result.append(element("p","Garage Reviews may earn a commission. Check current price and availability at the retailer.","power-muted"));
+  }
+  const download=element("button","Download my outage plan");
+  download.type="button";
+  download.addEventListener("click",()=>{
+    const file=new Blob([result.innerText.replace(download.textContent,"").trim()],{type:"text/plain;charset=utf-8"});
+    const url=URL.createObjectURL(file);
+    const anchor=document.createElement("a");
+    anchor.href=url;
+    anchor.download="garage-reviews-outage-plan.txt";
+    anchor.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  result.append(download);
+});
+</script><script type="module">
 const models=[{"id":"champion-4000w-dual-fuel-inverter-201050","gasoline":[3000,4000],"propane":[2700,4000],"source":"https://www.championpowerequipment.com/product/201050-4000w-dual-fuel-inverter/","model":"champion-4000w-dual-fuel-inverter-201050","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-4000w-dual-fuel-inverter-201050/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201050"},{"id":"champion-201319-4500w-dual-fuel-inverter","gasoline":[3500,4500],"propane":[3150,4500],"source":"https://www.championpowerequipment.com/product/201319-4500w-electric-start-dual-fuel-inverter/","model":"champion-201319-4500w-dual-fuel-inverter","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B0CPT83MTV?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-201319-4500w-dual-fuel-inverter/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201319"},{"id":"westinghouse-igen4500df","gasoline":[3700,4500],"propane":[3330,4050],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen4500DF_manual_web.pdf","model":"westinghouse-igen4500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B09LR9WLLP?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen4500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse iGen4500DF"},{"model":"westinghouse-igen5000c","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen5000c/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","id":"westinghouse-igen5000c","gasoline":[3900,5000],"propane":null,"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen5000c_manual_web.pdf","title":"Westinghouse iGen5000c"},{"id":"westinghouse-wgen9500df","gasoline":[9500,12500],"propane":[8500,11200],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/WGen9500DF_manual_web.pdf","model":"westinghouse-wgen9500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B07Q1DLKBG?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-wgen9500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse WGen9500DF"}];
 const presets={
   fridge:{name:"Refrigerator",running:[150,400],peak:[800,1200]},

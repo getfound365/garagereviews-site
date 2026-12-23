@@ -270,6 +270,11 @@
   // Skytech (no seller field here; still out, GD10KBN unchanged at $999).
   // Jackery Explorer 1000 v2 stays preorder. Prices/stock as of Dec 20, 2026.
   // Dec 21, 2026: deal-watcher — A-iPower 2300W and EcoFlow Smart Generator 3000 OUT OF STOCK (links removed, link: null; the A-iPower's $389.99 listing price is dead, last buyable $575); Jackery 2000 v2 12V bundle back IN STOCK at $999.00 with its own tracked link restored (it flips: out Dec 6, back Dec 8, out Dec 20, back today). GXS7600iRD $1,499.99, GX230N $299.99, Champion 201323 $684.80, BLUETTI dead-listing figures moved (Elite 30 V2 $299.99, Elite 200 mini $849, Elite 10 $149.99, Elite 100 Mini $399; AC70 itself still $549 OOS), DELTA 3 Max was-price gone, G12KBN seller ChiChat. VEVOR 50A out of stock again; UL/ETL hold stands, still held out. Jackery 1000 v2 stays PREORDER.
+  // Dec 23, 2026: +2 models (duromax-xp15000hx, champion-201297), same
+  // honest fields as the matcher — Champion 120V only, wireless remote,
+  // PDP rating 4.69/13 thin base (BV 5.0/12 not used), weight per secondary
+  // records; DuroMax THD conflict (<5% vs 12-20%) — no single THD figure
+  // rostered, conventional non-inverter, EPA only / NOT CARB.
   var ROSTER = {
     igen4500df: {
       name: "Westinghouse iGen4500DF — Dual Fuel Inverter Generator",
@@ -2379,6 +2384,34 @@
       specs: "9,000 running / 11,300 starting watts, gasoline ONLY per maker PDF · brushed AVR alternator, THD listed only as \"Standard\" — not an inverter · 459cc · 9.5 gal · recoil + electric + remote fob · 14-50R 50A 120/240V + L14-30R, L5-30R, GFCI duplex · bonded neutral — electrician must resolve before house hookup · CO sensor · 78 dB · 216 lb · EPA/CARB/PGMA per maker PDF · 3-year residential warranty per maker PDF (Northern Tool says 2 years — conflict flagged)",
       link: "https://walmrt.us/4BMx4Ri",
       reviewUrl: "/reviews/a-ipower-gxs11300r/"
+    }    ,
+    "duromax-xp15000hx": {
+      name: "DuroMax XP15000HX — Dual Fuel Portable Generator",
+      short: "XP15000HX",
+      price: 1899, priceDisplay: "$1,899.00",
+      rating: "4.78 stars from 223 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 12000, gasPeakW: 15000,
+      propaneRunningW: 11400, propanePeakW: 14250,
+      runtime: "12 hours at 50% load on gas, 8.5 hours at 50% load on propane (60 lb tank minimum suggested); 17.9 hours at 25% load on gas",
+      noiseDba: 78, weightLb: 345,
+      specs: "15,000 peak / 12,000 running watts on gas · 14,250 peak / 11,400 running on propane · 670cc · 13.2 gal · push-button electric + remote + recoil start · 14-50R 50A 120/240V transfer-switch-ready + L14-30R, L5-30R, 10x 5-20R GFCI · CO Alert · conventional non-inverter alternator — THD figures conflict between sources (<5% vs 12-20%), so no single THD figure is claimed and sensitive electronics need a caveat · 78 dB at 50% load · 345 lb · EPA certified, NOT CARB compliant",
+      link: "https://walmrt.us/4k3yS1b",
+      reviewUrl: "/reviews/duromax-xp15000hx/"
+    }    ,
+    "champion-201297": {
+      name: "Champion 201297 — Dual Fuel Portable Generator",
+      short: "Champion 201297",
+      price: 649, priceDisplay: "$649.00",
+      rating: "4.69 stars from 13 ratings",
+      stock: "In stock", inStock: true,
+      gasRunningW: 3500, gasPeakW: 4375,
+      propaneRunningW: 3150, propanePeakW: 3950,
+      runtime: "up to 14 hours at 50% load on gas, 10.5 hours at 50% load on propane (20 lb tank)",
+      noiseDba: 68, weightLb: 126,
+      specs: "4,375 peak / 3,500 running watts on gas · 3,950 peak / 3,150 running on propane · 224cc · 4.7 gal · wireless remote start (up to 80 ft) + push-button electric start · 120V ONLY — TT-30R RV + L5-30R locking + 5-20R duplex, no 240V · CO Shield · 68 dBA at 23 ft · 126 lb per secondary spec records · EPA certified · 3-year limited warranty",
+      link: "https://walmrt.us/4kuxbep",
+      reviewUrl: "/reviews/champion-201297/"
     }
   };
 

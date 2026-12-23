@@ -330,6 +330,8 @@ const PAGES = [
   { file: 'reviews/newage-bold-7-piece-54871/index.html', url: 'https://garagereviews.us/reviews/newage-bold-7-piece-54871/', title: 'NewAge Bold 7-Piece Garage Cabinet Set 54871 Review' },
   { file: 'reviews/champion-201286/index.html', url: 'https://garagereviews.us/reviews/champion-201286/', title: 'Champion 201286 Portable Generator Review' },
   { file: 'reviews/a-ipower-gxs11300r/index.html', url: 'https://garagereviews.us/reviews/a-ipower-gxs11300r/', title: 'A-iPower GXS11300R Portable Generator Review' },
+  { file: 'reviews/duromax-xp15000hx/index.html', url: 'https://garagereviews.us/reviews/duromax-xp15000hx/', title: 'DuroMax XP15000HX Portable Generator Review' },
+  { file: 'reviews/champion-201297/index.html', url: 'https://garagereviews.us/reviews/champion-201297/', title: 'Champion 201297 Portable Generator Review' },
 ];
 
 
