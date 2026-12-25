@@ -406,7 +406,7 @@
     ai4000s: {
       name: "Aceup Energy AI4000S — Inverter Generator",
       short: "AI4000S",
-      price: 378.88, priceDisplay: "$378.88",
+      price: 458.99, priceDisplay: "$458.99",
       rating: "4.2 stars from 180 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4000, // listing states 3,200 running watts; manual states 3,400
@@ -802,7 +802,7 @@
     "bailibatt-2000w": {
       name: "Bailibatt 2000W — Portable Power Station",
       short: "Bailibatt 2000W",
-      price: 659.99, priceDisplay: "$659.99",
+      price: 739.99, priceDisplay: "$739.99",
       rating: "4.1 stars from 12 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2000, surgeW: 4000, batteryWh: null, // Wh capacity NOT stated on the listing — never compute it
@@ -1496,7 +1496,7 @@
       name: "Mr. Heater MHVFBF30LPT — 30,000 BTU Blue Flame Propane Heater",
       short: "MHVFBF30LPT",
       type: "heater",
-      price: 265.41, priceDisplay: "$265.41",
+      price: 269.99, priceDisplay: "$269.99",
       rating: "4.4 stars from 1,070 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1667,7 +1667,7 @@
     "genmax-gm6000ied": {
       name: "Genmax GM6000iED — Dual-Fuel Inverter Generator",
       short: "GM6000iED",
-      price: 1214.69, priceDisplay: "$1,214.69",
+      price: 1182.40, priceDisplay: "$1,182.40",
       rating: "No ratings yet",
       stock: "In stock", inStock: true,
       gasRunningW: 5250, gasPeakW: 6000,
@@ -1750,7 +1750,7 @@
     "solarplay-q2501-2-pack": {
       name: "SolarPlay Q2501 2-Pack — Portable Power Station",
       short: "Q2501 2-Pack",
-      price: 918.97, priceDisplay: "$918.97",
+      price: 799.00, priceDisplay: "$799.00",
       rating: "4.2 stars from 178 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 4800, batteryWh: 2160,
@@ -1982,7 +1982,7 @@
     "pulsar-gl760bn": {
       name: "Pulsar GL760BN — Dual-Fuel Inverter Generator",
       short: "GL760BN",
-      price: 999, priceDisplay: "$999.00",
+      price: 1199.99, priceDisplay: "$1,199.99",
       rating: "4.4 stars from 319 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 5800, gasPeakW: 7600,
@@ -1996,7 +1996,7 @@
     "champion-8000w-wireless-remote-start": {
       name: "Champion 201506 — 8,000W Wireless Remote Start Generator",
       short: "Champion 201506",
-      price: 999, priceDisplay: "Last $999.00 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
+      price: 1199.99, priceDisplay: "Last $1,199.99 (Dec 18, 2026) — out of stock Dec 19, 2026, no price shown",
       rating: "4.9 stars from 83 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 8000, gasPeakW: 10000,
@@ -2065,7 +2065,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 706.36, priceDisplay: "$706.36",
+      price: 684.92, priceDisplay: "$684.92",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
@@ -2093,7 +2093,7 @@
     "kingchii-4500w-inverter-generator": {
       name: "KingChii 4500W \u2014 Inverter Generator",
       short: "KingChii 4500W",
-      price: 266.99, priceDisplay: "$266.99",
+      price: 308.99, priceDisplay: "$308.99",
       rating: "4.3 stars from 299 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3600, gasPeakW: 4500,
@@ -2149,7 +2149,7 @@
     "nexpow-2250w-inverter-generator": {
       name: "NEXPOW 2250W \u2014 Inverter Generator",
       short: "NEXPOW 2250W",
-      price: 259.98, priceDisplay: "$259.98",
+      price: 299.99, priceDisplay: "$299.99",
       rating: "4.2 stars from 686 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2250,
@@ -2220,7 +2220,7 @@
     "efurden-4200w-inverter-generator": {
       name: "Efurden EDOG12-MM 4200W — Inverter Generator",
       short: "Efurden 4200W",
-      price: 369.99, priceDisplay: "$369.99",
+      price: 379.97, priceDisplay: "$379.97",
       rating: "4.6 stars from 118 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4200,
@@ -2276,7 +2276,7 @@
     "pulsar-gx230n": {
       name: "Pulsar GX230N — Inverter Generator",
       short: "Pulsar GX230N",
-      price: 299.99, priceDisplay: "$299.99 (was $379.00, Dec 24, 2026 — caution pick; seller Explorer Bear)",
+      price: 299.00, priceDisplay: "$299.00 (was $379.00, Dec 24, 2026 — caution pick; seller Explorer Bear)",
       rating: "4.4 stars from 322 ratings (pools disagree)",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2300,
@@ -2347,7 +2347,7 @@
     "oupes-mega-1-lite": {
       name: "OUPES Mega 1 Lite — Portable Power Station",
       short: "OUPES Mega 1 Lite",
-      price: 394.87, priceDisplay: "$394.87 (was $489)",
+      price: 419.00, priceDisplay: "$419.00 (was $489)",
       rating: "4.3 stars from 180 ratings",
       stock: "In stock", inStock: true,
       continuousW: 1800, surgeW: 4500, batteryWh: 1024,

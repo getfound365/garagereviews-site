@@ -118,6 +118,20 @@
 .power-card{border-top:1px solid #627688;padding:.6rem 0}.power-card h4{margin:.3rem 0}.power-card p{margin:.35rem 0}
 .power-offer{display:inline-block;margin:.25rem .5rem .25rem 0;padding:.5rem .7rem;background:#ffdb82;color:#172331!important;border-radius:7px;font-weight:700}
 .power-battery li{margin:.45rem 0}.power-planner details{margin-top:1rem}
+</style>
+<style>
+.power-planner{border:1px solid #536474;border-radius:18px;padding:clamp(16px,4vw,30px);margin:1.3rem 0 2rem;background:#14202c;color:#f5f8fb}
+.power-planner-heading{display:flex;align-items:center;gap:14px}
+.power-planner-heading h2,.power-planner-heading p{margin:.15rem 0}
+.power-icon{display:grid;place-items:center;flex:0 0 56px;height:56px;background:#f9cf62;color:#192431;border-radius:14px;font:bold 42px/1 system-ui}
+.power-planner a{color:#ffdb82}.power-planner fieldset{margin:1rem 0;padding:12px;border:1px solid #627688;border-radius:10px}
+.power-fields,.power-loads,.power-custom-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:12px 0}
+.power-planner select,.power-planner input:not([type=checkbox]){display:block;width:100%;margin-top:5px;padding:8px;background:#0e1822;color:#fff;border:1px solid #72869a;border-radius:7px;box-sizing:border-box}
+.power-planner button{cursor:pointer}.power-planner button[type=button]{padding:.5rem .65rem;background:#263c4f;color:#fff;border:1px solid #72869a;border-radius:7px}
+.power-muted{color:#d1deeb;font-size:.92rem}.power-custom-row{align-items:end}
+.power-card{border-top:1px solid #627688;padding:.6rem 0}.power-card h4{margin:.3rem 0}.power-card p{margin:.35rem 0}
+.power-offer{display:inline-block;margin:.25rem .5rem .25rem 0;padding:.5rem .7rem;background:#ffdb82;color:#172331!important;border-radius:7px;font-weight:700}
+.power-battery li{margin:.45rem 0}.power-planner details{margin-top:1rem}
 </style></head>
 <body class="garage">
 <header class="site"><a class="brand" href="/">Garage <span>Reviews</span></a><p class="tagline">Honest gear reviews. No hype.</p><nav><a href="/">Home</a><a href="/compare/">Compare All</a><a href="/videos/">Videos</a><a href="/ask/">Ask Garage Reviews</a><a href="https://www.youtube.com/@garagereviews22">YouTube</a><a href="https://www.instagram.com/garagereviews22/">Instagram</a><a href="https://www.pinterest.com/garagereviews22/">Pinterest</a></nav></header>
@@ -127,6 +141,48 @@
 <p class="disclosure-top">Links on this page are paid links. If you buy through them, Garage Reviews may earn a commission at no extra cost to you.</p>
 <p class="quiz-note">116 models in the roster so far — specs verified from the listing. This finder grows as we review more, one video a day.</p>
 
+
+<section class="power-planner" aria-labelledby="power-planner-title">
+  <div class="power-planner-heading">
+    <span class="power-icon" aria-hidden="true">ϟ</span>
+    <div><h2 id="power-planner-title">Will it run what you need?</h2>
+    <p>Size your outage essentials, check a generator you already own, or compare two models on the fuel you plan to use.</p></div>
+  </div>
+  <p>Start with typical loads or enter the watts from your equipment. We show our assumptions and link the manufacturer ratings behind each match. No account required.</p>
+  <form id="power-plan-form">
+    <fieldset>
+      <legend>What do you want to keep running?</legend>
+      <div class="power-loads">
+        <label><input type="checkbox" name="appliance" value="fridge"> Refrigerator</label>
+        <label><input type="checkbox" name="appliance" value="freezer"> Freezer</label>
+        <label><input type="checkbox" name="appliance" value="sump"> Sump pump (⅓ HP)</label>
+      </div>
+      <p class="power-muted">Each preset counts one appliance. For different equipment or multiple units, add the actual loads below.</p>
+      <div id="power-custom"></div>
+      <button type="button" id="power-add">+ Add a load by wattage</button>
+    </fieldset>
+    <div class="power-fields">
+      <label>Fuel <select name="fuel"><option value="gasoline">Gasoline</option><option value="propane">Propane</option></select></label>
+      <label>Connection <select name="connection"><option value="direct">Plug directly into generator</option><option value="circuits">Home circuits or unsure</option></select></label>
+      <label>Generator you own or want to check <select name="owned"><option value="">Select a model (optional)</option></select></label>
+      <label>Compare with another generator <select name="compare"><option value="">Select a model (optional)</option></select></label>
+    </div>
+    <button type="submit" class="quiz-submit">Check my backup plan</button>
+  </form>
+  <div id="power-plan-result" aria-live="polite" hidden></div>
+  <p class="power-muted"><a href="https://www.championpowerequipment.com/generator-wattage-chart/">Appliance estimate source</a> · <a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center">Generator safety</a></p>
+  <details>
+    <summary>Shopping for battery backup instead?</summary>
+    <p>Compare these EcoFlow power stations separately. Battery runtime depends on usable capacity and your appliance load over time.</p>
+    <ul class="power-battery">
+      <li><strong>EcoFlow DELTA 3 Max</strong> <a href="/reviews/ecoflow-delta-3-max/">Read review</a> · <a rel="sponsored noopener" href="https://www.awin1.com/cread.php?awinmid=59181&amp;awinaffid=3162280&amp;ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fecoflow-delta-3-max-portable-power-station-2048wh">Check price at EcoFlow</a></li>
+      <li><strong>EcoFlow DELTA 3 Classic</strong> <a href="/reviews/ecoflow-delta-3-classical-1000/">Read review</a> · <a rel="sponsored noopener" href="https://www.awin1.com/cread.php?awinmid=59181&amp;awinaffid=3162280&amp;ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Fdelta-3-classic-portable-power-station">Check price at EcoFlow</a></li>
+      <li><strong>EcoFlow RIVER 2 Pro</strong> <a href="/reviews/ecoflow-river-2-pro/">Read review</a> · <a rel="sponsored noopener" href="https://www.awin1.com/cread.php?awinmid=59181&amp;awinaffid=3162280&amp;ued=https%3A%2F%2Fus.ecoflow.com%2Fproducts%2Friver-2-pro-portable-power-station">Check preorder availability at EcoFlow</a></li>
+    </ul>
+    <p class="power-muted">Garage Reviews may earn a commission through these links. Check current price and availability at EcoFlow.</p>
+  </details>
+</section>
+<h2>Browse by budget and use</h2>
 
 <section class="power-planner" aria-labelledby="power-planner-title">
   <div class="power-planner-heading">
@@ -1046,10 +1102,10 @@
     },
     "bailibatt-2000w": {
       name: "Bailibatt 2000W — Portable Power Station",
-      price: "$659.99",
+      price: "$739.99",
       rating: "4.1 stars from 12 ratings",
       specs: "2,000W continuous / 4,000W surge · LiFePO4 · 4,000+ cycles — Wh capacity NOT stated on the listing, so no battery size is claimed",
-      fit: "CAUTION: the single written review is 1 star and alleges the unit is mislabelled on wattage; no-name brand with no brand site and no stated Wh capacity, weight or warranty. At $659.99 (was $1,099.99) it costs $30.00 less than the OUKITEL P2001 Plus at $689.99, which states a 2,048Wh battery and a named seller — the OUKITEL is the safer buy for $30.00 more.",
+      fit: "CAUTION: the single written review is 1 star and alleges the unit is mislabelled on wattage; no-name brand with no brand site and no stated Wh capacity, weight or warranty. At $739.99 (was $1,099.99) it costs $30.00 less than the OUKITEL P2001 Plus at $689.99, which states a 2,048Wh battery and a named seller — the OUKITEL is the safer buy for $30.00 more.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -1695,10 +1751,10 @@
     },
     "genmax-gm6000ied": {
       name: "Genmax GM6000iED — Dual-Fuel Inverter Generator",
-      price: "$1,214.69",
+      price: "$1,182.40",
       rating: "No ratings yet",
       specs: "6,000 peak / 5,250 running watts on gas · 5,500 / 4,750 on propane · 224cc · 3.6 gal tank · 8.5 hr runtime · 62 dBA · remote + push-button start · CO sensor · 117.9 lb · 120/240V",
-      fit: "Dual-fuel inverter at $1,214.69, in stock — 5,250 running watts on gas with propane as backup, remote start and CO sensor. No buyer reviews yet, so the rating is unproven — buy on the spec sheet, not the review base.",
+      fit: "Dual-fuel inverter at $1,182.40, in stock — 5,250 running watts on gas with propane as backup, remote start and CO sensor. No buyer reviews yet, so the rating is unproven — buy on the spec sheet, not the review base.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -1761,10 +1817,10 @@
     },
     "solarplay-q2501-2-pack": {
       name: "SolarPlay Q2501 2-Pack — Portable Power Station",
-      price: "$918.97",
+      price: "$799.00",
       rating: "4.2 stars from 178 ratings",
       specs: "2,160Wh LiFePO4 per station (2-pack) · 2,400W continuous / 4,800W surge · 3,500+ cycles · 60.9 lb for the 2-pack · +$135 seller shipping",
-      fit: "Two 2,160Wh stations for $918.97 (was $1,578.99), in stock as of Dec 15, 2026, sold by SolarPlay Official Store — 2,400W continuous each. The 4.2-star figure is a family aggregate; the item's own Bazaarvoice base is 3.83 stars from 24 reviews. Note the $135 seller shipping — $1,053.97 delivered, so the price is not all-in.",
+      fit: "Two 2,160Wh stations for $799.00 (was $1,578.99), in stock as of Dec 15, 2026, sold by SolarPlay Official Store — 2,400W continuous each. The 4.2-star figure is a family aggregate; the item's own Bazaarvoice base is 3.83 stars from 24 reviews. Note the $135 seller shipping — $1,053.97 delivered, so the price is not all-in.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -1772,7 +1828,7 @@
     },
     "durostar-ds13000mxt": {
       name: "DuroStar DS13000MXT — Tri-Fuel Generator",
-      price: "$999.00",
+      price: "$1,199.99",
       rating: "4.60 stars from 47 ratings",
       specs: "13,000 peak / 10,500 running watts on gas · 10,000 running on propane · 9,000 running on natural gas · 500cc · 120/240V with 50A outlet · electric + remote + recoil start · CO Alert · 255 lb",
       fit: "Tri-fuel whole-home power at $999, in stock — 10,500 running watts on gas (10,000 propane, 9,000 natural gas) with a 50-amp outlet and remote start. 4.60 stars from 47 ratings. Shipping may be restricted by state — see the review.",
@@ -1917,7 +1973,7 @@
       name: "Westinghouse WGen20000c — Home Backup Generator",
       price: "$3,799.00",
       rating: "4.7 stars from 2,496 ratings",
-      specs: "28,000 peak / 20,000 running watts, gasoline-only · 999cc V-Twin · 74 dB · 50A 14-50R + 30A L14-30R outlets · remote electric start · not CARB",
+      specs: "28,000 peak / 20,000 running watts, gasoline-only · 1,199.99cc V-Twin · 74 dB · 50A 14-50R + 30A L14-30R outlets · remote electric start · not CARB",
       fit: "Halo whole-home gas unit at $3,799, in stock — 20,000 running watts, 50-amp outlet and a deep 2,496-rating base (4.7 stars). Gasoline-only, not CARB, and weight/runtime claims conflict — see the review.",
       status: "coming",
       stock: "In stock",
@@ -1929,7 +1985,7 @@
       price: "Last $1,099.00 (Dec 18, 2026) — no price shown now",
       rating: "4.8 stars from 98 ratings",
       specs: "9,375 peak / 7,500 running watts on gas · dual fuel (propane watts not in verified specs) · CO Shield · electric start · 74 dB · 205 lb · not CARB",
-      fit: "Dual-fuel home backup, out of stock at Walmart as of Dec 19, 2026 with no price shown (last $1,099 on Dec 18, 2026) — 7,500 running watts on gas, CO Shield and electric start, 4.8 stars from 98 ratings. The buyable whole-home picks today are the WGen9500DF and the Pulsar GD10KBN, both $999. Propane output watts were not in the verified specs — see the review.",
+      fit: "Dual-fuel home backup, out of stock at Walmart as of Dec 19, 2026 with no price shown (last $1,099 on Dec 18, 2026) — 7,500 running watts on gas, CO Shield and electric start, 4.8 stars from 98 ratings. The buyable whole-home picks today are the WGen9500DF and the Pulsar GD10KBN, both $1,199.99. Propane output watts were not in the verified specs — see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -1948,10 +2004,10 @@
     },
     "pulsar-gl760bn": {
       name: "Pulsar GL760BN — Dual-Fuel Inverter Generator",
-      price: "$999.00",
+      price: "$1,199.99",
       rating: "4.4 stars from 319 ratings",
       specs: "7,600 peak / 5,800 running watts on gas · 6,800 / 5,200 on propane · 224cc inverter · 65 dB · pull-cord start · 92.6 lb",
-      fit: "Dual-fuel inverter at $999, in stock — 5,800 running watts on gas, 5,200 on propane, 65 dB at 92.6 lb, 4.4 stars from 319 ratings. Pull-cord start only — see the review.",
+      fit: "Dual-fuel inverter at $1,199.99, in stock — 5,800 running watts on gas, 5,200 on propane, 65 dB at 92.6 lb, 4.4 stars from 319 ratings. Pull-cord start only — see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2014,10 +2070,10 @@
     },
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
-      price: "$706.36",
+      price: "$684.92",
       rating: "4.7 stars from 173 ratings",
       specs: "2,500 starting / 1,850 running watts on gas \u00b7 1,665 running watts on propane \u00b7 53 dBA at 23 ft \u00b7 CO Shield \u00b7 recoil EZ Start \u00b7 parallel-ready",
-      fit: "Quiet dual-fuel inverter at $706.36, in stock as of Dec 24, 2026, sold by The Factory Depot — up twelve cents on the day, back to the Dec 20 price, after $684.80 on Dec 21, $736.06 on Dec 18 and $684.26 on Dec 17 and Dec 19 (shipping not verified; the seller and price rotate almost daily, so re-check before you buy) \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
+      fit: "Quiet dual-fuel inverter at $684.92, in stock as of Dec 24, 2026, sold by The Factory Depot — up twelve cents on the day, back to the Dec 20 price, after $684.80 on Dec 21, $736.06 on Dec 18 and $684.26 on Dec 17 and Dec 19 (shipping not verified; the seller and price rotate almost daily, so re-check before you buy) \u2014 53 dBA, propane or gas, 4.7 stars from 173 ratings. Weight and runtime claims conflict \u2014 see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2036,10 +2092,10 @@
     },
     "kingchii-4500w-inverter-generator": {
       name: "KingChii 4500W \u2014 Inverter Generator",
-      price: "$266.99",
+      price: "$308.99",
       rating: "4.3 stars from 299 ratings",
       specs: "4,500 peak / 3,600 running watts, gasoline inverter \u00b7 66 dBA at 23 ft \u00b7 30A RV outlet \u00b7 CO sensor \u00b7 pull start \u00b7 61.73 lb \u00b7 not CARB",
-      fit: "Cheapest inverter watts in the roster at $266.99, in stock \u2014 3,600 running watts, 30A RV outlet, 4.3 stars from 299 ratings. Pull start only and not CARB \u2014 see the review.",
+      fit: "Cheapest inverter watts in the roster at $308.99, in stock \u2014 3,600 running watts, 30A RV outlet, 4.3 stars from 299 ratings. Pull start only and not CARB \u2014 see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2080,10 +2136,10 @@
     },
     "nexpow-2250w-inverter-generator": {
       name: "NEXPOW 2250W \u2014 Inverter Generator",
-      price: "$259.98",
+      price: "$299.99",
       rating: "4.2 stars from 686 ratings",
       specs: "2,250 peak / 1,800 running watts, gasoline inverter \u00b7 58 dB \u00b7 eco mode \u00b7 parallel capable per listing \u00b7 pull-cord start \u00b7 39 lb \u00b7 not CARB \u00b7 outlet count unverified",
-      fit: "Budget small inverter at $259.98, in stock \u2014 1,800 running watts, 58 dB, 39 lb and 4.2 stars from 686 ratings. Pull start only, not CARB, runtime load and outlet count unverified \u2014 see the review.",
+      fit: "Budget small inverter at $299.99, in stock \u2014 1,800 running watts, 58 dB, 39 lb and 4.2 stars from 686 ratings. Pull start only, not CARB, runtime load and outlet count unverified \u2014 see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2124,10 +2180,10 @@
     }    ,
     "efurden-4200w-inverter-generator": {
       name: "Efurden EDOG12-MM 4200W — Inverter Generator",
-      price: "$369.99",
+      price: "$379.97",
       rating: "4.6 stars from 118 ratings",
       specs: "3,200 running / 4,200 peak watts per the title and description (spec table says 3,300/4,300 — roster uses the lower figures), gasoline inverter · 60 dB at 23 ft maker claim · pull cord only · 45 lb · 2x120V + USB + USB-C · no CO shutdown listed · no warranty field on this listing",
-      fit: "Cheap in-stock inverter at $369.99 while the Champion shelf is empty — plan on 3,200 running watts, because the listing conflicts with itself (title 4,200/3,200, spec table 4,300/3,300) and we roster the lower pair. 4.6 stars from 118 ratings, 45 lb, pull start, 5-hour runtime claim with the load unstated, and no CO shutdown listed, so run it well away from the house — see the review.",
+      fit: "Cheap in-stock inverter at $379.97 while the Champion shelf is empty — plan on 3,200 running watts, because the listing conflicts with itself (title 4,200/3,200, spec table 4,300/3,300) and we roster the lower pair. 4.6 stars from 118 ratings, 45 lb, pull start, 5-hour runtime claim with the load unstated, and no CO shutdown listed, so run it well away from the house — see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2168,10 +2224,10 @@
     }    ,
     "pulsar-gx230n": {
       name: "Pulsar GX230N — Inverter Generator",
-      price: "$299.99 (was $379.00)",
+      price: "$299.00 (was $379.00)",
       rating: "4.4 stars from 322 ratings (pools disagree)",
       specs: "1,800 running / 2,300 peak watts, gasoline inverter · 80cc · 63 dB claimed · parallel capable · 40 lb · no manufacturer spec page — warranty, CO sensor and start type unverified",
-      fit: "Cheap quiet-ish inverter at $299.00 (was $379.00, Skytech) as of Dec 22, 2026, down from $299.99 (Explorer Bear) the day before and $319.00 before that — rostered as a caution all the same, because the drop answers none of the open questions: the watts are consistent across listings (1,800 running) and we use the lower runtime figure, but Pulsar publishes no spec page, so the warranty (retailers claim 1, 2 and 3 years), any CO sensor and the start type stay unverified. Assume no CO shutdown and run it well away from the house — see the review.",
+      fit: "Cheap quiet-ish inverter at $299.00 (was $379.00, Skytech) as of Dec 22, 2026, down from $299.00 (Explorer Bear) the day before and $319.00 before that — rostered as a caution all the same, because the drop answers none of the open questions: the watts are consistent across listings (1,800 running) and we use the lower runtime figure, but Pulsar publishes no spec page, so the warranty (retailers claim 1, 2 and 3 years), any CO sensor and the start type stay unverified. Assume no CO shutdown and run it well away from the house — see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2212,10 +2268,10 @@
     }    ,
     "oupes-mega-1-lite": {
       name: "OUPES Mega 1 Lite — Portable Power Station",
-      price: "$394.87 (was $489)",
+      price: "$419.00 (was $489)",
       rating: "4.3 stars from 180 ratings",
       specs: "1,024Wh LiFePO4 · 1,800W continuous on the listing (spec pages say 2,000W — conflict named) / 4,500W surge · 1,400W AC, about 46 minutes to full · 800W solar · under 20ms UPS · not expandable · 26.8 lb",
-      fit: "A CPAP-and-essentials station at $394.87 whose real feature is the roughly 46-minute recharge between outage windows. We roster 1,800W because that's the listing; spec pages claim 2,000W. 1,024Wh plausibly covers a night or two of CPAP depending on humidifier use — the review states its assumptions and promises no medical outcome. Not expandable — see the review.",
+      fit: "A CPAP-and-essentials station at $419.00 whose real feature is the roughly 46-minute recharge between outage windows. We roster 1,800W because that's the listing; spec pages claim 2,000W. 1,024Wh plausibly covers a night or two of CPAP depending on humidifier use — the review states its assumptions and promises no medical outcome. Not expandable — see the review.",
       status: "coming",
       stock: "In stock",
       video: null,
@@ -2283,7 +2339,7 @@
       return { heading: "Whole-home backup — the big ones first", intro: "A whole house — well pump, AC and everything at once — needs a transfer switch installed by an electrician, and more watts than one portable inverter carries. Two dual-fuels at $999 are buyable today, and on Dec 19, 2026 that stopped being a close call: Champion's big listings emptied the same morning — the tri-fuel 201438, the 201281 and the 201506 all went out of stock with no price shown. The WGen9500DF leads on watts and owner depth (9,500 running watts, 26,328 ratings), while the Pulsar GD10KBN, back in stock Dec 18, 2026, trades 1,500 of those watts for inverter output. The 12,000W G12KBN is still out of stock, and on Dec 22, 2026 the two big Westinghouse 10500s joined it: the WGen10500TFc tri-fuel (last buyable $1,249 — size it to 8,500 running watts on natural gas, not the 13,500 headline, when it returns) and its dual-fuel sibling the WGen10500DFc (last buyable $1,099, gasoline or propane only) both went out of stock, so the TFc below is shown for comparison with no buy button.", options: ["wgen9500df", "westinghouse-wgen10500tfc", "pulsar-gd10kbn"] };
     }
     if (budget === "under500") {
-      return { heading: "Under $500 — three that fit", intro: "Several in-stock inverters under $500 fit an outage-essentials job now, and the trade is watts against noise and unknowns. The Aceup AI4000S at $378.88 leads because its CO sensor and runtime are actually stated (3,200 running watts). The KingChii 4500W at $266.99 is the cheapest inverter watts in the roster — 3,600 running watts, pull start, not CARB. The Efurden 5800W at $399.99 makes the most power here at 4,400 running watts, but its open frame means 70 dB. Also under budget: the PowerSmart 3800W at $365.99 (3,200 running watts, tank and runtime unpublished), the Efurden EDOG12-MM at $369.99 (plan on 3,200 running watts — its listing conflicts with itself, and no CO shutdown is listed) and the smaller NEXPOW 2250W at $259.98. Two Dec 20, 2026 additions need their catches read first: the Pulsar GX230N at $299.00 as of Dec 22, 2026, down from $319 (1,800 running watts, but no manufacturer page, so warranty, CO sensor and start type are unverified) and the Sportsman GEN4000TRI tri-fuel, which is 120V only and only fits this budget at Tractor Supply\u2019s $429.99 — Walmart\u2019s $482.82 plus $38.99 shipping shown puts it over $500 delivered. The $359.99 Gewna dual-fuel is not in this finder on purpose: the seller will not state propane watts, a CO shutdown or a warranty. The second AceUp listing, the dual-fuel 4000W at $415.99, went out of stock on Dec 19, 2026 — the $378.88 AI4000S below is the primary listing and it is still in stock. The WGen3600c at $399 was the strongest on review depth, but it is out of stock as of Nov 29, 2026.", options: ["ai4000s", "kingchii-4500w-inverter-generator", "efurden-5800w-inverter-generator"] };
+      return { heading: "Under $500 — three that fit", intro: "Several in-stock inverters under $500 fit an outage-essentials job now, and the trade is watts against noise and unknowns. The Aceup AI4000S at $378.88 leads because its CO sensor and runtime are actually stated (3,200 running watts). The KingChii 4500W at $308.99 is the cheapest inverter watts in the roster — 3,600 running watts, pull start, not CARB. The Efurden 5800W at $399.99 makes the most power here at 4,400 running watts, but its open frame means 70 dB. Also under budget: the PowerSmart 3800W at $365.99 (3,200 running watts, tank and runtime unpublished), the Efurden EDOG12-MM at $369.99 (plan on 3,200 running watts — its listing conflicts with itself, and no CO shutdown is listed) and the smaller NEXPOW 2250W at $259.98. Two Dec 20, 2026 additions need their catches read first: the Pulsar GX230N at $299.00 as of Dec 22, 2026, down from $319 (1,800 running watts, but no manufacturer page, so warranty, CO sensor and start type are unverified) and the Sportsman GEN4000TRI tri-fuel, which is 120V only and only fits this budget at Tractor Supply\u2019s $429.99 — Walmart\u2019s $482.82 plus $38.99 shipping shown puts it over $500 delivered. The $359.99 Gewna dual-fuel is not in this finder on purpose: the seller will not state propane watts, a CO shutdown or a warranty. The second AceUp listing, the dual-fuel 4000W at $415.99, went out of stock on Dec 19, 2026 — the $378.88 AI4000S below is the primary listing and it is still in stock. The WGen3600c at $399 was the strongest on review depth, but it is out of stock as of Nov 29, 2026.", options: ["ai4000s", "kingchii-4500w-inverter-generator", "efurden-5800w-inverter-generator"] };
     }
     return { heading: "Your options for the essentials", intro: "Around $1,000 the choice narrowed again on Dec 19, 2026, when five Champion listings went out of stock with no price shown, but all three below are in stock. The WGen9500DF at $999 leads: 9,500 running watts, a transfer-switch outlet and 26,328 ratings. The Pulsar GD10KBN at the same $999 is the pick if you want inverter output and can live with 8,000 running watts and a much thinner owner base. The quiet option changed today: the Champion 201324 held that slot at $900, but it rose to $969 from a marketplace seller, so the Westinghouse iGen5000c at $899 takes it — 3,900 running watts at 52 dBA with a CO sensor and a TT-30R RV outlet, gasoline only. The AIVOLT does not belong in this budget at $1,299.99, and the iGen4500DF and G12KBN are still out of stock. Dec 21, 2026 additions, catches first: the Champion 201299 ($829, 5,500 running watts, recoil only, bonded neutral verified in the manual), the Powerhorse 6075716 ($549.99 dual fuel, 120V only, published 95 dB) and, above this budget, the Champion 201509 enclosed inverter ($1,799, quiet clean cord backup — neutral bonding on its 30-amp 240V outlet is unverified, so it is not a well-pump or transfer-switch pick here).", options: ["wgen9500df", "pulsar-gd10kbn", "igen5000c"] };
   }
@@ -2347,6 +2403,141 @@
 <script src="/generator-finder/matcher.js"></script>
 <script src="/click-track.js" defer></script>
 <script type="module">
+const models=[{"id":"champion-4000w-dual-fuel-inverter-201050","gasoline":[3000,4000],"propane":[2700,4000],"source":"https://www.championpowerequipment.com/product/201050-4000w-dual-fuel-inverter/","model":"champion-4000w-dual-fuel-inverter-201050","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-4000w-dual-fuel-inverter-201050/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201050"},{"id":"champion-201319-4500w-dual-fuel-inverter","gasoline":[3500,4500],"propane":[3150,4500],"source":"https://www.championpowerequipment.com/product/201319-4500w-electric-start-dual-fuel-inverter/","model":"champion-201319-4500w-dual-fuel-inverter","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B0CPT83MTV?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-201319-4500w-dual-fuel-inverter/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201319"},{"id":"westinghouse-igen4500df","gasoline":[3700,4500],"propane":[3330,4050],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen4500DF_manual_web.pdf","model":"westinghouse-igen4500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B09LR9WLLP?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen4500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse iGen4500DF"},{"model":"westinghouse-igen5000c","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen5000c/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","id":"westinghouse-igen5000c","gasoline":[3900,5000],"propane":null,"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen5000c_manual_web.pdf","title":"Westinghouse iGen5000c"},{"id":"westinghouse-wgen9500df","gasoline":[9500,12500],"propane":[8500,11200],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/WGen9500DF_manual_web.pdf","model":"westinghouse-wgen9500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B07Q1DLKBG?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-wgen9500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse WGen9500DF"}];
+const presets={
+  fridge:{name:"Refrigerator",running:[150,400],peak:[800,1200]},
+  freezer:{name:"Freezer",running:[100,500],peak:[500,1000]},
+  sump:{name:"Sump pump (⅓ HP)",running:[500,800],peak:[1000,1600]}
+};
+function planTotals(loads){
+  const sum=(field,index)=>loads.reduce((total,load)=>total+load[field][index],0);
+  return {running:[sum("running",0),sum("running",1)],peak:[sum("peak",0),sum("peak",1)]};
+}
+function capacityStatus(model,fuel,totals){
+  const rating=model[fuel];
+  if(!rating)return "Fuel unsupported";
+  if(rating[0]>=totals.running[1] && rating[1]>=totals.peak[1])return "Meets the wattage estimate";
+  if(rating[0]<totals.running[0] || rating[1]<totals.peak[0])return "Falls short on wattage";
+  return "Confirm exact appliance watts";
+}
+const form=document.querySelector("#power-plan-form");
+const custom=document.querySelector("#power-custom");
+const result=document.querySelector("#power-plan-result");
+const numberFormat=new Intl.NumberFormat("en-US");
+const watts=n=>numberFormat.format(n)+" W";
+const range=values=>values[0]===values[1]?watts(values[0]):numberFormat.format(values[0])+"–"+watts(values[1]);
+function element(tag,value,className){
+  const node=document.createElement(tag);
+  if(value)node.textContent=value;
+  if(className)node.className=className;
+  return node;
+}
+function link(label,url,affiliate=false){
+  const node=element("a",label,affiliate?"power-offer":"");
+  node.href=url;
+  if(affiliate)node.rel="sponsored noopener";
+  return node;
+}
+for(const field of [form.elements.owned,form.elements.compare]){
+  for(const model of models)field.add(new Option(model.title,model.id));
+}
+document.querySelector("#power-add").addEventListener("click",()=>{
+  if(custom.children.length>=12)return;
+  const row=element("div","","power-custom-row");
+  for(const [name,label,type] of [["name","Appliance","text"],["running","Running watts","number"],["peak","Total startup watts","number"]]){
+    const wrapper=element("label",label);
+    const input=element("input");
+    input.dataset.field=name;
+    input.type=type;
+    input.required=true;
+    if(type==="number"){input.min="1";input.max="100000";input.step="1";}
+    else input.maxLength=60;
+    wrapper.append(input);
+    row.append(wrapper);
+  }
+  const remove=element("button","Remove load");
+  remove.type="button";
+  remove.addEventListener("click",()=>{row.remove();document.querySelector("#power-add").focus();});
+  row.append(remove);
+  custom.append(row);
+  row.querySelector("input").focus();
+});
+function modelCard(model,fuel,totals,allowBuy){
+  const card=element("div","","power-card");
+  const status=capacityStatus(model,fuel,totals);
+  const rating=model[fuel];
+  card.append(element("h4",model.title+" · "+status));
+  if(rating){
+    card.append(element("p",watts(rating[0])+" running · "+watts(rating[1])+" peak on "+fuel+". Margin against the high estimate: "+watts(rating[0]-totals.running[1])+" running and "+watts(rating[1]-totals.peak[1])+" peak."));
+  }
+  if(allowBuy && status==="Meets the wattage estimate"){
+    for(const offer of model.buy_options)card.append(link(offer.label,offer.url,true));
+  }
+  const details=element("p");
+  details.append(link("Garage Reviews review",model.review.url)," · ",link("Manufacturer ratings",model.source));
+  card.append(details);
+  return card;
+}
+form.addEventListener("submit",event=>{
+  event.preventDefault();
+  result.hidden=false;
+  result.replaceChildren();
+  const data=new FormData(form);
+  const loads=data.getAll("appliance").map(key=>presets[key]);
+  for(const row of custom.children){
+    const name=row.querySelector('[data-field="name"]').value.trim();
+    const running=Number(row.querySelector('[data-field="running"]').value);
+    const peak=Number(row.querySelector('[data-field="peak"]').value);
+    if(!name || peak<running){
+      result.append(element("p","Enter a load name and total startup watts at least as high as running watts. For a load without a startup surge, enter the same value twice."));
+      return;
+    }
+    loads.push({name,running:[running,running],peak:[peak,peak]});
+  }
+  if(!loads.length){result.append(element("p","Select an appliance or add a load to get started."));return;}
+  const totals=planTotals(loads);
+  const fuel=data.get("fuel");
+  const direct=data.get("connection")==="direct";
+  result.append(element("h3","Your outage plan"),element("p",range(totals.running)+" running · "+range(totals.peak)+" if starts overlap"));
+  result.append(element("p",loads.map(load=>load.name).join(", ")));
+  if(data.getAll("appliance").length)result.append(element("p","Preset ranges are estimates. Use your appliance manual or label to confirm the actual running and startup demand."));
+  const owned=models.find(model=>model.id===data.get("owned"));
+  const compare=models.find(model=>model.id===data.get("compare"));
+  if(!direct){
+    result.append(element("p","For home circuits, have an electrician verify load voltage, outlet and transfer equipment compatibility. Confirm exact specs for well pumps or central AC."));
+  }else{
+    result.append(element("p","Check equipment voltage and the individual generator outlet limits before buying. Run portable generators outdoors only, at least 20 feet from homes with exhaust facing away."));
+    const selected=[owned,compare].filter((model,index,items)=>model && items.indexOf(model)===index);
+    if(selected.length){
+      result.append(element("h3",selected.length===2?"Compare your selections":"Check your selected generator"));
+      for(const model of selected)result.append(modelCard(model,fuel,totals,model!==owned));
+    }
+    const covered=owned && capacityStatus(owned,fuel,totals)==="Meets the wattage estimate";
+    const uncertain=owned && capacityStatus(owned,fuel,totals)==="Confirm exact appliance watts";
+    if(covered)result.append(element("p","Your existing model meets the estimated wattage. Check its outlet limits before putting the plan into use."));
+    else if(uncertain)result.append(element("p","Confirm the actual appliance ratings before deciding whether you need a replacement."));
+    else if(!compare){
+      const picks=models.filter(model=>capacityStatus(model,fuel,totals)==="Meets the wattage estimate").slice(0,2);
+      result.append(element("h3","Generators to consider"));
+      if(!picks.length)result.append(element("p","The verified shortlist has no match for this estimate."));
+      for(const model of picks)result.append(modelCard(model,fuel,totals,true));
+    }
+    if(result.querySelector(".power-offer"))result.append(element("p","Garage Reviews may earn a commission. Check current price and availability at the retailer.","power-muted"));
+  }
+  const download=element("button","Download my outage plan");
+  download.type="button";
+  download.addEventListener("click",()=>{
+    const file=new Blob([result.innerText.replace(download.textContent,"").trim()],{type:"text/plain;charset=utf-8"});
+    const url=URL.createObjectURL(file);
+    const anchor=document.createElement("a");
+    anchor.href=url;
+    anchor.download="garage-reviews-outage-plan.txt";
+    anchor.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  result.append(download);
+});
+</script><script type="module">
 const models=[{"id":"champion-4000w-dual-fuel-inverter-201050","gasoline":[3000,4000],"propane":[2700,4000],"source":"https://www.championpowerequipment.com/product/201050-4000w-dual-fuel-inverter/","model":"champion-4000w-dual-fuel-inverter-201050","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3XXV1X6"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-4000w-dual-fuel-inverter-201050/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201050"},{"id":"champion-201319-4500w-dual-fuel-inverter","gasoline":[3500,4500],"propane":[3150,4500],"source":"https://www.championpowerequipment.com/product/201319-4500w-electric-start-dual-fuel-inverter/","model":"champion-201319-4500w-dual-fuel-inverter","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4fRZAIF"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B0CPT83MTV?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/champion-201319-4500w-dual-fuel-inverter/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Champion 201319"},{"id":"westinghouse-igen4500df","gasoline":[3700,4500],"propane":[3330,4050],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen4500DF_manual_web.pdf","model":"westinghouse-igen4500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4t4whs1"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B09LR9WLLP?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen4500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse iGen4500DF"},{"model":"westinghouse-igen5000c","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/3WWAgLe"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-igen5000c/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","id":"westinghouse-igen5000c","gasoline":[3900,5000],"propane":null,"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/iGen5000c_manual_web.pdf","title":"Westinghouse iGen5000c"},{"id":"westinghouse-wgen9500df","gasoline":[9500,12500],"propane":[8500,11200],"source":"https://cdn.westinghouseoutdoorpower.com/owners_manuals/WGen9500DF_manual_web.pdf","model":"westinghouse-wgen9500df","buy":{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},"buy_options":[{"label":"Check current price on Walmart","url":"https://walmrt.us/4kiUs3z"},{"label":"Check current price on Amazon","url":"https://www.amazon.com/dp/B07Q1DLKBG?tag=garagereviews05-20"}],"review":{"label":"Read Garage Reviews","url":"https://garagereviews.us/reviews/westinghouse-wgen9500df/"},"walmart_status":"Check current retailer availability","affiliate_disclosure":"Garage Reviews may earn a commission if you buy through this link.","title":"Westinghouse WGen9500DF"}];
 const presets={
   fridge:{name:"Refrigerator",running:[150,400],peak:[800,1200]},

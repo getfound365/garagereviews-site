@@ -21,7 +21,7 @@
     { name: "EcoFlow DELTA 3 Classical 1000", url: "/reviews/ecoflow-delta-3-classical-1000/", cat: "Generators", price: "$529.00" },
     { name: "Jackery Explorer 1000 v2", url: "/reviews/jackery-explorer-1000-v2/", cat: "Generators", price: "$589" },
     { name: "A-iPower GXS4300i", url: "/reviews/a-ipower-gxs4300i/", cat: "Generators", price: "$599.99" },
-    { name: "Aceup Energy AI4000S", url: "/reviews/aceup-energy-ai4000s/", cat: "Generators", price: "$378.88" },
+    { name: "Aceup Energy AI4000S", url: "/reviews/aceup-energy-ai4000s/", cat: "Generators", price: "$458.99" },
     { name: "WEN 4750W Generator 56475", url: "/reviews/wen-4750w-56475/", cat: "Generators", price: "$525" },
     { name: "WEN DF472", url: "/reviews/wen-df472/", cat: "Generators", price: "$499.52" },
     { name: "Reliance Controls 310CRK", url: "/reviews/reliance-controls-310crk/", cat: "Tools", price: "$479.00" },
@@ -63,7 +63,7 @@
     { name: "Champion 5500W Dual Fuel RV Ready (201254)", url: "/reviews/champion-5500w-dual-fuel-rv-ready-201254/", cat: "Generators", price: "Out of stock" },
     { name: "DuroMax XP12000EH", url: "/reviews/duromax-xp12000eh/", cat: "Generators", price: "$1,298.90" },
     { name: "VTOMAN FlashSpeed 2400", url: "/reviews/vtoman-flashspeed-2400/", cat: "Power Stations", price: "$699.99" },
-    { name: "Efurden 5000W Inverter Generator", url: "/reviews/efurden-5000w-inverter-generator/", cat: "Generators", price: "$469.99" },
+    { name: "Efurden 5000W Inverter Generator", url: "/reviews/efurden-5000w-inverter-generator/", cat: "Generators", price: "$479.99" },
     { name: "WEN DF525iX", url: "/reviews/wen-df525ix/", cat: "Generators", price: "$789.99" },
     { name: "Pulsar PG5000BiSRCO", url: "/reviews/pulsar-pg5000bisrco/", cat: "Generators", price: "$729" },
   ];
