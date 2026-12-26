@@ -406,7 +406,7 @@
     ai4000s: {
       name: "Aceup Energy AI4000S — Inverter Generator",
       short: "AI4000S",
-      price: 458.99, priceDisplay: "$458.99",
+      price: 364.99, priceDisplay: "$364.99",
       rating: "4.2 stars from 180 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4000, // listing states 3,200 running watts; manual states 3,400
@@ -776,7 +776,7 @@
     "greenworks-60v-2000w-inverter": {
       name: "Greenworks 60V 2000W 4-Slot Battery Inverter",
       short: "Greenworks 60V Inverter",
-      price: 748, priceDisplay: "$748.00",
+      price: 746.90, priceDisplay: "$748.00",
       rating: "4.2 stars from 20 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2000, surgeW: 3000, batteryWh: null, // inverter-only: 0 Ah built in; up to 1,728Wh with the owner's own 60V batteries
@@ -1133,7 +1133,7 @@
     "powersmart-3800w": {
       name: "PowerSmart 3800W Inverter Generator",
       short: "3800W",
-      price: 365.99, priceDisplay: "$365.99",
+      price: 389.99, priceDisplay: "$389.99",
       rating: "4.3 stars from 319 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 3800,
@@ -1175,7 +1175,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 933.78, priceDisplay: "$933.78",
+      price: 933.72, priceDisplay: "$933.72",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1765,7 +1765,7 @@
       short: "DS13000MXT",
       price: 999, priceDisplay: "$999.00",
       rating: "4.60 stars from 47 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 10500, gasPeakW: 13000,
       propaneRunningW: 10000, propanePeakW: null,
       runtime: null,
@@ -2065,7 +2065,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 684.92, priceDisplay: "$684.92",
+      price: 706.36, priceDisplay: "$706.36",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
@@ -2149,7 +2149,7 @@
     "nexpow-2250w-inverter-generator": {
       name: "NEXPOW 2250W \u2014 Inverter Generator",
       short: "NEXPOW 2250W",
-      price: 299.99, priceDisplay: "$299.99",
+      price: 259.98, priceDisplay: "$259.98",
       rating: "4.2 stars from 686 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2250,
