@@ -776,7 +776,7 @@
     "greenworks-60v-2000w-inverter": {
       name: "Greenworks 60V 2000W 4-Slot Battery Inverter",
       short: "Greenworks 60V Inverter",
-      price: 746.90, priceDisplay: "$748.00",
+      price: 748.00, priceDisplay: "$748.00",
       rating: "4.2 stars from 20 ratings",
       stock: "In stock", inStock: true,
       continuousW: 2000, surgeW: 3000, batteryWh: null, // inverter-only: 0 Ah built in; up to 1,728Wh with the owner's own 60V batteries
@@ -1697,7 +1697,7 @@
       short: "ecoGen10000",
       price: 1149, priceDisplay: "$1,149.00",
       rating: "4.7 stars from 609 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 7600, gasPeakW: 10000,
       propaneRunningW: null, // gas-only — no propane option, propanePeakW: null, // gas-only — no propane option,
       runtime: "12 hours",
