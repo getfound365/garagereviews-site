@@ -9,6 +9,13 @@
 // and the dashboard shows the one-time setup step instead of fake numbers.
 // Read cap: 10,000 events per report call (far above current traffic).
 export async function onRequest(context) {
+  try {
+    return await onRequestInner(context);
+  } catch (e) {
+    return new Response(JSON.stringify({ ok: false, error: 'exception', detail: String((e && e.message) || e) }), { status: 200, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+  }
+}
+async function onRequestInner(context) {
   const { request, env } = context;
   const json = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
   if (request.method !== 'GET') return json({ ok: false, error: 'method_not_allowed' }, 405);
@@ -56,7 +63,11 @@ export async function onRequest(context) {
   const byDay = {};    // YYYY-MM-DD -> {views, clicks}
   let totalClicks = 0, totalViews = 0, clicksToday = 0, clicks7d = 0, clicks30d = 0;
 
-  const dayKey = (ts) => new Date(ts).toISOString().slice(0, 10);
+  const dayKey = (ts) => {
+    const t = Number(ts);
+    if (!Number.isFinite(t) || t < 0 || t > 4102444800000) return '1970-01-01';
+    return new Date(t).toISOString().slice(0, 10);
+  };
   for (const e of events) {
     const p = e.p || '(unknown)';
     if (!byPage[p]) byPage[p] = { views: 0, clicks: 0 };
