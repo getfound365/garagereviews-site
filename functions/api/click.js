@@ -49,5 +49,35 @@ export async function onRequest(context) {
   } catch (e) {
     return new Response(JSON.stringify({ ok: false, error: 'write_failed' }), { status: 500, headers: { 'Content-Type': 'application/json' } });
   }
+  // Maintain the per-day aggregate the /api/clicks report reads (added
+  // Dec 28, 2026 — the report can no longer read every raw event; see
+  // clicks.js header). Aggregate failures never fail the event write.
+  try {
+    const day = new Date(ts).toISOString().slice(0, 10);
+    const aggKey = 'agg:' + day;
+    let agg = { views: 0, clicks: 0, byPage: {}, byLink: {}, byRetailer: {} };
+    const rawAgg = await env.CLICK_KV.get(aggKey);
+    if (rawAgg) { try { agg = JSON.parse(rawAgg); } catch (e) { /* keep empty agg */ } }
+    if (!agg.byPage) agg.byPage = {};
+    if (!agg.byLink) agg.byLink = {};
+    if (!agg.byRetailer) agg.byRetailer = {};
+    const p = body.p;
+    if (!agg.byPage[p]) agg.byPage[p] = { views: 0, clicks: 0 };
+    if (body.t === 'v') {
+      agg.views = (agg.views || 0) + 1;
+      agg.byPage[p].views++;
+    } else {
+      agg.clicks = (agg.clicks || 0) + 1;
+      agg.byPage[p].clicks++;
+      const r = retailer || 'Other';
+      if (!agg.byRetailer[r]) agg.byRetailer[r] = { clicks: 0 };
+      agg.byRetailer[r].clicks++;
+      const u = url || '(unknown)';
+      if (!agg.byLink[u]) agg.byLink[u] = { retailer: r, clicks: 0, pages: {} };
+      agg.byLink[u].clicks++;
+      agg.byLink[u].pages[p] = (agg.byLink[u].pages[p] || 0) + 1;
+    }
+    await env.CLICK_KV.put(aggKey, JSON.stringify(agg));
+  } catch (e) { /* aggregate is best-effort; the raw event is the record */ }
   return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json' } });
 }
