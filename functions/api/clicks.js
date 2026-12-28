@@ -25,7 +25,18 @@ export async function onRequest(context) {
       const keys = page.keys.map((k) => k.name);
       for (let i = 0; i < keys.length; i += 100) {
         const chunk = keys.slice(i, i + 100);
-        const vals = await Promise.all(chunk.map((k) => env.CLICK_KV.get(k, 'json')));
+        // Read as text and parse defensively: a single malformed stored
+        // value must not 500 the whole report (get(k,'json') throws on
+        // bad JSON — hardened Dec 28, 2026 after the /api/clicks 500s).
+        const vals = await Promise.all(chunk.map(async (k) => {
+          try {
+            const raw = await env.CLICK_KV.get(k);
+            if (!raw) return null;
+            return JSON.parse(raw);
+          } catch (e) {
+            return null;
+          }
+        }));
         for (const v of vals) if (v && (v.t === 'c' || v.t === 'v')) events.push(v);
       }
       if (page.list_complete || !page.cursor) break;
