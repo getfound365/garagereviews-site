@@ -406,7 +406,7 @@
     ai4000s: {
       name: "Aceup Energy AI4000S — Inverter Generator",
       short: "AI4000S",
-      price: 364.99, priceDisplay: "$364.99",
+      price: 399.99, priceDisplay: "$399.99",
       rating: "4.2 stars from 180 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 4000, // listing states 3,200 running watts; manual states 3,400
@@ -1133,7 +1133,7 @@
     "powersmart-3800w": {
       name: "PowerSmart 3800W Inverter Generator",
       short: "3800W",
-      price: 389.99, priceDisplay: "$389.99",
+      price: 365.99, priceDisplay: "$365.99",
       rating: "4.3 stars from 319 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3200, gasPeakW: 3800,
@@ -1175,7 +1175,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 933.72, priceDisplay: "$933.72",
+      price: 933.66, priceDisplay: "$933.66",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -2051,7 +2051,7 @@
     "powersmart-4800w-inverter-generator": {
       name: "PowerSmart PS5045 \u2014 4800W Inverter Generator",
       short: "PowerSmart PS5045",
-      price: 599.99, priceDisplay: "$599.99",
+      price: 569.99, priceDisplay: "$569.99",
       rating: "4.4 stars from 246 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 3800, gasPeakW: 4800,
