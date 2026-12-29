@@ -29,7 +29,7 @@
     { name: "HART 72-Inch 15-Drawer Mobile Workbench", url: "/reviews/hart-72-tool-chest/", cat: "Tools", price: "$1,498" },
     { name: "WORKPRO 48\" x 20\" Garage Workbench", url: "/reviews/workpro-48-workbench/", cat: "Workbenches", price: "$112.99" },
     { name: "Barnett Demun Tri Strike", url: "/reviews/barnett-demun-tri-strike/", cat: "Hunting", price: "$103.13" },
-    { name: "Moultrie Edge 3", url: "/reviews/moultrie-edge-3/", cat: "Hunting", price: "$126.28" },
+    { name: "Moultrie Edge 3", url: "/reviews/moultrie-edge-3/", cat: "Hunting", price: "$129.00" },
     { name: "Walsunny 12x20 Steel-Roof Carport", url: "/reviews/walsunny-12x20-carport/", cat: "Yard Equipment", price: "$519.99" },
     { name: "Patiowell 10x10 Metal Shed", url: "/reviews/patiowell-10x10-shed/", cat: "Yard Equipment", price: "$389.99" },
     { name: "EasyHawk 14x12 Steel Shed", url: "/reviews/easyhawk-shed/", cat: "Yard Equipment", price: "$450" },

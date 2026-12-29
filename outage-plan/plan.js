@@ -534,7 +534,7 @@
       short: "Jackery Explorer 300 LiFePO4",
       price: 309, priceDisplay: "$309",
       rating: "4.6 stars from 110 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 300, surgeW: null, batteryWh: 292, // surge watts not verified; Walmart titles it "E300New 290Wh" (rounding)
       runtime: null,
       noiseDba: 0, weightLb: 7.5,
@@ -844,7 +844,7 @@
       short: "Explorer 2000 v2 Solar Bundle",
       price: 999, priceDisplay: "$999",
       rating: "4.6 stars from 10 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 2200, surgeW: null, batteryWh: 2042, // surge wattage NOT stated on the Jackery page — never invent one
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker — no single operating figure verified
@@ -1353,7 +1353,7 @@
     "a-ipower-2300w": {
       name: "A-iPower 2300W — Portable Inverter Generator",
       short: "2300W",
-      price: 573.65, priceDisplay: "$573.65",
+      price: 394.99, priceDisplay: "$394.99",
       rating: "4.5 stars from 270 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1800, gasPeakW: 2300,
@@ -1368,15 +1368,15 @@
       name: "Mr. Heater MHVFRD30NGT — 30,000 BTU Radiant Natural Gas Heater",
       short: "MHVFRD30NGT",
       type: "heater",
-      price: 229.99, priceDisplay: "$229.99 last buyable — out of stock Dec 22, 2026 (the listing shows $212.00, a dead price)",
+      price: 229.99, priceDisplay: "$229.99",
       rating: "4.44 stars from 86 reviews",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
       noiseDba: null, weightLb: null,
       specs: "30,000 BTU radiant natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · 99.9% efficiency · ODS shutoff · battery ignition · not approved for California or Canada",
-      link: null, // Dec 22, 2026: out of stock — tracked buy link removed
+      link: "https://walmrt.us/4CyuzDo", // Dec 29, 2026: restocked — tracked buy link restored
       reviewUrl: "/reviews/mr-heater-30000-btu-radiant-natural-gas-heater/"
     },
     "firman-p03613": {
@@ -1723,7 +1723,7 @@
     "champion-201223": {
       name: "Champion 201223 — Tri-Fuel Generator",
       short: "201223",
-      price: 749, priceDisplay: "$749.00",
+      price: 845, priceDisplay: "$845.00",
       rating: "4.8 stars from 217 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 4000, gasPeakW: 5000,
@@ -1901,9 +1901,9 @@
     "jackery-homepower-3600-plus": {
       name: "Jackery HomePower 3600 Plus — Portable Power Station",
       short: "HomePower 3600 Plus",
-      price: 1899, priceDisplay: "$1,899.00 listed — out of stock (Dec 23, 2026)",
+      price: 1899, priceDisplay: "$1,899",
       rating: "5.0 stars from 4 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 3600, surgeW: null, batteryWh: 3574,
       runtime: null,
       noiseDba: 0, weightLb: null,
@@ -2038,9 +2038,9 @@
     "jackery-e2000ac": {
       name: "Jackery E2000AC \u2014 Portable Power Station",
       short: "Jackery E2000AC",
-      price: 849, priceDisplay: "$849.00",
+      price: 999, priceDisplay: "$999.00",
       rating: "4.8 stars from 211 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 2200, surgeW: 4400, batteryWh: 2032,
       runtime: null,
       noiseDba: 0, weightLb: 39.5,
@@ -2065,7 +2065,7 @@
     "champion-2500w-dual-fuel-inverter": {
       name: "Champion 201323 \u2014 2500W Dual-Fuel Inverter Generator",
       short: "Champion 201323",
-      price: 706.36, priceDisplay: "$706.36",
+      price: 684.92, priceDisplay: "$684.92",
       rating: "4.7 stars from 173 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 1850, gasPeakW: 2500,
