@@ -521,12 +521,12 @@
       short: "Jackery Explorer 300 v2",
       price: 198, priceDisplay: "$198",
       rating: "4.4 stars from 304 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 300, surgeW: 600, batteryWh: 288,
       runtime: null,
       noiseDba: 0, weightLb: 8.1,
       specs: "288Wh LiFePO4 battery · 300W continuous / 600W surge · 8.1 lb · includes 12V auto-charging cable · charges from the wall, car, or sun",
-      link: "https://walmrt.us/4ATl5kn",
+      link: null,
       reviewUrl: "/reviews/jackery-explorer-300-v2-auto-kit/"
     },
     jackery300lifepo4: {
@@ -1175,7 +1175,7 @@
     "generac-gp3300i": {
       name: "Generac GP3300i — Portable Inverter Generator",
       short: "GP3300i",
-      price: 933.66, priceDisplay: "$933.66",
+      price: 933.60, priceDisplay: "$933.60",
       rating: "4.3 stars from 396 ratings",
       stock: "In stock", inStock: true,
       gasRunningW: 2500, gasPeakW: 3300,
@@ -1370,13 +1370,13 @@
       type: "heater",
       price: 229.99, priceDisplay: "$229.99",
       rating: "4.44 stars from 86 reviews",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: null, gasPeakW: null,
       propaneRunningW: null, propanePeakW: null,
       runtime: null,
       noiseDba: null, weightLb: null,
       specs: "30,000 BTU radiant natural gas vent-free wall heater · heats up to 1,000 sq ft · no electricity required — keeps heating when the power is out · 99.9% efficiency · ODS shutoff · battery ignition · not approved for California or Canada",
-      link: "https://walmrt.us/4CyuzDo", // Dec 29, 2026: restocked — tracked buy link restored
+      link: null, // Dec 29, 2026: restocked — tracked buy link restored
       reviewUrl: "/reviews/mr-heater-30000-btu-radiant-natural-gas-heater/"
     },
     "firman-p03613": {
@@ -1397,7 +1397,7 @@
       name: "Mr. Heater MHVFBF30NGT — 30,000 BTU Blue Flame Natural Gas Heater",
       short: "MHVFBF30NGT",
       type: "heater",
-      price: 259.99, priceDisplay: "$259.99",
+      price: 208.00, priceDisplay: "$208.00",
       rating: "4.4 stars from 1,060 ratings (variant-family figure)",
       stock: "In stock", inStock: true,
       gasRunningW: null, gasPeakW: null,
@@ -1457,7 +1457,7 @@
       short: "WGen9500TFc",
       price: 1149, priceDisplay: "$1,149.00",
       rating: "4.8 stars from 48,226 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "Up to 12 hours at 25% load on gas",
@@ -1807,13 +1807,13 @@
       short: "Smart Generator 3000",
       price: 689, priceDisplay: "$689.00 listed (was $799.00) — out of stock Dec 21, 2026",
       rating: "4.4 stars from 30 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 2000, gasPeakW: 3000,
       propaneRunningW: 1800, propanePeakW: null,
       runtime: "9 hours at 25% load",
       noiseDba: 69, weightLb: 48,
       specs: "2,000W rated on gas / 1,800W on LPG (3,000W is the X-Boost peak, not continuous) · 4L tank · up to 9 hr at 25% load · auto start/stop syncs with DELTA 3 Plus · app monitoring · 69 dB at 23 ft · 120V/25A · 48 lb",
-      link: null, // Dec 21, 2026: out of stock — tracked buy link removed
+      link: "https://walmrt.us/4AieRKs", // Dec 21, 2026: out of stock — tracked buy link removed
       reviewUrl: "/reviews/ecoflow-smart-generator-3000/"
     },
     "pulsar-pg7750bco": {
@@ -1848,7 +1848,7 @@
       short: "HomePower 2000 Plus v2",
       price: 1199, priceDisplay: "$1,199.00",
       rating: "5.0 stars from 1 rating",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       continuousW: 2400, surgeW: 4800, batteryWh: 2038,
       runtime: null,
       noiseDba: 0, weightLb: 40.57,
@@ -1867,7 +1867,7 @@
       runtime: null,
       noiseDba: 61, weightLb: null,
       specs: "11,000 peak / 9,000 running watts on gas · 10,450 / 8,550 on propane · 459cc · 61 dB at 25% load · 50A + 30A outlets · CO Alert · not CARB / not 50-state",
-      link: "https://walmrt.us/4tVgV9p",
+      link: null,
       reviewUrl: "/reviews/duromax-xp11000ih/"
     },
     "aivolt-8000w-dual-fuel-inverter": {
@@ -1903,12 +1903,12 @@
       short: "HomePower 3600 Plus",
       price: 1899, priceDisplay: "$1,899",
       rating: "5.0 stars from 4 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 3600, surgeW: null, batteryWh: 3574,
       runtime: null,
       noiseDba: 0, weightLb: null,
       specs: "3,574Wh LiFePO4 battery (expandable to 21kWh) · 3,600W continuous output · 2-hour hybrid AC+DC recharge claim",
-      link: "https://walmrt.us/49TZv3O",
+      link: null,
       reviewUrl: "/reviews/jackery-homepower-3600-plus/"
     },
     "ecoflow-titan-5000-classic": {
