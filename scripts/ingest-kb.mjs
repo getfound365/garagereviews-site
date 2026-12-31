@@ -294,6 +294,7 @@ const PAGES = [
   { file: 'reviews/the-cold-pod-ice-bath/index.html', url: 'https://garagereviews.us/reviews/the-cold-pod-ice-bath/', title: 'The Cold Pod Ice Bath Review' },
   { file: 'reviews/as-coldplunge-148-gallon-tub/index.html', url: 'https://garagereviews.us/reviews/as-coldplunge-148-gallon-tub/', title: 'AS ColdPlunge 148-Gallon Tub Review' },
   { file: 'best-cold-plunge-tub/index.html', url: 'https://garagereviews.us/best-cold-plunge-tub/', title: 'Best Cold Plunge Tub' },
+  { file: 'best-2-person-infrared-sauna/index.html', url: 'https://garagereviews.us/best-2-person-infrared-sauna/', title: 'Best 2-Person Infrared Sauna' },
   { file: 'compare/cold-plunges/index.html', url: 'https://garagereviews.us/compare/cold-plunges/', title: 'Compare Cold Plunges' },
   { file: 'videos/champion-201438-review/index.html', url: 'https://garagereviews.us/videos/champion-201438-review/', title: 'Champion 201438 Video Review' },
   { file: 'videos/plunge-chill-xxl-review/index.html', url: 'https://garagereviews.us/videos/plunge-chill-xxl-review/', title: 'Plunge Chill XXL Video Review' },
