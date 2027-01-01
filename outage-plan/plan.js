@@ -301,7 +301,7 @@
       runtime: "up to 12 hours",
       noiseDba: null, weightLb: 211,
       specs: "12,500 peak / 9,500 running watts on gas · 11,200 peak / 8,500 running on propane · up to 12 hours · 211 lb · 120/240V with transfer-switch outlet",
-      link: "https://walmrt.us/4kiUs3z",
+      link: null, // Dec 31, 2026: out of stock — tracked buy link removed,
       reviewUrl: "/reviews/westinghouse-wgen9500df/"
     },
     igen4000dfc: {
@@ -576,13 +576,13 @@
       short: "iGen5000c",
       price: 899, priceDisplay: "$899",
       rating: "4.7 stars from 7,533 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 3900, gasPeakW: 5000,
       propaneRunningW: null, propanePeakW: null,
       runtime: "up to 18 hours at 25% load, 15 hours at 50% load",
       noiseDba: 52, weightLb: 105.8,
       specs: "5,000 peak / 3,900 running watts · gas inverter · CO sensor · up to 18 hours at 25% load · 52 dBA · 105.8 lb · TT-30R RV outlet",
-      link: "https://walmrt.us/3WWAgLe",
+      link: null, // Dec 31, 2026: out of stock — tracked buy link removed,
       reviewUrl: "/reviews/westinghouse-igen5000c/"
     },
     xp13000hx: {
@@ -804,12 +804,12 @@
       short: "Bailibatt 2000W",
       price: 739.99, priceDisplay: "$739.99",
       rating: "4.1 stars from 12 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       continuousW: 2000, surgeW: 4000, batteryWh: null, // Wh capacity NOT stated on the listing — never compute it
       runtime: null,
       noiseDba: null, weightLb: null, // weight/dimensions not stated on the listing
       specs: "2,000W continuous / 4,000W surge · LiFePO4 · 4,000+ cycles — Wh capacity NOT stated on the listing, so no battery size is claimed",
-      link: "https://walmrt.us/4th04gY",
+      link: null, // Dec 31, 2026: listing unavailable — buy link removed,
       reviewUrl: "/reviews/bailibatt-2000w/"
     },
     "jackery-homepower-1000-v2": {
@@ -1457,13 +1457,13 @@
       short: "WGen9500TFc",
       price: 1149, priceDisplay: "$1,149.00",
       rating: "4.8 stars from 48,226 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "Up to 12 hours at 25% load on gas",
       noiseDba: 74, weightLb: 215,
       specs: "12,500 peak / 9,500 running watts on gas · 11,200 / 8,500 on propane · 9,500 / 7,500 on natural gas · tri-fuel · remote electric start · CO sensor · 74 dBA · 215 lb · transfer-switch ready",
-      link: "https://walmrt.us/4AOJ5G5",
+      link: null, // Dec 31, 2026: out of stock — tracked buy link removed,
       reviewUrl: "/reviews/westinghouse-wgen9500tfc/"
     },
     "delta3": {
@@ -2234,29 +2234,29 @@
     "westinghouse-wgen10500tfc": {
       name: "Westinghouse WGen10500TFc — Tri-Fuel Generator",
       short: "WGen10500TFc",
-      price: 1249, priceDisplay: "$1,249.00 last buyable — out of stock Dec 22, 2026",
+      price: 1249, priceDisplay: "$1,249.00",
       rating: "4.8 stars from 49,102 ratings (variant-family pool)",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 10500, gasPeakW: 13500,
       propaneRunningW: 9500, propanePeakW: 12500,
       runtime: "9.5 hrs at 50% on gasoline (19 hrs at 25%); 7 hrs at 50% on propane",
       noiseDba: 74, weightLb: 230,
       specs: "Maker-rated 10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, 8,500 / 10,000 on natural gas, tri-fuel open frame · 500cc · 9.5 gal · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB",
-      link: null, // Dec 22, 2026: out of stock — tracked buy link removed
+      link: "https://www.walmart.com/ip/3286283781", // Dec 31, 2026: restocked — plain /ip/ link (no tracked link minted)
       reviewUrl: "/reviews/westinghouse-wgen10500tfc/"
     }    ,
     "westinghouse-wgen10500dfc": {
       name: "Westinghouse WGen10500DFc — Dual Fuel Generator",
       short: "WGen10500DFc",
-      price: 1099, priceDisplay: "$1,099.00 last buyable — out of stock Dec 22, 2026",
+      price: 1099, priceDisplay: "$1,099.00",
       rating: "4.9 stars from 7,725 ratings",
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 10500, gasPeakW: 13500,
       propaneRunningW: 9500, propanePeakW: 12500,
       runtime: null,
       noiseDba: 74, weightLb: 230,
       specs: "10,500 running / 13,500 starting watts on gasoline, 9,500 / 12,500 on propane, dual fuel open frame · CO sensor with shutdown · 14-50R + L14-30R · bonded neutral · THD at or under 23% · 74 dBA · 230 lb · not CARB · no natural gas mode",
-      link: null, // Dec 22, 2026: out of stock — tracked buy link removed
+      link: "https://www.walmart.com/ip/15360802733", // Dec 31, 2026: restocked — plain /ip/ link (no tracked link minted)
       reviewUrl: "/reviews/westinghouse-wgen10500dfc/"
     }    ,
     "sportsman-gen4000tri": {
