@@ -480,7 +480,7 @@
       short: "WGen9500DFc",
       price: 1049, priceDisplay: "$1,049",
       rating: "4.82 stars from 24,633 ratings", // BV product-specific count; PDP count (~48,176) is family-wide
-      stock: "Out of stock", inStock: false,
+      stock: "In stock", inStock: true,
       gasRunningW: 9500, gasPeakW: 12500,
       propaneRunningW: 8500, propanePeakW: 11200,
       runtime: "up to 12 hours on gas at 25% load",
@@ -724,14 +724,14 @@
     jackery2000v2: {
       name: "Jackery Explorer 2000 v2 — Portable Power Station",
       short: "Jackery Explorer 2000 v2",
-      price: 879, priceDisplay: "$879",
+      price: 1349, priceDisplay: "$1,349 — out of stock Jan 1, 2027 (last buyable price)",
       rating: "4.4 stars from 317 ratings",
       stock: "Out of stock", inStock: false,
       continuousW: 2200, surgeW: 4400, batteryWh: 2042, // Jackery maker figure; bundle name says 2,036Wh — rounding difference
       runtime: null,
       noiseDba: null, weightLb: 39.5, // "<30 dB" per the maker, 45 dB at full load — no single operating figure verified
       specs: "2,042Wh LiFePO4 battery (maker figure; bundle name says 2,036Wh) · 2,200W continuous / 4,400W surge · <20ms UPS · under 30 dB · 39.5 lb · 0–100% in about 1.7 hours · 4,000 cycles",
-      link: "https://walmrt.us/4kuPEYW", // bare /ip/ URL — no slugged URL on the listing
+      link: null, // bare /ip/ URL — no slugged URL on the listing
       reviewUrl: "/reviews/jackery-explorer-2000-v2/"
     },
     "pecron-f1000lfp": {
@@ -1569,15 +1569,15 @@
     "a-ipower-gxs7600ird": {
       name: "A-iPower GXS7600iRD — Dual-Fuel Inverter Generator",
       short: "GXS7600iRD",
-      price: 1499.99, priceDisplay: "$1,499.99 (Dec 21, 2026, up $170.00 — CR 'Don't Buy' alert still stands)",
+      price: 1329.99, priceDisplay: "$1,329.99 — out of stock Jan 1, 2027 (last buyable price)",
       rating: "3.9 stars from 8 ratings",
-      stock: "In stock", inStock: true,
+      stock: "Out of stock", inStock: false,
       gasRunningW: 6100, gasPeakW: 7600,
       propaneRunningW: 5500, propanePeakW: 6900,
       runtime: "10 hours",
       noiseDba: 68, weightLb: 131,
       specs: "7,600 peak / 6,100 running watts on gas · 6,900 peak / 5,500 running on propane · remote start · CO sensor · 68 dB · 131 lb · 10 hr runtime — CR 'Don't Buy' safety alert: CO shutoff failed in testing",
-      link: "https://walmrt.us/4A7UZtd",
+      link: null,
       reviewUrl: "/reviews/a-ipower-gxs7600ird/"
     },
     "westinghouse-wgen7500c": {
